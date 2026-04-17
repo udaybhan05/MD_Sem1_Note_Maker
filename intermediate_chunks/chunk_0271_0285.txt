@@ -1,0 +1,773 @@
+# CHUNK 19/53 — Pages 271 to 285
+
+============================================================
+PAGE 271 of 785
+============================================================
+see Methodology & Biostatistics
+we7, Conclusion:
+o Briefsummary of the main findings and their significance.
+g. References:
+9 Proper citation of all sources used in the manuscript.
+o Referencing style specified by the journal (e.g., APA, MLA, Chicago)is to be
+_ followed.
+dats cer A reat, Grecretica sik Reaeien afer ad & Re IMRD
+cates, fea, vitor atte ta) Seer ar em aoe safer 8, arene aba - Fate femPesat
+area 61 SAN GAT A ales ore wera HoT ae, Tals arciat allan wa G aReai,
+fatal ott Past at avis at) ce 4 fattat ar fen, unomat At gana seaqh, afk feast #
+aaa are ache Hee eh sr ores Sra 2, free vere Al durant aac
+
+247
+
+Different journals have their own specific guidelines which must be strictly followed. These
+can usually be found on the journal's website under sections like "Instructions for Authors"
+or"Submission Guidelines". Key aspects include:
+
+1, Manuscript Formatting:
+© Font type and size, line spacing, margins, and heading styles.
+© Word limits for different sections.
+ibmission Process:
+© Online submission systems (e.g., ScholarOne, Editorial Manager).
+‘© Requirements for cover letters, disclosures, and supplementary materials.
+
+al Considerations:
+Requirements for ethical approval and consent.
+Disclosure of conflicts of interest.
+
+Se andomized Controlled
+============================================================
+PAGE 272 of 785
+============================================================
+246 Research Commun; ati
+quality of the writing but also increases the likelihood of publication by aligning wit, th
+expectations of journals and peer reviewers.
+
+IM ormat- Most scientific articles follow a standard structure, often abbreviateg as
+IMRD (Introduction, Methods, Results, and Discussion).
+
+1. Title:
+0. Thetitle should provide an accurate and informative summary. This wil] help
+
+attract the target audience.
+o It should clearly state the topic being studied (PICOT- Population,
+Intervention, Comparator, Outcome and Time frame.)
+o Avoidjargon and abbreviations in title.
+2. Abstract:
+o Abstract: A brief summary of the research, including objectives, methods,
+results, and conclusions.
+o Theword limit should be 150-250, depending on the journal's requirements,
+o Theabstract helps in potential screening of articles for journal.
+3. Introduction:
+o Background information and context for the study.
+o Clear statement of the research question or hypothesis.
+© The introduction section may often require only 3 paragraphs.
+
+1. To describe the scope, nature, or magnitude of the problem being
+addressed.
+
+2. Addressing the necessity to the throw light on the issue, including its
+current knowledge and limitations of relevant previous studies.
+
+3. Addition of the knowledge through the current study.
+
+_ Methods:
+
+z) Bat: describes exactly how data relevant to the study purpose wel
+
+collected, organized, and analyzed.
+============================================================
+PAGE 273 of 785
+============================================================
+250 Research Communi
+Recruitment: Dates defining the periods of recruitment and follow-yp, hy
+Baseline Data: Baseline demographic and clinical characteristics for ¢
+group. These characteristics ensure the comparability of the groy, 8 at 4
+start of the trial and allow for an accurate interpretation of the results. he
+
+o Numbers Analyzed: Number of participants included in each ana}
+whether the analysis was by original assigned groups.
+
+o Outcomes and Estimation: For each primary and secondary Cute
+results for each group, the estimated effect size, and its precision (.,
+confidence interval).
+
+o Ancillary Analyses: Results of any other analyses performed, inclug
+subgroup and adjusted analyses.
+
+o Harms: Allimportant harms or unintended effects in each group,
+
+5. Discussion:
+© Interpretation: Interpretation of the results considering study hypotheses
+sources of potential bias, and the context of other evidence.
+o Generalizability: Generalizability (external validity) of the trial findings,
+© Limitations: Study limitations, including potential sources of bias ,
+imprecision and any issues with generalizability.
+6. Other Information:
+o Registration: Registration number and name of the trial re gistry.
+o Protocol: Availability of the full trial protocol.
+o Funding: Sources of funding and other support, including the role of funde
+
+'YSig any
+
+B.S
+
+i
+
+in the trial.
+Checklist and Flow Diagram
+* CONSORT Checklist: A 25-item checklist that ensures all critical aspec's °
+trial are reported.
+
+* CONSORT Flow Diagram: A standardized flow diagram depicting the pros’
+_ participants through the phases of the trial, including enrollment, inte'*""
+- allocation, follow-up, and data analysis,
+
+i
+============================================================
+PAGE 274 of 785
+============================================================
+gears etnodology & Biostatistics :,
+R , Ethical Responsibility: Promotes the ethical obligation of researchers to fully
+_ disclose their methodologies and fin dings.
+
+as Title: Should clearly state that the study isa randomized trial.For instance, a
+title like 'Effect of Drug X on disease Y: ARandomized
+
+o Controlled Trial’ explicitly mentions the study type.
+o Abstract: a structured summary including background, methods, results,
+and conclusions. This provides a quick overview of the study.
+uction:
+be.0 Background: Explanation of the scientific background and rationale for the
+
+trial.
+~ Objectives: Clear statement of the specific objectives or hypotheses.
+
+© Trial Design: Description of the trial design (e.g., parallel, crossover),
+_ including details on the framework (superiority, equivalence, non-
+___ inferiority).
+
+Participants: Eligibility criteria for participants and the settings and
+locations where data were collected.
+
+_ Interventions: Detailed information about the interventions for each group,
+_ including how and when they were administered.
+
+Outcomes: Clearly defined primary and secondary outcome measures,
+including how and when they were assessed.
+
+Sample Size: Explanation of how the sample size was determined, including
+any interim analyses and stopping guidelines.
+
+_ Randomization: Detailed process for sequence generation, allocation
+_ concealment, and implementation of randomization.
+
+Blinding (Masking): Description of who was blinded after assignment to
+interventions and how blinding was maintained.
+
+tistical Methods: Detailed statistical methods used to compare groups
+
+pants at each stage of the trial (¢.g., enrollment, intervention
+tion, follow-up, analysis).
+============================================================
+PAGE 275 of 785
+============================================================
+=~
+
+248 Research Communicasi,
+Nn
+
+Systematic Reviews
+and Meta-Analyses
+
+PRISMA 27 items i WW Wipeisma-statement op,
+
+Case Reports 13 items wee’ *atetent.or
+
+Quality Improvement
+Studies
+
+18 items
+
+Nonrandomized
+Evaluations of
+
+Behavioral and Public
+Health Interventions
+
+22 items www.cdc.gov/trendstatemeny
+
+DORs www.atriveguidelines,org
+
+aa)
+
+Ethical and Regulatory Guidelines
+Ethical considerations are paramount in scientific writing:
+
+¢ Declaration of Helsinki: Ethical principles for medical research involving human
+subjects.
+
+¢ Institutional Review Board (IRB) Approval: Requirement for studies involving human
+participants.
+
+* Informed Consent: Documentation of informed consent from study participants.
+Informed consent ensures that participants are fully aware of the purpose, procedures,
+and potential risks involved in the study, aligning with ethical standards.
+
+« Conflict of Interest Disclosure: Authors must disclose any potential conflicts of interest.
+
+* Data Availability Statement: Information on how and where the data supporting the
+
+findings can be accessed.
+
+The CONSORT (Consolidated Standards of Reporting Trials) guidelines at
+designed to improve the reporting of randomized controlled trials (RCTs), ensuring that all
+essential elements are transparently and comprehensively reported. This enhances the ability
+to evaluate the validity, reliability, and applicability of the findings. Here is a detail’
+breakdown of the CONSORT guidelines:
+Purpose and Importance
+
+1. Transparency: Ensures that all aspects of the trial are reported, facilitali"
+
+replication and validation by other researchers.
+2. Reliability: Helps assess the internal and external validity of the trial.
+
+3. Comparability; Standardizes reporting, making it easier to compare results a
+different studies.
+
+ross
+============================================================
+PAGE 276 of 785
+============================================================
+ology & Biostatistics
+Bp iene 253
+Ayurveda:
+
+Ayurveda research, where observational studies are often used to evaluate clinical
+r outcomes of Ayurveda treatments, STROBE ensures that the studies are
+and reported with rigor, addressing potential confounders, biases, and sample
+
+Is MA is designed to guide the reporting of systematic reviews and meta-
+
+which synthesize data from multiple studies to derive conclusions about a specific
+uestion. PRISMA improves the transparency, completeness, and reproducibility
+jews, ensuring that they provide an accurate summary of the available evidence.
+
+27-item checklist is divided into sections that cover the complete review
+
+an id Abstract: The title should indicate that the study is a systematic review or
+-analysis. The abstract should include structured sections (Background,
+
+Rationale: Justify the need for the review in the context of existing literature.
+bjectives: Clearly state the review's objectives, including questions and
+
+Eligibility Criteria: Specify the criteria for study inclusion/exclusion (¢.g.,
+participants, interventions, outcomes, and study designs).
+
+and any additional search strategies used.
+arch Strategy: Present the full electronic search strategy for at least one
+
+sk of Bias in Individual Studies; Specify methods used to assess the risk
+
+as in individual studies. .
+mary Measures: Explain the statistical methods used to summarize the
+
+ott }
+
+(e.g., risk ratios, odds ratios). bio |
+
+esis of Results: Describe how results were combined, including any
+
+roup analyses Or meta-regressions.
+============================================================
+PAGE 277 of 785
+============================================================
+Research Cor
+252 ep
+
+o Participants: Detail inclusion and exclusion criteria, tt d, ig
+and describe how the final study population was arrived at (e.g., , Sample cay
+calculation).
+
+o Variables: Clearly define all variables, including exposure, Otto,
+confounders, and effect modifiers.
+
+o Data Sources/Measurements: Describe how data were coll
+measured, or obtained.
+
+© Bias: Discuss potential sources of bias and how they were handled,
+
+© Study Size: Explain how the sample size was determined.
+
+o Statistical Methods: Describe all statistical methods used, including
+techniques to control for confounding, missing data, and handling of Outlier,
+
+QO Results:
+
+o Participants: Provide a flowchart or table showing the number
+participants at each stage of the study (recruitment, follow-up, analysis),
+
+€Cteq
+
+o Descriptive Data: Present demographic and clinical data of the participants
+
+o Outcome Data: Provide data on all primary and secondary outcomes,
+
+including measures of variability (e.g., confidence intervals, standari
+deviations).
+
+o Main Results: Present both unadjusted and adjusted results, accounting for
+confounders.
+
+O Discussion:
+
+o Key Results: Summarize the key findings in relation to the stud)
+objectives.
+
+o Limitations: Discuss any limitations of the study and potential biases.
+
+© Generalizability: Describe the applicability of the findings 10 bm
+populations or settings,
+
+O Funding: Declare all sources offinding i any role the funders had in the rese"
+
+STROBE-ME: Focuses on Beli
+ombined with traditional Spidemio|
+
+epidemiology Studies, where molecu!" an
+
+ee! es
+============================================================
+PAGE 278 of 785
+============================================================
+esearch Methodology & Biostatistics Aes
+aie a
+9, CONSORT for Non-Inferiority and Equivalence Trials: For trials designed to
+
+an demonstrate that a new treatment is not worse than or equivalent to an existing
+treatment. :
+ye CONSORT for Pragmatic Trials: For trials designed to determine the effectiveness
+ofan intervention in real-life routine practice conditions.
+4, CONSORT for Harms: Guidelines for reporting adverse events in trials.
+5, CONSORT for Abstracts: Guidelines for writing abstracts for randomized trials to
+"improve the transparency and completeness of reporting.
+
+For more detailed information, including the checklist and flow diagram, visit the
+CONSORT website: www.consort-statement.org.
+
+By adhering to the CONSORT guidelines, researchers can ensure their randomized
+controlled trials are Teported with the highest standards of transparency and completeness,
+ultimately contributing to the robustness and reliability of scientific literature.
+
+The STROBE guidelines are specifically designed for observational studies.
+ional studies, such as cohort, case-control, and cross-sectional studies, observe the
+of participants without manipulating the study environment. STROBE aims to
+the transparency and quality of these types of studies, as they are prone to biases that
+
+needto be carefully addressed.
+
+roduction:
+
+o Background/Rationale: Provide a clear scientific background and
+_ justification for conducting the study.
+
+0 Objectives: Clearly state the objectives, hypotheses, or research questions
+being addressed.
+
+hods:
+Study Design: Describe the study design clearly, including any special
+
+design features.
+ing: Explain the context or setting of the study (e.g., location, time
+
+riod).
+============================================================
+PAGE 279 of 785
+============================================================
+.
+
+Research C. oe
+256 OMMUNcatig
+QO Discussion:
+
+o Interpretation: Discuss the results in light of the study objective, ang
+
+previous research.
+o Limitations: Describe any limitations related to the study design, Method,
+or outcomes. ‘
+o Implications for Human Health: Discuss the potential relevance Of th
+findings for human medicine, if applicable.
+ARRIVE 2.0:
+The updated version, ARRIVE 2.0, refines the guidelines and splits the check
+into Essential and Recommended items, prioritizing critical elements to ensure the Mog
+
+important aspects are always reported.
+Importance in Ayurveda:
+
+In Ayurveda research, where in vivo animal models may be used to assess the
+pharmacological properties of Ayurveda formulations, ARRIVE ensures ethical anj
+
+scientifically sound reporting. These studies contribute to validating the efficacy and Safety
+of Ayurveda therapies before transitioning to human trials.
+
+Purpose:
+
+The CARE guidelines were created to improve the quality and consistency of case
+reports, which document individual patient cases in detail. Case reports are valuable in
+
+fields like medicine and Ayurveda for highlighting novel therapies, rare conditions, o
+unique presentations.
+
+Key Features: —
+CARE provides a 13-item checklist focusi
+
+ing on clinical details, diagnosis, and outcomes:
+QO Title and Abstract: Include th
+
+e words “case report” in theti t to indicate
+thesadin oe Pp the title or abstract tc
+O Introduction: Hi
+
+o Background: Provide :
+A discussed and explain wh
+‘PatientInformation, =
+
+Sevout the Condition or treatment bei?
+
+ase is unique or noteworthy.
+
+Patient's primary symptoms,
+
+: 0
+Y with key events, from the 0"
+============================================================
+PAGE 280 of 785
+============================================================
+Res
+
+0
+
+earch Methodology & Biostatistics
+“4 [ntroduction:
+
+255
+
+Background: Justi A
+study's aims, ustify the use of the animal model and provide context for the
+
+Objectives: : Ce /
+
+® ie 4 8: State the specific objectives of the study and hypotheses being
+
+do Methods:
+
+o Ethical Statement: Confirm compliance with relevant guidelines for animal
+care and use, and mention approval from ethics committees.
+
+° Study Design: Describe the study design, including control groups and
+blinding methods.
+
+0 Animal Details: Provide species, strain, sex, age, weight, and source of the
+animals used.
+
+o Housing and Husbandry: Describe the housing conditions and care
+provided to the animals.
+
+o Sample Size: Explain how the sample size was determined, including any
+power calculations.
+
+eo Randomization: Describe how animals were allocated to experimental
+groups.
+
+o Blinding: State whether the outcome assessors wete blinded to treatment
+
+0
+
+| Results:
+
+groups.
+
+Experimental Procedures: Provide details of the interventions,
+measurements, and times at which measurements were taken.
+
+Statistical Methods: Describe the statistical methods used, including any
+handling of missing data.
+
+Baseline Data: Provide baseline data on the animals before the experiment
+started.
+
+Numbers Analyzed: State the number of animals in each group and how
+many were analyzed.
+
+Outcomes: Report the results for each outcome measured, including
+
+- statistical significance and effect sizes,
+
+Adverse Events: Reportany unexpected animal deaths or complications.
+============================================================
+PAGE 281 of 785
+============================================================
+=. |
+
+254 Research Communi Cai
+O Results:
+o Study Selection: Present the flowchart showing the selection proces,
+studies from initial search to final inclusion.
+o Study Characteristics: Describe the characteristics of each includeg study
+(e.g., study design, participant demographics, interventions).
+o Results of Individual Studies: Present the results of each study, including
+effect sizes and precision.
+o Synthesis of Results: Present the pooled results from the meta-analysis With
+confidence intervals.
+QO Discussion:
+o Summary of Evidence: Summarize the main findings, including strength
+and limitations of the evidence.
+
+o Limitations: Discuss any limitations of the systematic review, including
+biases.
+
+of
+
+o Conclusions: Provide conclusions based on the synthesis of evidence. and
+suggest directions for future research.
+
+QO Funding: Clearly disclose sources of funding.
+Variations of PRISMA:
+O PRISMA-P: For systematic review protocols.
+O PRISMA-ScR: For scoping reviews, used to explore broader research questions.
+
+O PRISMA-NMA: For network meta-
+simultaneously.
+
+Importance in Ayurveda:
+PRISMA is critical in Ayurveda, where Systematic reviews can synthesize tle
+
+diverse range of studies on Ayurveda interventions (¢.g., herbal formulations, panchakar™
+therapies), ensuring that the evidence is comprehensive and unbiased.
+
+ents)
+
+analyses, which compare multiple treatments
+
+ARRIVE is intended to guide the r
+
+g hibaay eporting of in vivo animal experime!
+promoting transparency, reproducibility, and ethical standards. Proper reporting of am™
+studies is crucial for translating preclinic
+unnecessary animal use, and minimizing bias,
+Key Features: ie
+A RRIVE includes a 20-item checklist focusing on all aspects of in vivo research: }
+ee end Tidal bi Study design Should be mentioned in both the title
+abstract, including thespeciesused,
+
+al findings into clinical practice, reduc!"
+============================================================
+PAGE 282 of 785
+============================================================
+| a
+
+agearch Methodology & Biostatistics
+9. Protocols: ao9
+© Purpose: Provide detailed instructions for experimental procedures.
+
+© Components: Step-by-step methods, materials required, and safety
+considerations.
+
+0 Audience: Laboratory personnel or other researchers replicating the study.
+10. Theses and Dissertations:
+© Purpose: Present the culmination of original research for degree fulfillment.
+fe) Components: Literature review, methodology, results, discussion, and
+conclusions.
+© Audience: Academic committees and future researchers.
+
+Tips for Writing a Good Scientific Report
+1. Understand Your Audience:
+
+O Tailor the language, depth of explan
+audience is specialists, interdisciplinary researc
+
+ation, and technicality based on whether the
+hers, or the general public.
+
+2. Plan and Organize:
+© Outline: Create a detailed outline before writing.
+
+© Logical Flow: Ensure each section transitions smoothly to the next.
+
+3. Be Clear and Concise:
+© Simplicity: Use straightforward languag
+© Brevity: Keep sentences and paragraphs focused.
+_ 4, Follow Established Formats:
+© Adherence: Use the appropriate format (e.g., IMRaD) as re
+institutions.
+C Consistency: M
+styles.
+
+Visual Aids Effectively:
+Figures and Tables: Incorporate graphs, charts, and tables to illustrate data.
+
+Clarity: Ensure all visuals are clearly labeled and referenced in the text.
+
+e without unnecessary jargon.
+
+quired by journals or
+
+aintain uniformity in headings, subheadings, and formatting
+
+Sources Properly:
+ferencing Style: Use the citation style prescribed (e.g., APA, MLA,
+Give credit for all ideas, data, and direct quotations.
+
+Plagiarism:
+============================================================
+PAGE 283 of 785
+============================================================
+258
+
+6.
+
+Research Comyn;
+Cat
+
+sin the field
+
+(i 0h
+© Audience: Otherresearchers and i
+
+Review Articles: h :
+© Purpose: Summarize and synthesize existing research on a particular topj,
+critical analysis, and identificati,
+of
+
+O Components: Comprehensive overt
+gaps in the literature. (
+
+© Audience: Researchers seeking an understanding of the current State
+knowledge.
+
+Abstracts:
+
+© Purpose: Provide a brief summary ofaresearch paper or presentation.
+
+© Components: Objective, methodology, key results, and conclusions.
+
+© Audience: Conference attendees, journal readers, or database users.
+
+Lab Reports:
+
+© Purpose: Document the procedures and results of laboratory experiments,
+
+© Components: Introduction, Methods, Results, and Discussion.
+
+© Audience: Instructors, supervisors, or internal stakeholders.
+
+Grant Proposals:
+
+© Purpose: Request funding for research projects.
+
+© Components: Project description, objectives, methodology, budget, avi
+expected outcomes.
+
+© Audience: Funding agencies and review panels.
+Popular Science Articles:
+© Purpose: Explain scientific concepts and findings to a general audience.
+
+© Components: Simplified explanations, real-world applications, and en:
+narratives.
+
+© Audience: General public or non-specialists.
+Conference Presentations:
+
+O Purpose: Share research fain at scientific meetings.
+
+© Components: Oral presentation or poster, often accompanied by visu!“
+O Audience: Peers and experts in the field.
+============================================================
+PAGE 284 of 785
+============================================================
+Br earch Methodology & Biostatistics
+
+o Diagnostic Assessment: Describe
+clinical tests,
+confirmation,
+
+257
+
+lab diagnostic procedures used, including
+aboratory results, imaging studies, and diagnosis
+
+o Therapeutic Interventions: Provide detailed information about the
+
+treatment (e.g., Ayurveda therapies, medications), including dosage and
+duration.
+
+o Follow-up: Describe the patient's condition during and after treatment,
+including any changes in symptoms or health status.
+OO Outcome: State the patient's response to the treatment, including any adverse or
+positive outcomes,
+0 Discussion:
+e Strengths and Limitations: Discuss the relevance of the case, its strengths,
+and its limitations.
+o Clinical Implications: Discuss how this case may affect clinical practice or
+contribute to understanding a specific condition or therapy.
+Variations of CARE:
+OD CARE for Herbal Medicine: Specific for case reports involving herbal
+interventions.
+DB CARE for Ayurveda: Can be adapted to Ayurveda case studies, ensuring clarity on
+the treatment protocols, dosages, and patient outcomes.
+Importance in Ayurveda:
+
+Case reports are frequently used in Ayurveda practice to document novel therapeutic
+outcomes or rare conditions treated with Ayurveda interventions. CARE ensures that these
+reports are detailed and well-documented, allowing other practitioners to learn from and
+
+Sait aPrenait f avgterta oreo, caters afzrerait, sik fees Reen—Peet & wed AA
+Freee ea &, Fare area werrars At etiepler % fore sire ere 81 CONSORT, STROBE
+ak PRISMA Sea featfr Reem frder vite H oreattfen, saree, ike gerflran ghia wet eT,
+By werent Ht fe, rh Br ere —Pree aor ren AFTER eta =I TTT ait afer
+
+arch Papers:
+-urpose: Present original research findings in detail,
+
+omponents: Introduction, Methods, Results, Discussion, and Conclusion.
+============================================================
+PAGE 285 of 785
+============================================================
+262 Research Communica
+
+Conclusion
+Effective scientific writing is integral to the research process. It not only documey
+
+and disseminates findings but also contributes to the ongoing dialogue within the Scienti
+community. By adhering to established conventions and focusing on clarity and objec ty :
+researchers can produce high-quality reports that advance knowledge and inspire futur
+investigations.
+
+Bevin sik serge, Aaa cas 4 ate ar sha Aa oA Site Me BY serfs
+& few area Fecal €1 wile, TATA ai BIS Sah aeasior feral eae reat chr ares aren 3,
+genta gated se @, fired siterepat ares Ba artes arg he ahd
+
+Incontemporary research, systematic reviews and meta-analyses are recognized.
+essential methodologies for synthesizing existing studies, assessing treatment efficacy, ang
+deriving robust conclusions. In Ayurveda, these methods are crucial for validating tradition
+knowledge and facilitating its integration into modern evidence-based healthcare.
+
+This section provides a detailed guide on conducting systematic reviews and meta-analyses,
+for advanced Ayurveda researchers.
+
+Systematic Review
+
+A systematic review is defined as a research method that systematically collects,
+appraises, and synthesizes evidence from multiple studies on a specific topic using a pre
+established protocol. In Ayurveda, where numerous interventions (e.g., herbs, therapies)
+exist, systematic reviews are critical for evaluating the evidence base of traditiondl
+
+Key Features of a Systematic Review:
+
+mprehensive: All relevant studies addressing the research question are included
+
+iy ) al
+dern knowledge: Systematic reviews play @ pivo!
+
+ith modern scientific evidence.
+
+d evidence informs practitione’s °
+of Ayurveda therapies.

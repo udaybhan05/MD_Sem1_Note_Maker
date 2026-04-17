@@ -1,0 +1,80 @@
+---
+description: Project context for MD Sem 1 Notes — Research Methodology & Biostatistics exam preparation notes for MD Ayurveda (NCISM 2024-25)
+globs: 
+alwaysApply: true
+---
+
+# MD Sem 1 Notes — Project Context
+
+## What This Project Is
+
+This repository contains end-to-end exam preparation notes for MD Ayurveda Semester 1 (NCISM 2024-25 batch) covering:
+1. **Research Methodology** → `Research_Methodology_Notes.md` (~4170 lines)
+2. **Biostatistics** → `Biostatistics_Notes.md` (~5190 lines)
+
+The notes are written in Markdown and converted to DOCX using `convert_notes.py`.
+
+## CRITICAL RULES (must follow)
+
+### 1. Definitions Must Be Exact Book Text
+Every definition MUST come from the source books word-for-word, formatted as:
+```markdown
+**Book Definition (Book 1):**
+> "Exact quote from book..."
+
+**Book Definition (Book 2 — Bilal):**
+> "Exact quote from book..."
+
+> **In Simple Words:** Easy paraphrase...
+```
+NEVER paraphrase or alter book definitions. See `wiki/DEFINITION_STANDARDS.md`.
+
+### 2. Source Books (OCR'd)
+- Book 1 chunks: `intermediate_chunks/` (53 text files, 15 pages each)
+- Book 2 chunks: `intermediate_chunks_writer2/` (30 text files)
+- Search these for definitions: `grep -rli "term" intermediate_chunks/*.txt`
+
+### 3. After Editing .md Files, Regenerate DOCX
+```bash
+source pdf_env/bin/activate
+python convert_notes.py
+```
+
+### 4. Syllabus Drives Content
+- `Research Syllabus.pdf` and `Biostatistics Syllabus.pdf` define what to cover
+- Check the Exam Blueprint section at the top of each notes file for marks distribution
+- Some modules are "NOT IN EXAM" — keep those as light awareness notes only
+
+### 5. Notes Structure
+Each module section should have:
+- Book definitions (exact quotes)
+- "In Simple Words" explanation
+- Tables for comparisons
+- Worked numerical examples (Biostatistics)
+- Ayurveda connections and Sanskrit slokas where applicable
+- Key Points for SAQ (5-mark summary)
+- Revision Box (quick-reference table)
+- Practice Q&A with model answers
+
+## Key Files
+
+| File | Purpose |
+|------|---------|
+| `Research_Methodology_Notes.md` | PRIMARY: Research notes (Markdown) |
+| `Biostatistics_Notes.md` | PRIMARY: Biostatistics notes (Markdown) |
+| `convert_notes.py` | MD → DOCX conversion (3-stage pipeline) |
+| `images/` | 24 educational diagrams embedded in notes |
+| `intermediate_chunks/` | Book 1 OCR text (search here for definitions) |
+| `intermediate_chunks_writer2/` | Book 2 OCR text (search here for definitions) |
+| `wiki/` | Complete project documentation |
+
+## Full Documentation
+Read `wiki/README.md` for the complete knowledge base including:
+- Architecture, Workflow, Content Status
+- Exam Blueprint (marks, question pools)
+- Notes Format Guide
+- Definition Standards
+- Tools & Setup
+- Book Sources & how to search them
+- DOCX Conversion pipeline details
+- Decisions Log (why things were done this way)

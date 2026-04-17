@@ -1,0 +1,388 @@
+# CHUNK 38/53 — Pages 556 to 570
+
+============================================================
+PAGE 556 of 785
+============================================================
+& Biostatistics
+oxon Rank-Sum Test (Mann
+re is comparison of two indep
+tions differ significantly,
+
+is whether the data comes from related or independent samples. The
+
+Test is for related/paired samples, while the Wilcoxon Rank-Sum
+
+531
+“Whitney U Test) if:
+endent groups and required to find if their
+
+-Rank Test w non-parametric wer @ farerepr satin at Arafat aT
+mL HRCA GCH See aT Hea ac; fre fer sre Bi ave at er Pe
+STEAHATA Fl TE HUTT, GH paired t-test 3 fer, saws eA
+1 HK BL LS GUAT v, fareit stat adhe site after chat aH ears
+1 repeated measures 4 matched-pair femreti, 44 sraK H Feet
+
+jum Test (Mann-Whitney U Test) a1 svt" aa feeat ara @
+al independent samples #1 Ger Het etc @| Fe TAT
+AG, Ho Herttepal a bom aoe eS RT & atte fH ATT HI
+============================================================
+PAGE 557 of 785
+============================================================
+530
+: Ss
+aor ae os eel Group A (R,): 1424344+5.5=15 re] ;
+. Sum of ranks for Group B (R.): 5 54+74+8+9+10=39.
+Step 4: Compute the Test Statistic (U)
+in mula for U:
+
++1 ei
+-R,=(5x5)+ 562) -15.5=24.5
+
+t the null hypothesis. This suggests
+ery times between Procedure A and
+
+-Sum Test (Mann- Whitney U Test)
+============================================================
+PAGE 558 of 785
+============================================================
+jethodology & Biostatistics
+535
+
+ad * q rank-based test used to determine if there are statistically
+€ medians of three or more independent groups. It is
+
+data, continuous data that violate the assumptions of normality, or
+independent groups.
+
+! fallis test Compares the distributions of ranks among multiple groups
+edians are different. The test calculates a test statistic based on the
+
+s the number of groups.
+
+-Wallis Test
+
+: The data should be ordinal (ranked) or continuous.
+It is suitable when the assumptions of normality are not
+============================================================
+PAGE 559 of 785
+============================================================
+Non-Parametric Statisg;
+Cal
+
+6. Comparing Two Diets on Weight Loss: Two groups of patients folloy, 4..."
+
+diets, Diet A and Diet B. The weight loss (in kg) for each patient after 5..."
+recorded. Use the Wilcoxon Rank-Sum Test to determine if there jg g Si ie ‘i
+Can
+
+of Blood Pressure Reduction from Two Medications; Ty, groups
+erent blood pressure medications, Drug X and Drug y :
+
+pressure (in mmHg) for each group is recorded. Test if thers isa
+
+s on Fitness Levels: Two independent
+
+programs, Program A and Program |
+nd of the program. Determine if thereisa
+een the two programs.
+============================================================
+PAGE 560 of 785
+============================================================
+orsbrvol aos olmi
+worl shovusivA
+============================================================
+PAGE 561 of 785
+============================================================
+Non-Parametric Statisticg
+-__ Kruskal-Wallis Test & non-parametric famed & ait one-way ANOVA % few a
+fan sien 8 afk dia an sift carca eel Hi feast at Ger Het & few sae 81 a ay
+fear oer @ aa Sar normality Ht Aarasi Hl YT Al HEAT, SIX Set ordinal a continuous af
+10 Bier 81 ae vee ah racist wt te HoT @ sie Te STAT 2 FH aT aT
+aire Sie mecapl iat 81 ae wat fer at Ararat aT, frwa ae no,
+erica H sittre ferteater 8
+-Wallis Test 4 Herayet set WT Sa @, at Dunn's Test $2 post hoc
+ma & fore feoer sn Bape @ fee sts a fafere at A sta 21 ae aeher Fate at
+Sai fee eae saa ear , Hel Set SARK parametric Te aH Tal a oy
+
+scribed non-parametric tests, crucial for statistical ale when
+
+d Kruskal-Wallis provide reliable Bet natives for analy
+ple size data. These tests are especially useful in research
+
+ametric tests expands the range of statistical
+research areas.
+============================================================
+PAGE 562 of 785
+============================================================
+stogy & Biostatistics
+
+ve 537
+
+bere dians of blood pressure ACTOSs the t
+
+least one group has a different median
+ne Data Rank all val i
+
+ae ues from lowest to highest, tegardless of the group:
+
+eee: °,7, 10.
+
+group GC; il By 2s
+
+: hree Stoups are equal.
+blood pressure,
+
+8 te the Test Statistic (H) Using the formula provided above, you calculate
+
+yf Freedom For 3 groups, df=3-1=2,
+( Chi-Square Critical Value With df=2 and o='
+table is 5.991. Compare the calculated H-statisti
+
+fH exceeds the critical value, reject the null hypothesis and conclude
+has a significantly different median blood pressure.
+
+al-Wallis test reveals significant differences among the groups,
+
+lor pairwise comparisons. This post hoc test ensures that multiple
+
+crease the likelihood of Type errors.
+
+est for Pairwise Comparisons
+
+0.05, the critical value
+c to this value.
+
+is test indicates a significant difference among groups, a post
+used to determine which specific groups differ from each
+ultiple comparisons to prevent Type I error.
+
+airwise comparisons between groups after a Kruskal-Wallis
+such as the Bonferroni correction) to control the family-wise
+»f ranks between each pair of groups.
+
+‘Torrate. It compares the su
+‘Sumptions of Dunn's Test
+
+Independence of observations. So Ainted, au tt
+Thetest is only applied when the Kruskal-Wallis testshows a significant resi".
+
+yof Kruskal-Wallis and Dunn's Test
+-Wallis Test is used to detect differences in medians across three or more
+
+ndent A oy
+st is Be iat Dunn's Post Hoc Test is used to determine which specific
+
+i ; sting formultiple comparisons,
+e different, ee alternatives for when normality assumptions for
+‘e non-p
+
+tests are violated.
+============================================================
+PAGE 563 of 785
+============================================================
+CRIS ‘Paiaitttie ‘Stitistidapegy
+
+YIooy 5 bint
+
+Step 1: State the ig ; epg
+Hypothesis (H{): ee panerust dittoa Acatey .
+re Hypothesis a jisidifferionts> rl:
+
+Btaizilodaiomt gninioveg sigl to qu ober vitesn i
+ions in the dataset, assign Paks across all groups  eatlaece Bach
+
+d on i alue in the entire data set, with the : sm ll
+A bab radii to norecidT >
+
+ge
+
+ee ‘oss all groups. : aro
+an 2avin Bust ae Moisrolge prez?) Oo
+
+oh ult a8 gue atxai
+
+RO ae ib op dissd 2 p
+— 1), where eee ap groups i
+
+on ak
+
+{Squire table: reject the null
+bss! ginerrole geork ni
+
+‘pressure differs
+s non-normally
+============================================================
+PAGE 564 of 785
+============================================================
+541
+
+Strength of a linear Telationship between two continuous
+
+tin ous, normally distributed, and linear,
+
+least 20 pairs of data points. Example: Examining the
+*n blood pressure and age,
+============================================================
+PAGE 565 of 785
+============================================================
+Non-Parametric Statistica)
+O Sample size is large (typically n>30n > 30n>30).
+mple: Testing if the average cholesterol level in a sample differs fron, the
+population mean.
+
+Testy
+
+s continuous and normally distributed.
+pulations have known variances.
+ze is large (typically n>30n > 30n>30).
+ng the average systolic blood pressure between two large
+ent treatments.
+sample proportions to known proportions or
+
+portions between two groups or to a known
+============================================================
+PAGE 566 of 785
+============================================================
+ia Practica} Guide To
+
+Applying Statistical Tests
+
+© -~Datais continuous and normally distributed,
+_ © Paired or repeated measurements within the same group,
+
+le size: At least 15 pairs for valid results, Example: Measuring
+ste ol levels in the same patients before and after taking a new drug.
+
+‘Test: Compares the sample mean toaknown population mean,
+
+ya ttl)
+
+Lis contin ous and normally distributed,
+============================================================
+PAGE 567 of 785
+============================================================
+INULIW-DT al ametric S 1
+tatist;
+Cal T
+
+the sample size smaller than 30 observations per group?
+oo Yes: Perform a normality test; if normal, proceed with the t-4
+normal, use Mann-Whitney U (independent groups) or ed If
+Signed-Rank (paired groups). Ico
+_ No: Use the t-test confidently.
+
+Not
+XOn
+
+ple size larger than 30 observations, and is the population ya:
+‘ Arianeg
+
+s tests are suitable as they are more flexi
+: ; exible wj
+m-normal data. -
+============================================================
+PAGE 568 of 785
+============================================================
+iostatistics ms
+Use regular t-tests orANOVA,
+Consider alternatives like Welch
+
+parametric tests such ag Mann
+
+St-test or anon-parametric test.
+-Whitney U, Wilcoxon Signed-
+
+Aparing two Proportions or Associations?
+
+‘Chi-Square or Fisher's Exact Test (for small samples).
+
+Proportions over time or matched groups?
+
+Nemar's test for paired categorical data.
+
+burt
+
+ay
+============================================================
+PAGE 569 of 785
+============================================================
+Non-Parametric Statistig ,
+al Te,
+
+CSty
+Eaton,
+
+Example: Comparing mood changes over three time points in a group
+after therapy.
+
+mes large sample sizes and sufficient cell counts.
+ize: Each cell should have at least 5 expected obs
+sting whether diet type (vegetarian vs. non-veg
+
+with different recovery outcomes.
+
+€Tvations
+arian) is
+============================================================
+PAGE 570 of 785
+============================================================
+| ofunivariate analysis of Ca
+
+ISease Fre ; oe
+tegorica] data ae Demography, and Vital Statistics
+
+D8 Of data dist,
+istics Withi
+
+ee ides an initial understang;
+‘elps identify key characte
+t demo graphics) :
+
+ibution and frequency,
+
+n .
+4 Population (¢.g., treatment success,
+
+: life example. Suppose a Tesearcher want to know how many
+
+wn have Installed Solar panels in the Past year. The rate at which new
+over the year 1s the incidence. [f Tesearcher is interested in how many
+
+anels installed (whether new or old), that's the prevalence.
+
+era medical scenario: There is a study on how many new cases of aaayara
+
+over a Six-month period (incidence)
+
+- Additionally, the study researcher the
+swat Cases at any given point in time during that period (prevalence).
+
+number of new cases of
+‘a specified period.
+
+e total number of existing cases
+fic population ata given time.
+
+a disease or condition occurring in a specific
+
+(both new and pre-existing) of a
+
+rate of new cases, crucial for identifying disease outbreaks and
+
+transmission es. IGE & a
+* Prevalence measures the overall burden of a disease, guiding healthcare resource
+allocation and public health interventions. i‘ rer
+Ips in understanding the scale and spread ofa condition over time ina Population.
+portant for planning long-term healthcare strategies and monitoring disease
+
+we understand the importance of incidence and prevalence, let's explore how to
+ity of these estimates through confidence intervals,
+
+al for Incidence and Prevalence
+
+on i le. You're organizing a
+concep illustrated through the following examp
+
+out 4 ee, bebe in your neighborhood play sports. After asking 100
+7 tha Ov of then play sports. But how confident are you that this percentage
+e i Reis neighborhood? Confidence intervals help to answer that.

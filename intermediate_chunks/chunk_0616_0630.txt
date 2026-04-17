@@ -1,0 +1,411 @@
+# CHUNK 42/53 — Pages 616 to 630
+
+============================================================
+PAGE 616 of 785
+============================================================
+Correlation and Regression Analysis
+
+nal studies, where data is Collecte
+
+; d at a single point in time, correlation
+t for temporal changes or causali fied
+
+Bach ty. Longitudinal studies are needed to
+elationships evolve over time and to establish causative effects.
+
+‘i | multiple variables, there is a risk of overfitting, where the
+€s might appear stronger due to the inclusion of numerous
+to misleading interpretations about the significance of
+
+cal mod practical constraints may limit the ability to conduct
+
+tifying and describing relationships between
+
+Cem
+
+en limitations that must be considered.
+============================================================
+PAGE 617 of 785
+============================================================
+Research Methodology & Biostatistics 4 59}
+and heart disease does not prove that high cholesterol causes heart disease. There could be
+
+other underlying factors or confounding variables involved.
+
+2. Confounding Variables
+
+Confounding variables are extraneous factors that may influence the observe
+correlation between two variables. For example, a study might find a correlation between
+coffee consumption and increased risk of heart disease, but it might be confounded by other
+factors such as smoking or diet, which could also affect heart disease risk.
+
+3. Directionality
+
+Correlation does not indicate the direction of the relationship between variables. If
+study finds a positive correlation between physical activity and improved mood, it is unclear
+whether increased physical activity causes better mood or if individuals with a better mood
+are more likely to engage in physical activity.
+
+4. Spurious Correlations
+
+Sometimes correlations can arise purely by chance, especially in studies with a large
+number of variables or small sample sizes. These spurious correlations may not reflect a true
+relationship and can lead to misleading conclusions if not critically evaluated.
+
+5. Lack of Detail on Relationship Strength
+
+Correlation coefficients quantify the strength and direction of a relationship, but they do
+not provide information about the nature or mechanism of the relationship. A high
+correlation coefficient does not reveal the underlying biological or physiological processes
+connecting the variables.
+
+6. Nonlinear Relationships
+
+Correlation measures linear relationships between variables. If the relationship is
+nonlinear, correlation might not capture the true nature of the relationship. For example, a
+complex interaction between genetic predispositions and environmental factors might not
+be adequately described by a simple correlation.
+
+7. Sample Size Sensitivity
+
+The strength of the correlation can be highly sensitive to sample size. In small samples,
+even a real correlation might not reach statistical significance, while large samples can
+detect very small correlations that might not be clinically meaningful.
+
+8. Generalizability
+
+Correlations observed in specific populations or settings might not generalize to other ~
+populations or contexts. For instance, a correlation found in a study of a specific age group oF 4
+geographic region might not apply to other groups.
+============================================================
+PAGE 618 of 785
+============================================================
+: Correlation and Regression Analysis
+city: The residuals (errors) should have constant variance.
+
+iduals should be normally distributed,
+lysis helps predict outcomes, understand relationships, and make
+using data. It is widely used in various fields, including finance,
+and more, to derive actionable insights and inform strategies.
+
+nple dataset where we look at the relationship between the dose of a
+ariable x) and the improvement in health (dependent variable y).
+============================================================
+PAGE 619 of 785
+============================================================
+Research Methodology & Biostatistics 6
+3. Yoga Practice and Sleep Quality 5
+
+o Context: Exploring how regular yoga practice affects sleep quality.
+o. Variables:
++ Dependent Variable (Y): Sleep Quality Score (measured by a sleep questionnaire)
+
++ Independent Variables (X): Hours of Yoga Practice per Week, Frequenc
+1 “Meditation, Number of Relaxation Techniques Practiced. ¥ of
+{olag
+
+o Exar apli : Aregression analysis might indicate that each additional hour of yoga practi
+_-perweekis ass ciated with a 1.2-point improvement in sleep quality score. a
+Explanation of Regression Analysis
+
+ession fits a line to the data points in a way that minimizes the sum
+============================================================
+PAGE 620 of 785
+============================================================
+Correlation and Regression Analysis
+
+t Variable (Y): Sales Revenue
+lent Variables (X): Advertising Spend, Seasonal Trends, Number of
+
+analysis might show that for every Rs.1000 spent on advertising,
+es by Rs.5000,
+
+he relationship between exercise and weight loss.
+
+shwagandha dosage is
+ich additional 100 mg
+============================================================
+PAGE 621 of 785
+============================================================
+Two or more
+
+a
+
+[Model the linear relationship between] Model the linear relationship between
+; multiple predictors and the Tesponse.
+
+Interpret the impact of each predictor
+on the response, while holding
+other predictors constant,
+
+Predicting weight based on height and age,
+
+More complex, can handle interactions
+between multiple predictors.
+
+Important to check for multicollinearity
+among predictors.
+============================================================
+PAGE 622 of 785
+============================================================
+Correlation and Regression Analysis
+
+ony =x-5 Suggests that for eac
+
+es by 1%. The intercept of
+g), the predicted improvement
+tical in real-world terms, this
+
+h additional milligram of medicine, the
+-5 indicates that if no medicine is
+would be -5%, Although negative
+is a result of fitting the model to this
+============================================================
+PAGE 623 of 785
+============================================================
+|- 25)+(40- 30)(35-25)+
+============================================================
+PAGE 624 of 785
+============================================================
+Correlation and Regression Analysis
+
+istic regression is a statisti
+ndependent ee method used to model the relationship between
+: inary dependent variable (outcome). It predicts the
+
+of a binary outcome occurri
+ie outcomeis eee (¢.g., yes/no, success/failure). Unlike linear
+, ; uous, logistic regression is used when the outcome is
+
+tic regression is the logit function, whi ili
+i: ee , which transforms th bability of the
+near combination of the predictor variables: is
+
+a
+1
+se
+
+BX,
+
+the event of interest.
+
+tions should be independent of each other.
+
+ne is binary, the relationship between the
+st be linear.
+
+1d not be highly correlated with each
+
+standard errors of the regression
+
+ith large sample sizes,
+
+| risk factors for
+se based on age,
+============================================================
+PAGE 625 of 785
+============================================================
+Research Methodology & Biostatistics 60)
+Requires assumptions such as linearity
+
+i i bout : nis
+: Does not require assumptions a independence, homoscedasticity, and
+la had the Ae and el that normality of residuals, ©
+it is linear).
+
+Used for prediction and to understand how
+changes in independent variables affect
+the dependent variable.
+
+Used to explore relationships between)
+
+Application two variables and assess the strength
+of their association.
+
+Illustrative Example
+
+1. Correlation Example:
+Suppose we have data on the number of hours studied and exam scores for students.
+
++ Objective: Determine ifthere is a relationship between study hours and exam scores,
+- Analysis: Compute the Pearson correlation coefficient.
++ Result: A correlation coefficient of +0.85 would indicate a strong positive linear
+relationship between study hours and exam scores.
+2. Regression Example:
+Using the same data on study hours and exam scores:
+- Objective: Create a model to predict exam scores based on study hours.
+- Analysis: Perform linear regression to fita model..
+- Interpretation: For each additional hour of study, the exam score is expected to
+increase by 2 points, with a baseline score of 50 when no hours are studied.
+Thus, while correlation provides insights into the strength and direction of a relationship
+between two variables, regression builds a model that not only describes this relationship
+but also allows for prediction and deeper understanding of the relationship between
+variables.
+
+Regression analysis U arferala fate 2, frat saaht dependent variable sit wm a Stes
+independent variables & sta dae st ars & fere feat sel 81 AS independent variables *
+Han K dependent variable % aM a Hfewsrarehl He F nee Hears ik ae AAS SH seals ae
+f& predictors ¥ aqeTa go outcome A wurfad Sa 21 Regression % fafa wear ad &, 44
+simple linear regression, multiple linear regression, 31% logistic regression & Regression
+equation 4 coefficients #4 @, sit ae sara & fH UH independent variable # ws gH Tats 4
+dependent variable feraat squat @, Wale 31-7 variables fER wa #1 Goodness of fit #! R-
+squared &% gra AIM Sal @, sit ae auter @ f% model dependent variable 4 variability #! feat
+ored! HE BAG AM Z| Regression analysis Fe Aa & f& Wait linear Bl, observations 44
+a, residuals #1 variance 4M #1, 3iK residuals araTy wa a frafea ei ao, eaves Bae
+aTgeg 318 faftra at # regression analysis = SvaT far BA, wfIerateht sy site Pola a
+Wan & fey fra ara 81 Tals correlation Haret dey a yareran aie fee By ATA B, regression
+U% predictive model 9EM AA @, FAA variables & ala ret Gault Bl AST HT AAT a
+============================================================
+PAGE 626 of 785
+============================================================
+Correlation and Regression Analysis
+
+variable and one or more independent
+variables, allowing for prediction.
+
+_| To predict the value of a dependent variable
+on. based on the values of independent variables and
+|e ee) understand their relationships.
+============================================================
+PAGE 627 of 785
+============================================================
+Research Methodology & Biostatistics ; , a
++ Log-Rank Test: When comparing two or more survival curves, the log-rank deal
+often used to test for statistical significance in survival differences between eroups is
+significant log-rank test (p < 0.05) indicates that there is a statistically significa
+_ difference between the survival curves. nt
+
+trial evaluating the effectiveness of two cancer treatments, the Kaplan
+‘treatment groups might show that patients on Treatment A tend to
+those on Treatment B. The log-rank test could confirm whether the
+
+val are statistically significant.
+
+a type of graph used to display the relationship between
+
+‘diagram:
+idual data point, showing the values of two
+the other on the y-axis).
+
+d strength of the relationship between the
+
+able increases, the other tends to
+
+creases, the other tends to
+
+Si,
+
+y with no clear pattern.
+============================================================
+PAGE 628 of 785
+============================================================
+i
+
+604 Correlation and Regression Analysis
+* Toassess the impact of different factors (¢.g., treatments, age) on the time to the event.
+Kaplan-Meier Method:
+
+The Kaplan-Meier (KM) method is a non-parametric approach to estimate the
+
+survival function. It is Widely used in clinical studies to plot survival curves, which show
+the proportion of individuals surviving over time,
+
+The Kaplan-Meier survival function is estimated using the following formula:
+s n,—d,
+=yTj]|/+—
+50 nl N;
+where:
+
+S(t)is the estimated survival probability at time t.
+n,is the number of individuals at isk just before time t,.
+
+d, is the number of events (e.g. deaths) at time f
+
+Application:
+
++ Clinical Trials: The Kaplan-Meier method is commonly used to analyze the time to
+death or time to relapse for patients receiving different treatments.
+
+‘ Epidemiology: It helps estimate the survival probability of individuals exposed to a
+particular risk factor overtime.
+
++ Engineering: Known as reliability analysis, it is used to estimate the time until failure
+ofmechanical systems or components.
+
+Interpretation:
+
+‘ Survival Curve: The Kaplan-Meier survival curve is a step-function that shows the
+estimated probability of survival overtime.
+© Example: In a study comparing two cancer treatments, the Kaplan-Meier curves
+Could show that patients receiving Treatment A have a higher survival probability
+Over time than those receiving Treatment B.
+
+Median Survival Time: The median survival time is the time at which 50% of the study
+Population is expected to have experienced the event (e.g., death or relapse). This is often
+More informative than the mean survival time in skewed data.
+
+Censoring: Individuals who do not experience the event by the end of the aed or ee
+ate lost to filowu are censored. The Kaplan-Meier estimator accounts for eee
+Observations its they contribute to the survival estimates for the period during
+
+Which they were observed.
+============================================================
+PAGE 629 of 785
+============================================================
+Research Methodology & Biostatistics 60
+Interpretation: en ee: js
++ Coefficients (p): The logistic regression coefficients indicate the direction and
+magnitude of the association between the predictor variable and the log odds of ti
+outcome.
+o Aposi
+o Anegative coefficient decreases the odds of th
+- Odds Ratio (OR): The exponentiated coefficient (e”) represents the odds ratio. AnORs
+1 means the predictor increases the odds of the outcome, while an OR < 1 means it
+
+decreases the odds.
+o Example: Ifthe odds ratio for smoking is 2, it means smokers have twice the odds of
+developing a disease compared to non-smokers.
+
+© P-value: This indicates whether the predictor variable is statistically significant. Ap.
+value < 0.05 typically suggests that the variable has a significant effect on the
+
+tive coefficient increases the odds of the outcome.
+e outcome.
+
+outcome.
+
+Example:
+In a study examining the probability of diabetes (yes/no) based on age, BMI, and physical
+activity, logistic regression would help determine how these factors predict the likelihood of
+developing diabetes. The odds ratio for BMI might reveal, for instance, that each unit
+increase in BMI increases the odds of diabetes by 10%.
+
+sitateen fae ws aifernta fate @ freer seat wea at afte cada =X SK Binomial
+dependent variable (#8 8i/aél) & sta aaa aise He & foo fear ara 21 ae Talc alee,
+focus atk Ufemtaist F carr wa a saan at art 2, Sa fess aA tard ar aeas St ware
+fou) oitatees falar & aed Wie a Fe Vel deat @ fH cada ae Ha oho Sl Svs Sl WATT
+ara HN odds ratio FAH ATT TEM Bet 2] Sas fore Ser Sl cada, Hi aedaifshraha a eM, Hk
+Wate aaa sree Set ret oT Te SATA Bla |
+
+Concept of Survival Analysis:
+Survival analysis refers to a collection of statistical techniques used to analy2e
+
+time-to-event data, such as the time until death, relapse, recovery, or failure of a system.
+
+The unique feature of survival data is that it often involves censored data, where the even!
+
+interest has not occurred for some individuals by the end of the study period.
+
+The main objectives of survival analysis are:
+
+* Toestimate the survival function, which gives the probability that an individual suv"'
+
+beyondacertaintimepoint |
+============================================================
+PAGE 630 of 785
+============================================================
+Advancements in the field of research in AYUSH and Safety Aspects
+
+re tory technique used to separate and analyze mixtures by
+
+liquid coated ona solid surface.

@@ -1,0 +1,436 @@
+# CHUNK 25/53 — Pages 361 to 375
+
+============================================================
+PAGE 361 of 785
+============================================================
+>
+
+336 : Fundame
+Advantages: ta OF
+* Provides a more accurate measure for datasets with exponential growth,
+
+* Less affected by extreme values than the arithmetic mean.
+Disadvantages:
+
++ Cannot be applied to datasets containing zero or negative values, as the geom
+
+mean of such values is undefined.
+
+* More computationally intensive than the arithmetic mean.
+3. Harmonic Mean
+
+The harmonic mean is the reciprocal of the arithmetic mean of the reciprocals ofth
+dataset. It is most appropriate for situations where the dataset consists of rates, ratios :
+when values represent some form of distance or speed. a
+Applications:
+
+¢ Commonly used in calculating average rates (such as speed) when the distance is,
+same for each period. i
+Used in finance to calculate the price-to-earnings (P/E) ratio across differs
+
+iy
+
+et
+
+A HAMA Mra Slat &, Pile FES outliers Wa Hl AH
+wera F say fren stat 21 Harmonic Mean a 43a
+
+ufasra,
+rat Ser & HR stk far gs sree ae eee STAT 21 FA
+: Mode, Arithmetic Mean #1 gar Hh
+
+its sim licity, it may not always provide#
+ases, the median becomes 2
+
+| equal halves, where 50% i
+r skewed distributions 0“
+============================================================
+PAGE 362 of 785
+============================================================
+ch Methodology & Biostatistics
+» Mean = 2(Xf/f)= (36+48+52 4
+
+335
+144+ 239)
+= 510/40 )/(12+6+4+8 +19)
+Mean = 12.75
+ometric Mean
+
+Geometric Mean(GM )= ex, Xx, X...x Ie ( [|
+a fa)
+» are the values in the dataset.
+
+> mean is most suitable for datasets that exhibit exponential growth or
+icative in nature (such as financial returns, population growth, or
+
+etic mean, it reduces the impact of large outliers because of its
+approach.
+
+‘a company over three years: 10%, 20%, and 30%. To calculate
+
+esto decimals: 0.10, 0.20, 0.30.
+arate 1.10, 1.20, 1.30
+
+0x 1.20 1.30=1.716
+
+=3 hence take cube root:
+
+iM, 1.19-1 =0.19
+into percentage, 19%
+owth rate is approximately 19%,
+
+in finance, economics, and environmental studies to analyze growth
+
+stments, and concentrations,
+aa f i those that grow
+comparing variables of different scales or thos
+
+o- i aa
+============================================================
+PAGE 363 of 785
+============================================================
+oN
+
+340 Fundamentals of g.,
+ty
+
+Example
+Calculate the mode in the following grouped data:
+
+Class Frequency
+0-5 8
+12
+Hes
+6
+10
+9
+From the given table,
+
+o Thehighest frequency = 12
+This value lies in the interval 6 -10. Thus, it is the modal class.
+
+(o)
+o Modalclass=6-10
+o 1=Lowerlimit ofthe modal class = 6
+o h=Size ofthe class interval = 5
+o f,=Frequency ofthe modalclass =12
+o f,=Frequency ofthe class preceding the modalclass =8
+o f,=Frequency of the class succeeding the modal class = 6
+3 12-8
+Mode Beas: aus XG)
+
+=6+(75)%5 = —6+2=8
+
+e Therefore, the mode is 8.
+Advantages and Disadvantages of Mode
+Advantages:
+
+* Canbeused for categorical, ordinal, and continuous data.
+¢ Notaffected by extreme values.
+¢ Easy to compute for small datasets.
+Disadvantages:
+* Notall datasets have a mode.
+* May be multiple modes, complicating interpretation.
++ Difficult to apply in continuous datasets without grouping.
+
+A fi ge re ee wr i Fee we
+er Aiterte trom nt erent
+
+—_ |
+============================================================
+PAGE 364 of 785
+============================================================
+esearch . Methodology & Biostatistics 339
+ation of Mode
+can be calculated depending on the nature of data.
+
+Data
+
+ng the age of 10 research subjects as, (in years):
+25,27, 24, 25, 29, 24, 24, 28, 28
+
+4, 25:2, 27:1, 28:2, 29:1
+
+Jere, the observation 24 has the highest frequency and hence modeis 24.
+e weight of 10 research subjects as (inkg):
+57,54, 45, 49, 44, 39, 50, 52
+
+the data is arranged in an order (ascending or descending)
+44,45, 45, 49, 50, 52, 54,57
+
+the observation frequency is as follows:
+h 44 & 45 have equal & the highest frequency and hence itis bimodal.
+d data, it is not possible to calculate the mode by looking at the
+
+ly, modal class (class with maximum frequency) needs to be identified.
+.a value that lies in the modal class and is calculated using the formula,
+
+xh
+
+modal class.
+
+ss interval (assuming all class sizes to be equal)
+modal class
+
+class preceding the modal class
+
+f the class succeeding the modal class
+============================================================
+PAGE 365 of 785
+============================================================
+i : Fundamentals of Static:
+dvantages and Disadvantages of Median Isticg
+Advantages:
+- Notaffected by extreme values or outliers.
+e Applicable to ordinal and skewed data.
+* Canbeused for qualitative data.
+a + Does not consider all data points.
+q * Morecomplex to calculate for larger datasets.
+* Cannot be easily used for further statistical computations.
+
+Although the median effectively handles skewed data, sometimes, the most frequent!
+in a dataset—known as the mode—provides important insights, eccdlh
+
+its the most frequent value in a dataset. It is particularly useful for
+other measures of central tendency (mean and median) are not
+============================================================
+PAGE 366 of 785
+============================================================
+ch Methodology & Biostatistics
+
+"4, Length of Hospital Stay: The number of
+following surgery is recorded as:
+
+10, 15, 12, 14,9, 11, 13,8.
+
+Find the median length of hospital stay.
+
+jeight in Nutrition Study: The wei
+lows:
+
+343
+days spent in the hospital for 8 patients
+
+ghts (in kg) of 6 patients are recorded as
+
+4,7,6,6,5.
+e mode of the pain levels.
+
+£373,152.
+-mode of the data.
+
+0 patients
+patients
+mode of the blood pressure data.
+
+79: 10 patients
+89: 6 patients
+te the mode class of height.
+============================================================
+PAGE 367 of 785
+============================================================
+N
+
+342 Fundamental, of
+120-129: 12 patients Sti
+130-139: 18 patients
+
+140-149: 10 patients
+
+150-159: 6 patients
+
+160-169: 4 patients
+Calculate the arithmetic mean of systolic blood pressure.
+
+4. Patient Age in survey study: A survey study categorized patients' ages into th
+
+© 20-29 years: 8 patients "n
+
+© 30-39 years: 14 patients
+
+© 40-49 years: 20 patients
+
+° 50-59 years: 12 patients
+
+_ Find the arithmetic mean age of the patients.
+
+pe in Obesity Study: A group of patients’ Body Mass Index (BMI) was classi,
+as fo
+
+CuO OO
+
+it
+
+he number of doctor visits 0 ayeal
+
+aL) of 6 diabetic 2
+============================================================
+PAGE 368 of 785
+============================================================
+arch Methodology & Biostatistics
+
+8 PS reat a sr fea _
+
+Strengths Best Use Case
+
+Uses all data points, Sensitive to Symmetrical
+
+useful for further outliers distributions,
+
+Statistical analysis continuous data
+| Not affected by Does not
+
+Skewed distributions,
+
+Outliers, good for - ordinal data
+
+Skewed data
+
+| Works with categorical
+| and ordinal data
+
+consider all data
+points
+May have no or
+
+Categorical data, data
+multiple modes
+
+with repeating values
+
+tween mean, median, and mode depends on the dataset's distribution.
+ffective for symmetrical data, the median provides better insight into
+R e mode is useful for categorical data.
+
+udy: A study of 7 patients recorded their heart rates (beats per minute)
+8, 90, 75, 85, 78.
+
+ic mean heartrate.
+evels: The cholesterol levels (in mg/dL) of 6 patients are recorded as
+25,240, and 200.
+
+‘ithmetic mean cholesterol level,
+
+; ; 0 patients with
+s Hypertension Study: In a study of 5 P
+oie blood pressure (in mmHg) was grouped into classes as
+============================================================
+PAGE 369 of 785
+============================================================
+become important, as they allow the physician to quantify )..
+
+the dataset. Although easy to calculate, the range ony
+: Se eee mmrrve Sor larger datasets with
+============================================================
+PAGE 370 of 785
+============================================================
+ability, also known as dispersion or spread, refers to how much the data in a
+pread out. It measures the extent to which individual data points differ from one
+
+m the mean. In research, understanding variability is crucial because it helps
+behavior of the dataset, making it easier to generalize results to a broader
+
+a pie eee Low variability
+
+Medium variability
+
+High variability
+============================================================
+PAGE 371 of 785
+============================================================
+Fundamentals of Si
+astudy ofsleep patterns, ie sleep durations (in h, Ou) tats
+
+a fg
+============================================================
+PAGE 372 of 785
+============================================================
+odology & Biostatistics 349
+
+imple 1:
+test scores of 10 students (out of 100) are: 60, 65, 70, 75, 80, 85, 90, 95, 100,
+
+To find the 25th percentile:
+p= AHO) W975
+
+corresponds to the 3rd value in the ordered dataset, which is 70.
+
+70 marks are better than 25% of the students. 75% of students scored higher
+(Note: By interpolating method using 2.75, we can get exact marks as
+ce the medical scholars need only basic level understanding, interpolation is
+
+of 8 students with scores of: 50, 55, 60, 65, 70, 75, 80, 85, the 75th
+
+pie 75(8+1 =6.75
+
+tf 100
+
+nds to the 7th value, which is 80.
+marks is better than 75% of students. 25% scored higher than this.
+
+patients has the following cholesterol levels (in mg/dL): 190, 195,
+
+e 12th value, which is 280.
+Ais higher than 90% of the patients' cholesterol levels.
+help ‘us understand how data points compare to one another, they
+each individual point is from the central value. This is where mean
+sasures the average distance of each data point from the mean,
+
+the dataset.
+
+fon is the average of the absolute differences between each data
+provides a simple way to understand how much variability exists in a
+
+1 Deviation= > |x-H1!
+n
+============================================================
+PAGE 373 of 785
+============================================================
+348 mai
+3. Example 3: me Stat
+Test scores of 8 students are: 55, 60, 65, 70, 75, 80, 85, 90.
+
+E + First Quartile (QU) eae
+. Third Quartile (Q3) = 825
+SOR, = 825-625 = 20.
+
+Interpretation: The middle 50% of students' scores vary by 20 points.
+
+uartile range focuses on the central 50% of the data, somes;
+ribution across the entire dataset. Percentiles are a tetas
+Ol for
+
+to 100 equal parts, showing where an individual data 5;
+: i
+
+acertain percentage of observations fall,
+ofthe data points are below this value.
+
+2 bi low which
+============================================================
+PAGE 374 of 785
+============================================================
+: 347
+interquartile Lebel 3 (IQR) provides a more robust measure of variability than the
+; focusing on the middle 50% of the data. It eliminates the influence of outliers by
+
+nsidering the distance between the first quartile (25th percentile) and the third
+(75th percentile).
+
+Interquartile range
+
+Ql Q2 Q3
+
+f 12 patients with recovery times (in days): 2, 3, 4, 5, 5, 6, 7, 8, 9,
+
+ls of the middle 50% of the patients are
+============================================================
+PAGE 375 of 785
+============================================================
+Fun
+
+a sample) or by N (for a population):
+th a sample, divide the sum of squared deviat,
+jom). If working with apopulation, divide byN, S by,
+
+ty

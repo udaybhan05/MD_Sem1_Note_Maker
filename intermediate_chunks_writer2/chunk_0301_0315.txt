@@ -1,0 +1,757 @@
+# CHUNK 21/30 — Pages 301 to 315
+
+============================================================
+PAGE 301 of 447
+============================================================
+for Ay
+heads of Central Tendency
+
+ts its of Mode
+
+J misill defined, and it js yoy Always
+2 Itis HOt used OM all obseryayi”® POSibe ‘alas
+
+4 The exact location is oft¢, ber,
+4 Ihisrarely used in medical stygi
+
+$ The rude mode is an unstahje q
+
+Use of Mode- ye OOF
+J, When @ quick and approximate Sure of ¢
+2. When the measure of centray tendency Should bein as
+
+eg.
+insreeking of average wage given in @ certain indust
+
+soil wage under specified conditions
+(@) When we have to say which disease
+De cringe i ‘more prevalent in some Specified place in
+Bair is used to fx Up the incu
+ee rine "ubation peroid Of diseases, the duration of inf
+Calculation of Mode-
+1. Ungrouped Data-Mode can be located very easily by Simple secrutiny or obser-
+
+e
+distribution a
+ha
+
+vee
+eg
+() The age in months of infants admi
+4,3,10,11,1,1,7,1
+The observation “1° comes thrice & hence
+
+Mode =1
+Mode is denoted by M, orZ,
+yy, More Than one Mode-The age of infants admitted with diarrhoea is given
+
+ited with diarrhoea was recorderd as follows,
+
+istribution is
+
+Azein moths-4,3,10,10,9,8,8,7.11
+Ske Observation “10° and ‘8° come twice hence this ungroupted series has two
+
+odes
+
+1088
+Mode-The age in months of infants admitted with diarthoea is given below.
+
+7,9, 3,37 s <
+
+2 of ready
+
+Scanned with CamScanner
+============================================================
+PAGE 302 of 447
+============================================================
+296 Basics of Research Methodology and Medical Statisties for Ayurvedic Seu.
+
+In this series all the observation are repeated in equal number of times
+
+Hence there is no mode
+Z= nill or no mode
+(iv) Grouped data-
+
+ZaL+ phen
+
+Z= mode
+
+L = The lower boundary of mode class (Mode class is the class in which
+} mum frequnecy lies)
+
+£ = The frequency in the class just preceding the mode class
+
+£ = The frequency in the class just succeeding the mode class
+
+i = The class interval.
+
+eg.
+
+‘Mode class = 55-60 in which maximum frequency lies ie. 40
+L=55 (Lower boundary of mode class)
+
+§-2
+gots
+
+Scanned with CamScanner
+============================================================
+PAGE 303 of 447
+============================================================
+Which the
+© ma
+
+dene
+
+of Central T
+
+3: MEDIAN
+‘when all observation of a variable
+
+the middle observation is known as me
+ig eeiam and 50% will be larger
+Gi The median is defined as the midale»
+father in ascending or descendi
+ves. Median is also known a
+
+<3 Calculation of Median-
+
+0}
+
+most observation, if th
+ation, if the val
+
+order. It divides the total
+
+‘SO percentile” value :
+
+n= no- of observations
+Ungrouped data-
+( For odd number of observations-
+
+M= eet term
+
+eg. marks scored by five students is as
+62,61,60,62,0
+
+‘Now arrange the series in ascending order”
+0,60,61,62,62
+
+For even number of observation- The average of the just preceding and just
+
+th :
+succeeding term of 8 ib term, if observation are arranged in ascending or descending
+2
+
+onder.
+eg. Sytolic blood pressure of 6 individuals is as-
+
+110, 120, 115, 118, 124, 130
+
+Arrange the series in ascednig order
+
+2 ilo, 115, 118, 120, 124, 130
+
+Scanned with CamScanner
+
+ma ettn
+============================================================
+PAGE 304 of 447
+============================================================
+238 = 119
+
+So median is 119 mm Hg,
+
+eon
+
+1 i
+3.5" trem
+
+hy Methodology
+
+1d Medical Statisties for Ayur
+
+i.e, Average of 3rd and 4th trem
+
+L=Lower boundary of the median class
+N =Total number of frequency
+m= Cumulative frequency upto median class
+
+f= Frequency in the median class
+
+i = Class interval
+
+In this case the ‘Median class’ is defined as the class in which N/2 Lies
+
+eg
+
+(a) The distribution of dosage of drugs administered for 100 patients is as.
+
+Dosage (mg)
+200-300
+300-400
+400-500 (m)
+500-600
+600-700
+
+Total
+
+No. of patients | c.f. (m)
+10 10
+20 30
+50 80
+12 92
+Po 8. St 1900
+100
+
+Median class = 400-500
+
+(Frequency upto median class)
+
+N=100
+L=400
+m=(20+10) = 30
+
+f=50 (Frequency in median class interval)
+
+i= 100 (Class interval)
+
+ace
+M=L+2°™ \;
+
+Scanned with CamScanner
+============================================================
+PAGE 305 of 447
+============================================================
+ies.
+
+as-
+
+wi
+
+400+
+
+50-30
+m= 400+ =“sp * 100
+
+n= 400 +20% 2400+ 40~ 440 mp
+<p median is 440 mg
+()
+Class interver Frequency
+scores z
+131.5-135,5 °
+127.5-131,5 - a
+123.5-127.5 2
+115.5-119.5 49 =r
+111.5-115.5 27 175
+107.5-111.5 18 193
+103.5-107.5 7 200
+Total N=200
+Median class = N/2
+= 200/2 = 100
+The 100 lies in class 115.5-119.5
+So Median class = 115.5-119.5
+
+"L (exact lower limit of class interval) =115.5
+lative frequency) = 7418427 = 52
+—_N(Total frequency) 00
+
+_ F(fiequency of median class) = 49
+(class interval) =
+
+Scanned with CamScanner
+============================================================
+PAGE 306 of 447
+============================================================
+Basics of Research Methodology and Medical Statisties for Ayuryeg
+
+(©) Distribution of haemoglobin level of 50 patients
+
+No. of Patients
+2
+
+3
+
+15
+
+20-Median calss
+10
+50
+
+Median class = N/2
+
+50/2 = 25, which lies in class 10-12
+
+‘So Median class = 10-12
+
+L (Exact lower limit of class interval
+
+‘on which median lies) =10
+
+m (Cumulative frequency upto the =2+3+15 = 20
+Median )
+
+£( frequency of median class) =20
+i ( class interval) =2
+
+=m
+
+N
+m=L+Z xi
+if
+
+50
+
+=10+2 x2
+
+20 y g
+
+= 10 + 25-20 = 100+5 = 105 = 10.5
+10 0
+
+10 iT
+M=10.5 ¢m%
+_(Note- Median class isthe class in which jes )
+
+the only average to be used while d
+
+d for determining the typical value ian problems concerning wa
+
+en
+
+Scanned with CamScanner
+
+but still can be arranged ih ascending form or de
+============================================================
+PAGE 307 of 447
+============================================================
+—
+
+Central Tendency
+
+4. Iris not affected by extreme observa
+
+5 Median can be determined ray
+6 Median is applicable for both qualitative & quan
+Demerits of Median- "
+
+Itis not representative, as doesn't involve all observation
+
+2 Iris not the arithmatic
+In case of even number of observati
+servations, median can't be detern
+
+sperely estimate it by taking the mean of two middle terms
+Graphical Presentation of Median-
+
+Ya
+
+N
+> Pp
+
+Median” *
+
+Quartiles-
+The value which divides the given data into four equal parts when ovbservations
+
+se arranged in order of magnitude are known as quartiles
+These are denoted by Q,, Q., Q,
+
+50%. Median. 50%.
+Q Q Q
+Lower/First  Middle/ Upper!
+Quartile Second 3rd
+Quartile Quartile
+25%. 50%. 15%.
+
+__Q- First quartile or lower quartile will have 25% observations of heights falling on
+lisleft and 75% on its right.
+
+Q,- Meidan or 2nd quartile will have 50% abservations on el
+
+Scanned with CamScanner
+============================================================
+PAGE 308 of 447
+============================================================
+302 Basics of Research Methodology and Medical Statistics for Ayurvedic so,
+
+N
+q-4
+Q.-3rd quartile or upper quartile will have 75% observations on its left and
+its right
+3N
+Q-a8
+Quintil
+
+The value which divides the given data into five equal parts when obs
+arranged in order of mrgnitude are known as Quintiles
+Quintiles are four in number
+
+0 2% 40 60 80 100
+aaa a
+First Second Third Fourth
+Deciles-
+The value which divides the distribution into ten equal parts is called Decile, They
+are nine in number.
+
+10 20 30 40 30 6 70 8 90
+D, D; D, D, D, D, D, D, D,
+Percentile-
+The Values of a range which divides the total observations by an imaginary line
+into two parts expressed in percentages such as 10% and 90% and 25% & 75% etc ae
+called percentiles. In all there are 99 percentiles
+
+Percentiles or centiles are values in a series of observations arranged in ascending
+order of magnitude which divide the distribution into 100 equal parts. Thus the medianis
+the 50 percentile. It has 50% observations on either side.
+
+Percentiles are the measure of locations. These give the location of an observatica
+in a series of ascending order
+
+10percentile should have 10% observations on left are 90% to the right.
+
+In India, if childern at age 3% years form the 10Percentile, it means 10% of enti
+Population is below 31 years of : age and 90% is above that age.
+
+Graphic method to locate the percentile-
+Cumulative frequnecy diagram or Ogive diagram is used to locate percentile To
+
+ate @ percentile, one has to draw a perpendicular from the mid point of frequency 0"
+Osive, the point of intersection indicaties Q, .Q value.
+
+Scanned with CamScanner
+============================================================
+PAGE 309 of 447
+============================================================
+for Ayurvec
+——
+
+Onits 1eR ang
+
+nen obser ay
+
+lled Decile. Tp,
+
+n imaginary line
+te are
+
+ed in ascending
+s the median is
+
+an observation
+
+cht.
+10% of entire
+
+ercentile. 1
+uency on the
+
+rcentral Tendency
+iple-
+
+50, i.e. 50" observation
+
+100, i.e. 100" observation
+
+= 150, i.e. 150° observation
+
+= 20, i.e.20* observation
+
+30720 ~ 10.i.e. 10" observation
+
+= 40, i.e. 40° observation
+
+Percentiles are good measure of location.
+Arithmatic method to locate percentile-
+‘The median, quartile and percentile values are obtained from the cumulative fre-
+‘pany table,
+
+— cumulative frequency distribution table (A), Let us find median/Q
+ated
+
+() Median (Q,)-
+
+9 = 100" observation
+
++100 observation lies in the height group 170-172cm
+“he cumulative frequency up to the height less than 170cm is 81
+
+Q
+
+Scanned with CamScanner
+============================================================
+PAGE 310 of 447
+============================================================
+Basics of Research Me of ¢
+
+| Height ofgroups | Fr
+
+160-162
+
+Py 162-164 15 25
+| 2
+1 W
+
+Q 61 |
+81
+a 107
+136
+Q 166
+188
+200
+
+L,= Lower boundary of median class Git)
+N= Total frequency
+m,= Cumulative frequncy up to median class
+f,= Frequency in median class
+Class interval
+| Q
+{ Q
+| ai] ;
+} Q,(Median) = 170 +2
+(i
+=170+ 10 x2
+
+= 170419. 9 38
+0 +32 2 I70+5—
+
+Scanned with CamScanner
+============================================================
+PAGE 311 of 447
+============================================================
+;
+
+50-42 |
+ip *2
+16
+pots
+Q, = 166.84 cm
+
+(ii) Q, (Grd Quartite)-
+
+L,=174
+m,= 136
+£=30
+i=2
+
+150-136,
+Q=174+ 30 -
+28
+= 1744-28.
+Ben 30
+
+Q=17493 cm.
+
+(i) Tenth percentile (p,,)-
+N_ 2
+
+nate ST = 20th observation
+
+Mes in the group 160-164 cm,
+
+me oN
+At,+10°™ ,;
+cca
+
+Scanned with Ca
+
+mScanner
+============================================================
+PAGE 312 of 447
+============================================================
+Basics of Re:
+
+h Methodology and Medical Statistics for Ayurvea
+
+P 20-10,
+P= 160+ 20218 «9
+
+P= 160 +=2
+
+P,, = 163,33 em
+
+General formulla for Quartiles and Percentiles:
+
+Quartiles =}
+
+Percentiles =|
+
+1 | Application and use of percentiles-
+| 1. Location of a percentile e.g. P,,, P,, etc
+| 2. Location of a quartile e.g, Q,, Q,,Q,
+3. Comparison of two percentiles in two different samples.
+4, To study growth in any factor e.g. Height, weight etc.
+5. As a measure of dispersion.
+
+Scanned with CamScanner
+============================================================
+PAGE 313 of 447
+============================================================
+Measure of Variability or
+ure of Dispersion oy Meg
+
+eas!
+
+arial
+avabilty is « measure of the spread of da
+
+ow much your scores differ from each other |" the words va
+
+a , i
+ability is also refered
+
+Vast pe i d to as dispersion or spread Dispersion is the value indicat
+
+ee Ceeervations are scattered from the mean of large nea
+of variability helps us in stud; ae
+bility he lying important charecteristics of
+
+ristics of a distribu-
+
+pie theextent 0 which the items vary from one another and roma sameoewnat
+
+‘The important measures of dispersion are-
+1. Range 2. Mean deviation
+
+3, Quartile deviation 4. Co-efficient of variation
+Advantages-
+(i) To dermine reliability of an average
+{i) To serve the basis for the control of variability
+
+{ii) To compare two or more series with regards to their variabili
+(i) To facilitate the use of other statistical measures
+
+Properties of good measure of dispersion-
+“(Easy to calculate & easy to understand
+a, defined
+
+ii) Representative of whole group
+
+_ liv) Less amenable to sampling fluctuation
+le for further mathematical & statistical operation
+
+There are three main types of variability
+> Real variability 3. Experimental variability
+
+=
+
+Scanned with CamScanner
+============================================================
+PAGE 314 of 447
+============================================================
+nd Medical Statistics for Ayurvedigy
+308
+
+1 Methodology
+
+© between cells, individual
+pility- Any difference between cells, oa
+Such a variability is called biological variability
+The natural va ze
+other attributes due to physiological differences amor i
+ject. but the difference noted may be small and is said to occur by chance, is
+cal variability
+Classification-Biological variablilty is divided into four classes,
+(1) Inter-individual variability be
+(2) Intra-individual Variability/Peroidical variability
+(3) Class variability
+
+(4) Sampling variability
+
+(i) Inter-individual variability-It is the dfference between individuals
+ferences in diet, genetics or immune status. For example, one student's height is
+that of another of the same age is 170cm.
+
+(Gi) Intra-individual Variability/ Peroidical variability-The diff ne
+individual over time due to diurnal cycles, dietary variables, ageing etc, In
+ological parameters like temperature, pulse, blood pressure, blood sug
+agni ete is called peroidic or intra-individual variation,
+
+(iii) Class variabilty- The variation between
+Sex, caste, social status etc in various parameters like height,
+Prakrut, doshavastha, sarata, bala etc. is called class variabilit
+(iv) Sampling variabilty- The diffrence b
+viation, proportion etc.) of one sample with the of
+tic and the populaton parameters is called s
+and cannot be avoided. Sampling variabili
+Standard Error. It can be reduced by incresi
+(2) Real variability-When the vari
+defined limits in universe it is called real va
+factor responsible for this kind of varabilty
+smokers and non smokers may be due to
+smoking is the cause of cancer
+
+Standard error of mean and propa
+(3) Experimental variability.
+
+Procedures or defects in the techniques i
+tal variability: They are of three types
+
+Scanned with CamScanner
+============================================================
+PAGE 315 of 447
+============================================================
+re of Variability OF Measure of py
+
+fer’ (ii) Instrumer a
+
+tal error
+() Observer error The error or varias cSt
+4 ObservEReFTOF may be Subjective or gyn Mused
+(a) Subjective-An observer or re
+Samed gj «number oFerTOr8 While noting hum
+
+searcher
+i Particul
+
+. jtive questinons which th ained prope
+lo, Xt sensitive ques Ie subject — i, erty. It a
+‘= ay NOt like to answer ¢
+ele dysfunction, menstrual history/famiy' my anning methods et
+
+(b) Objective An untrained observe
+sence called objectve error. For example er,
+seat, weight, blood pressure, pulse
+
+may record measuresment
+‘or may be added w
+Tate etc. by an observer
+
+The parallax error, due to different
+
+hile recordis
+
+Positions of the observer while reading the f
+
+jeelinathermometer or glass tube or in recording highs weight etc is a type of observer
+e to dig enr0F.
+Coen Tastrumental error-Defects in weighing machine, height measures sphy
+tometer chemical apparatus and other tools may cause undesirable vaiabiite oe a
+nesame | eroriscalled instrumeutal error. :
+
+Physi. (ii) Sampling error-When a sample is not a good Tepresentative of a population,
+
+havsta, J the enor caused by it is called sampling error. Sampling error must be minima proper
+siaistical analysis. Samples must be representative and sufficiently large to withstand ven
+
+n age | tistical tests. smaller the sample size more is the sampling error
+
+ssure, Applicability of variation in ayurveda-
+
+Variabilty plays a major role in Ayurvedic system of medicine. Variation in prakruti,
+
+dde [tala ayu, agni, kostha, Dosa, Dushya, srtoasa, and hetu is seen and each factor i diferent
+atis | having different effects. This variability if considered gives more precision inthe treatment
+ural] ofdiseases. Thus in ayurveda management treatment according to prati- purusha sidhanta i
+ f isimportant.
+i Measures of variability - ‘
+nal (D) Measure of variability of individual observations-
+ng a. Absolute measure of dispersion-
+1 Range 2. Interquartile range
+3. Quartile deviation 4, Mean deviation
+: 5. Standard deviation
+b, Relative measure of dispersion-
+
+5. Coefficient of variation
+
+Scanned with CamScanner

@@ -1,0 +1,631 @@
+# CHUNK 15/53 — Pages 211 to 225
+
+============================================================
+PAGE 211 of 785
+============================================================
+188 Research Types Par {
+
+1. Target Identification and Validation:
+
+©. The first step involves identifying a
+that is associated with a disease. !
+validation to ensure that modulating it will
+
+2. Lead Compound Identification: a
+
+© After validating the target, researchers screen large chemical libraries to identify
+
+compounds (small molecules or biologics) that exhibit activity against th,
+
+target. This step often involves high-throughput screening to test thousands of
+potential leads.
+
+3. Lead Optimization:
+© The identified lead compounds are then chemically modified to improve Various
+properties such as potency, selectivity, stability, and bioavailability. This
+optimization is essential for turning a lead compound into a viable drug
+candidate.
+4. Preclinical Testing:
+© In this phase, the lead compounds undergo in vitro (cell culttire) and in vivo
+(animal model) testing to assess their safety, efficacy, and pharmacokinetics
+(absorption, distribution, metabolism, and excretion).
+5. Clinical Trials:
+© Ifacompound successfully passes preclinical testing, it proceeds to clinical
+trials, where it is tested in humans to evaluate safety and efficacy across three
+phases (Phase I-III).
+
+While the traditional drug discovery process has been foundational in developin:
+numerous therapies, it is often slow, resource-intensive, and has a high failure rate. Modem
+advancements have introduced more targeted and rational approaches to drug discovety:
+which have the potential to streamline this process.
+
+ei arate aan ats aipeen H erie WEST, cits orffrengstert sit sifreaftane eter Fa HET
+Bie 8, cio ae aise ere eh, eee —mre aie TESTA a Tat  aTeh eh 81 aT
+pl Aes Sparel SAT I are chee &, Fore Bee ait waTacHTheeT A Ge el a
+
+molecular target, typically a protein or gen,
+Once identified, this target undergg,
+produce therapeutic effects.
+
+have revolutionized drug discovery, moving away "0"
+to more targeted and precise techniques. its
+ne, methods, and systems biology has significant!
+
+2
+============================================================
+PAGE 212 of 785
+============================================================
+Introduction to Latest
+Trends in Drug Discovery (6:
+and Drug Development
+
+Peer rrr
+
+traditional drug discovery process, covering target
+‘ification, lead optimization, and preclinical testing.
+
+Explores the latest trends in drug discovery, such as rational drug design,
+anti-sense approaches, microarrays, and systems biology.
+
+iscusses modern drug development stages, from preclinical studies to
+linical trials, regulatory approval, and post-market surveillance.
+
+shlights the advantages of modern techniques, including increased
+on, efficiency, and the development of personalized therapies.
+
+Drug discovery and development have been transformed significantly over recent
+decades, shifting from time-intensive traditional methods to more efficient, targeted, and
+precise approaches. This chapter introduces the traditional drug discovery process and the
+latest trends in the field, focusing on rational drug design, anti-sense approaches, and the use
+of advanced technologies such as microarrays, systems biology, and network physiology.
+y, it covers the stages of drug development, highlighting how modern techniques
+
+id enhance the process while ensuring safety and efficacy.
+
+' nal drug discovery process is an extensive and resource-intensive endeavor.
+critical phases designed to identify and develop therapeutics effectively.
+outline key stages in the traditional process, starting from target
+yptimization and preclinical testing.
+============================================================
+PAGE 213 of 785
+============================================================
+Research Types Pa
+
+aaa F sitet at sak ala, BA sig, areata, atte atten anit F fersrfsra ferer er 3 aia
+fairer wore are area meee et eg &) aaa A oTatteraT IHS aeal—ae ™
+Sil, Fae, fhe ora we seventh 18 eet he ee we ae ae TET Yaa a
+ak age F gah Bam aa Hl TTA SHAM SH fee Hara AT AA eI
+
+186
+tty
+
+20 Ooe
+============================================================
+PAGE 214 of 785
+============================================================
+Research Methodology & Biostatistics 191
+
+» Efficiency: Techniques such as high-throughput screening and computational
+
+modeling significantly reduce the time required to identify promising drug
+candidates.
+
+Targeted Therapies: Anti-sense technologies offer targeted gene silencing, opening
+new avenues for treating genetic disorders,
+
+Holistic Understanding: Systems biology and network physiology provide a
+
+comprehensive view of how drugs affect the entire body, leading to safer and more
+effective treatments.
+
+ae
+
+Drug development follows the drug discovery phase and involves turning a potential
+drug candidate into a marketable therapy. This process is crucial to ensuring that a new drug
+is safe, effective, and meets regulatory standards. The drug development process comprises
+Preclinical Development
+
+Before testing in humans, drug candidates undergo extensive laboratory and animal testing.
+
+_« In Vitro Studies: These studies are conducted on cell cultures to understand the
+drug's effects at the cellular level.
+
+__* In Vivo Studies: Animal models are used to evaluate the drug's behavior in a living
+organism, including its toxicity and potential side effects.
+
+nacokinetics and Pharmacodynamics: These studies assess how the drug is
+bec distributed, metabolized, and excreted (ADME) and its mechanism of
+
+g shows promise in preclinical studies, an Investigational New Drug (IND)
+
+.
+
+nitted to regulatory bodies for approval to begin clinical trials.
+
+volves human testing across three phases:
+
+and Dosage): Small groups of healthy volunteers or patients are
+the drug's safety and determine the appropriate dosage.
+
+and Side Effects): Larger groups of patients are tested to
+and monitor for side effects,
+
+and Safety Testing): Large-scale trials are
+fectiveness and gather comprehensive data on its
+============================================================
+PAGE 215 of 785
+============================================================
+c Research Type, Part
+Cell Culture-Based Assays
+
+Cell culture assays have become integral to early-stage drug discovery. These Assay,
+Provide controlled environments to study the effects of drug candidates on human cells,
+
+* High-Throughput Screening (HTS); Automated systems allow for the testing of
+thousands of compounds in parallel, identifying those with desirable effects, such i
+anti-cancer activity.
+
+* Toxicity Screening: Cell cultures also help evaluate the toxicity of Compounds
+enabling the elimination of harmful drugs early in the development process.
+
+Disease Modeling: Genetically engineered or stem cell-derived models of disease,
+allow researchers to study how drugs affect disease progression.
+
+Systems Biology
+
+Systems biology takes a holistic approach to understanding the complex interaction,
+within biological systems, considering entire networks of genes, proteins, and metabolic
+pathways instead of individual targets.
+
+* Understanding Complex Diseases: Diseases such as cancer and neurodegenerative
+disorders involve multiple genes and pathways. Systems biology helps researchers
+understand these complex interactions and find better drug targets.
+
+¢ Predicting Drug Interactions: By modeling biological networks, scientists can
+predict how drugs will interact with multiple pathways, foreseeing potential side
+effects or synergistic effects.
+
+Network Physiology
+
+Network physiology emphasizes the connections between different organ systems an!
+their regulation through complex networks, including neural, endocrine, and metabolic
+pathways. This approach is crucial for understanding the systemic effects of drugs.
+
++ Multi-System Drug Effects: Drugs often influence multiple organ system
+simultaneously. Network physiology helps predict these effects, minimizing adve™
+reactions and optimizing therapeutic outcomes.
+
+Personalized Medicine: By understanding variations in physiological net"
+
+een individuals, researchers can develop personalized therapies that account"
+
+s unique response to treatment,
+
+Modern Techniques in Drug Discovery
+============================================================
+PAGE 216 of 785
+============================================================
+Research Methodology & Biostatistics 189
+increased the precision and efficiency of drug discovery processes, improving success rates
+while reducing costs.
+
+Rational Drug Design
+
+Rational drug design leverages detailed knowledge of a biological target's structure and
+function, allowing for the creation of molecules that interact with the target more precisely.
+
+Unlike traditional methods that often rely on large-scale screening, this approach offers
+increased specificity and efficacy.
+
++ Structure-Based Drug Design (SBDD): This method uses the 3D structure of the
+target protein, often determined through X-ray crystallography or NMR
+spectroscopy, to design drugs that bind specifically to the target.
+
+. Computational Drug Design: By employing molecular docking and simulations,
+scientists can predict how potential drug candidates will interact with the target,
+optimizing compounds before experimental testing.
+
+Anti-Sense Approach
+
++ The anti-sense approach targets diseases at their genetic roots by inhibiting gene
+expression. By focusing on the genetic cause of diseases, particularly those caused
+by overactive or mutant genes, this method shows promise in treating conditions
+such as genetic disorders, viral infections, and certain cancers.
+
+_ Mechanism: Anti-sense drugs consist of short strands of nucleic acids that are
+
+complementary to the messenger RNA (mRNA) produced by a target gene. These
+drugs bind to the mRNA to stop the production of proteins that cause disease.
+
+Applications: This approach has shown promise in treating genetic disorders, viral
+nfections, and cancers by silencing aberrant gene expression.
+
+ays and Macroarrays
+
+rays and macroarrays enable the simultaneous analysis of thousands of
+or proteins, providing crucial insights into potential drug targets. Microarrays
+
+icularly useful for monitoring gene expression levels across multiple genes,
+‘oarrays are employed ona larger scale, facilitating the rapid screening of
+
+s; These tools enable the monitoring of gene expression levels across
+enes simultaneously, helping identify disease-associated genes and
+
+{by drug treatments,
+jlar to microarrays but on a larger scale, macroarrays are
+screening thousands of drug candidates, enabling rapid
+============================================================
+PAGE 217 of 785
+============================================================
+\
+
+earching literary
+
+The term Manuscript is derived from the Latin words “Manu” (hand) and “Scriptus”
+(written), meaning a document written by hand.
+
+° Logy refers to the "study of".
+
+A manuscript is any handwritten document on materials such as paper, bark, cloth,
+metal, palm leaves, etc., that is at least 60/75/100 years old (as per different opnions)
+and has scientific, historical, or aesthetic significance.
+
+* The study of manuscripts, which involves identification, collection, preservatio":
+cataloguing, and interpretation to extract knowledge.
+
+_ Incase of Ayurveda, Ayurveda Manuscriptology can be defined as “The branch 0
+basic research which deals with mapping, identification, collection, conservat!™
+preservation, digitization, cataloguing, collation, editing & publication °
++h have relevance to the subjects of Ayurveda”.
+
+preservation of ancient manuscripts, plays @ tee
+ms such as Ayurveda. Manuscripts are 00")
+============================================================
+PAGE 218 of 785
+============================================================
+Research Methodology & Biostatistics 193
+
+Phase II Clinical Trials (Efficacy & Side Effects)
+Phase III Clinical Trials (Large-Scale Testing)
+
+v
+
+Regulatory Approval (NDA/MAA Submission)
+
+v
+
+Post-Market Surveillance (Phase IV)
+
+able mmarizing the Drug Discovery and Development Process
+Key Activities
+
+Identify molecular targets DG eee
+associated with disease disease mechanisms
+
+Screen compounds for activity | Identify potential drug
+against the target candidates
+
+Chemically modify lead Increase potency,
+compounds to improve properties| selectivity, and stability
+
+Conduct in vitro (cell cultures) Assess safety and efficacy
+and in vivo (animal models) before human trials
+testing
+
+Test on a small group of healthy |Determine safety and
+volunteers or patients appropriate dosage
+
+Test on a larger group of patients |Evaluate efficacy and
+with the condition monitor side effects
+
+Large-scale testing on 1000-3000}|Confirm efficacy and
+patients monitor for adverse effects
+
+Submit all clinical and preclinical] Obtain market approval
+data to regulatory agencies
+(NDA/MAA)
+
+Ongoing monitoring of long-term) Detect rare side effects
+. | safe d efficacy after the drug | and new indications
+============================================================
+PAGE 219 of 785
+============================================================
+Research Types Pan
+192 }
+Regulatory Approval ; sh
+; ncies such as th
+Once clinical trials are complete, data is submitted to regulatory age eh Ay
+EMA for approval.
+
+Q New Drug Application (NDA): ee a. includes all data on the du
+anufacturing process.
+oO Reine eae ae review the data, and ifthe drug meets Safety a, ;
+efficacy standards, itis approved for market use.
+
+Post-Market Surveillance (Phase IV) a
+
+Even after approval, the drug undergoes continuous monitoring to detect long-ter,
+effects and rare side effects. This phase ensures the ongoing safety and effectiveness ofp,
+drug.
+
+state Saris afer 9 carats wiper st oreattes espihin fetter a erat aftr ofa
+adie cartal 4 ik saya fear, fred aritzateish, eeaeaa fetta sin Reeera arate
+WTS 81 THE vafeal A tret gu feoea, Wa Ah, site sia factor & fete ewes 5
+Sra MT 21 et eat-srenfta ser sik fers arias gar a wareftar sik fas
+Fecayel ara ser He &, aes teas fefsratcish carsit & ag—worreft sera at aH fi aee
+cid 81 cal fercore siren, ifseatad sik feutina war, Pars eitepia, sit deen fis
+& Flea @ carat al Geen sie weraaftar ghar ae a
+Conclusion
+
+The integration of modern techniques in drug discovery and development has
+significantly enhanced the precision, speed, and success rates of developing new therapies.
+By leveraging advanced approaches such as rational drug design, anti-sense technologies,
+
+and systems biology, researchers are now able to create targeted treatments that are salt,
+more effective, and increasingly tailored to individual patients’ needs.
+
+Drug Discovery Process
+Y
+============================================================
+PAGE 220 of 785
+============================================================
+} A ethodology & Biostatistics
+4 Metal: Bronze, Copper, or
+religious declarations, or im istori re
+i portant historical
+engraved with sharp instruments, fenrlg afiinracerrteiy
+ie _ Paper: By the medieval period, paper became more common, especially in northern
+
+__ India, with influences from Persian and M :
+wwere 0 Ren bound in book form, ughal traditions. The paper manuscripts
+
+197
+gold plates Were occasionally used to write edicts,
+
+1, Gutka:
+
+© Size: Usually very small, ranging from about 4 x3 inches to 6x4 inches.
+0 Use: Primarily for personal use or devotional purposes, such as daily
+ae recitations. The compact size made them easy to carry in pockets or bags.
+© Size: Typically 12 x 4 inches or 10 x 6 inches, with variations depending on
+
+the script and content.
+
+© Use: Commonly used for religious texts, scriptures, and educational
+materials. The long, horizontal format was ideal for writing Sanskrit and
+other ancient scripts.
+ommentary Manuscript):
+Size: Varies depending on the size of the original manuscript it accompanies.
+_ Usually similar in size to the main text, around 12 x 6 inches.
+Use: This was typically written in smaller handwriting alongside the main
+text or in separate volumes.
+arge Manuscripts):
+»- Larger manuscripts, often 18 x 12 inches or more.
+
+were used for comprehensive religious, philosophical, or
+ic works, Granthas were often highly decorative, meant for
+, temples, or royal courts,
+juscripts:
+y 15t024 inches long and 2 to 4 inches wide.
+size was dictated by the natural dimensions of palm leaves, which
+inscribed, and bound with strings to form long strips. These
+in southern India for religious and literary texts.
+
+-
+============================================================
+PAGE 221 of 785
+============================================================
+196 Research Tyne, Pa
+therapies are being re-examined, manuscripts are invaluable in providing the foundati
+knowledge needed to revitalize these practices.
+The Need for Preservation
+
+The relevance of manuscriptology is not only academic but also cultural. Presery;
+these texts ensures that future generations can access and learn from the wealth of knowlede
+they contain. With the advancement of digitization technologies, there are increasing eff
+to digitize manuscripts, making them more accessible to scholars and practitioners aroun,
+the world. However, the process is slow, and the need for trained professional, it
+manuscriptology continues to grow.
+
+Ong}
+
+Thus, manuscriptology is a field that bridges the past with the future by Safeguarding
+ancient knowledge and making it available for modern research and practice. It fae
+significant challenges, but with continued interest and effort, it holds the potential to unlog,
+valuable insights from traditional systems that have endured the test of time.
+
+augiotienes sets oroghettal apr ses 2, fread Sra Vea, AAMT SIN CATT am
+SURG TM I Gor feat are 2, fasts arqde BA Bat A aR 4 fafa arabe H foie
+8138 a 8 AS Saleh wa oes fosttat ar ara 2, aif o seer valawha sik Sits a a wate
+att €1 aa G, 4 gistal st aes fataen sik ales fetta snyfren fag > fou wei
+caren ch afst cart 81 4 Balfeal & sage, uate a wonfoal A aban vfs ae 2, fe
+ungiotiat & fetter ait are sara Pe asa ST Bl
+
+Having understood the importance of manuscripts in Ayurveda, let us now explo
+the different types of manuscripts based on the materials used and their preservation needs.
+
+Manuscripts are created on various materials, each requiring different preserva!"
+techniques. Examples include:
+
+* Palm Leaves: One of the most common materials used in Indian manus"?
+especially in southern and eastern regions. The palm leaves were seaso"™”
+treated with oils, and inscribed with a stylus. These manuscripts had " te
+regularly treated with natural preservatives like turmeric or neem to protee'
+4, particularly in Kashmir, birch bark q
+
+texts. It was light, flexible, and co!
+
+\ . . . itt of
+lous or ritualistic ones, were write ;
+sasily transported or hung for ¢'S?”
+============================================================
+PAGE 222 of 785
+============================================================
+search Methodology & Biostatistics
+
+195
+historical records but treasure troves of cultural, scientific, and philosophical insights.
+
+Below are the key aspects highlighting the Scope, importance, and challenges faced in
+manuscriptology.
+
+Importance
+
+Manuscripts are valuable Tepositories of ancient wisdom, documenting knowledge
+that has been passed down throug
+
+h generations. In the context of traditional systems like
+Ayurveda, these texts contain critical information on medicine, architecture, astronomy, and
+
+philosophy. This ancient wisdom is still relevant today, offering insights into traditional
+methods and practices that can complement modern science,
+
+Manuscript Wealth
+
+India holds one of the world's largest collections of manuscripts, with an estimated
+10 million manuscripts spread across different regions. These manuscripts are written on
+
+various materials, including palm leaves, birch bark, and metal, and represent a wide range
+of subjects, from religious texts to scientific treatises.
+
+Language Diversity
+
+One of the challenges in studying manuscripts is the linguistic diversity they exhibit.
+Manuscripts in India are written in numerous languages and scripts, such as Sanskrit, Tamil,
+Oriya, and many more. Many of these scripts are no longer widely understood, making the
+task of deciphering and interpreting these texts difficult. Moreover, one language might be
+recorded in different scripts across regions, adding to the complexity.
+
+Preservation Challenges
+Many manuscripts, particularly those in private collections or neglected archives, are
+
+physical condition. These manuscripts are often exposed to biological degradation
+D , fungi, or rodents, as well as environmental damage due to humidity, heat,
+
+at challenge in manuscriptology is the disconnection between modern
+wiedge contained within these ancient texts. The traditional systems of
+yin Ayurveda, have not been fully integrated into modern academic or
+As a result, the understanding and use of these texts are limited to a
+slars, leading to a potential loss of traditional expertise.
+
+ival of interest in traditional knowledge systems globally, with
+ance, This interest has led to a renewed focus on the
+18 like Ayurveda, where traditional treatments and
+============================================================
+PAGE 223 of 785
+============================================================
+200 Research Types Pay, i
+
+Once wrapped, manuscripts were often stored in various ways, depending on their Size
+and Significance:
+1. Storage in Religious Institutions:
+© Temples and Monasteries: Sacred manusctipts were often stored j,
+dedicated temple libraries or monasteries, especially in climate-controlleq
+chambers to prevent deterioration.
+2. Home Libraries:
+© Domestic Archives: In matty cases, manuscripts were kept within families,
+stored in chests or wooden shelves. Special caré was taken to protect thes.
+documents, as they often contained genealogical or philosophical works,
+3. Public or Royal Archives:
+© Manuscripts that held goverimental or royal importance were stored in
+larger libraries or archives, often accompanied by detailed catalogues fo;
+reference.
+argietrat fara arabia a dare at sch off, fad a weden & sear & fore reser
+casi St sagan etch oft serera & fore, as & Tat wx fore wegiesttat eft sik ge are 3
+am Si, fad aie 8 gars & fore rata wa a eed ar Ain Ba srepfrwy Geerast S seats fea aT
+om sed 4 enfin stk anite gat & fou stores et seat feat svat on, safes aig SSF
+. Fey trates atiee a erties ater sift et ict off) near pre dH Sal HR FT
+saa atte safes et rer en, Tet ga Yet & wa A ater Sra em) oTogfesttat st garetts =
+Sar & fee Haat IS, SHS Saat a aS F HASH LST AAT | SAH STAT, GAT TT
+Sion as > Tet Ht Tsfesttat Ht fasts wa S Sl aT ae A Sere TET STAT AT
+
+Description
+
+z locations such as libraries, religious pls"
+ecti shere manuscripts are stored. Dis!"
+
+es aid in mapping.
+
+sript holder (individual i
+6 collect, either through ™
+============================================================
+PAGE 224 of 785
+============================================================
+Research Methodology & Biostatistics 199
+
+O Use: These were more common for larger manuscripts like grantha or for
+manuscripts that had to be transported.
+3. Leather or Animal Skin Covers:
+
+O In some regions, manuscripts were wrapped in leather or parchment
+
+derived from animal skins, which offered durability and resistance to
+moisture,
+
+© Use: Primarily for more durable protection during transport or long-term
+storage in archives.
+
+In addition to wrapping, many manuscripts were bound or strung together for
+safekeeping and easy access.
+
+1. Palm Leaf Manuscripts:
+
+© Stringing: Palm leaf manuscripts were often pierced with a hole in the center
+and bound together with a string or cord made from cotton, silk, or leather.
+This helped keep the leaves in order and made it easier to store them as a
+single document.
+
+© Wooden Covers: Palm leaf manuscripts were sometimes placed between
+____ wooden planks or covers to provide further protection from bending or
+_ breaking.
+
+Folding: These were sometimes folded into accordion-like forms or rolled
+and then tied with string or cloth.
+
+Book Binding: With the introduction of paper, manuscripts started to be
+nd in a form more similar to modern books, often using leather or wooden
+
+: Made from soot, mixed with plant gums or oils.
+erived from natural sources such as indigo, turmeric, or
+============================================================
+PAGE 225 of 785
+============================================================
+|
+
+198 Research Types Pi
+
+© Use: Often folded or rolled, these were used for sacred tox;
+
+philosophical works in the northern regions of India,
+7. Folded Manuscripts (Accordion style):
+
+© Size: Could be as compact as 4 x 6 inches when folded, but unfolded lengt et
+could reach several feet.
+
+© Use: Commonly used in Nepal and Tibet, this style made it easier tg cary
+large texts, such as Buddhist scriptures.
+
+Astylus was the primary tool used for writing on materials like palm leaves, birch bark
+or metal plates in ancient India. The stylus was a pointed instrument, typically made fron
+metals like bronze, or natural materials such as bamboo or wood.
+
+Types of Stylus:
+© Metal Stylus: Made from bronze or iron, used especially for engraving on
+palm leaves or metal plates.
+O Wooden or Bamboo Stylus: More commonly used for delicate surfaces like
+birch bark or parchment.
+- Usage:
+© The stylus was used to inscribe text into soft materials by etching o
+
+_ scratching the surface. For palm leaves, the inscribed text was often
+
+highlighted using natural inks or blackening materials like charcoal, rubbed
+__ into the incisions to make the writing more visible.
+
+written, manuscripts were often wrapped in special materials to protet!
+tal damage and to maintain their sanctity, especially in the case o!
+jals varied oy ending on the region and the importance of the
+
+Stored in bundles in temp!’
+
+in finely carved

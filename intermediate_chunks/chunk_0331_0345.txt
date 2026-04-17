@@ -1,0 +1,688 @@
+# CHUNK 23/53 — Pages 331 to 345
+
+============================================================
+PAGE 331 of 785
+============================================================
+a Fundamentals of Statistic,
+
+© Disadvantages:
+« Requires internet access.
+=» Limitedto populations who are comfortable with technology.
+
+© Example: A pharmaceutical company might send an online survey ;,
+diabetic patients, asking about their experience with a new therapy, including
+how easy it was to administer and any side effects they observed.
+
+2. Paper-Based Surveys
+
+© These are traditional surveys distributed in hard-copy form. Often used ip
+settings where technology access is limited.
+
+O Advantages:
+= Useful in areas with low internet penetration or for respondents
+
+uncomfortable with digital interfaces.
+= Easier for face-to-face interactions, like patient feedback in hospitals or
+employee satisfaction surveys in offices.
+
+© Disadvantages:
+= Requires manual data entry, increasing the possibility of errors.
+= Time-consuming and expensive to distribute and collect.
+
+© Example: In rural healthcare centers, patients might be given paper-based
+surveys asking about their satisfaction with medical care received, theif
+waiting times, and overall experience with the facility.
+
+3. Face-to-Face Surveys (Interviews)
+
+O Researchers or trained interviewers conduct surveys in person, allowing fo!
+more in-depth responses and clarification of questions ifneeded.
+
+O Advantages:
+
+= Allows for more detailed responses, especially for open-ended
+questions.
+
+* Greater flexibility to clarify doubts or guide respondents through the
+questionnaire.
+O Disadvantages:
+
+Time-consuming and expensive, as it requires travel, scheduling: and
+one-on-one interactions.
+
+Possible interviewer bias affecting responses.
+© Example: A study on the quality of life in elderly patients could involve £°*
+to-face surveys where a researcher personally interviews the responden®
+
+asking detailed questions about their physical health, emotional well-be!®
+and access to healthcare services,
+============================================================
+PAGE 332 of 785
+============================================================
+Research ae & Biostatistics 305
+
+Asurvey is a research method used to collect data from a predefined group of people
+_ (referred to as respondents) to gain insights into opinions, behaviors, experiences, or other
+forms of information. Surveys can be administered through various channels like face-to-
+_ face interviews, phone calls, emails, or online platforms.
+A questionnaire is a set of structured questions designed to gather specific
+information from respondents. While questionnaires are often part of surveys, they can also
+i beusedi in standalone formats, such as in feedback forms or diagnostic assessments.
+Utility of Surveys and Questionnaires
+_ Surveys and questionnaires are incredibly useful for several reasons:
+«Cost-Effective: Especially with the rise of online surveys, distributing
+questionnaires is relatively inexpensive compared to other data collection methods
+such as interviews or observations.
+_ Scalability: They can be administered to large populations, enabling researchers to
+gather data from thousands (or even millions) of respondents.
+¢ Standardization: The structured nature of surveys ensures that all respondents are
+asked the same questions in the same way, which helps maintain consistency and
+comparability of responses.
+: Versatility: Surveys can be tailored to meet specific research needs, such as
+gathering feedback on services, assessing patient outcomes in healthcare, or
+conducting market research.
+Quantitative and Qualitative: Surveys can include both closed-ended
+(quantitative) and open-ended (qualitative) questions, offering flexibility in the type
+of data collected.
+
+7
+
+_ Surveys can be classified based on the mode of administration, frequency of distribution,
+
+the format of questions, and the target audience. Below are the key variants of surveys:
+
+L Based on Mode of Administration
+
+| 1. Online Surveys
+
+© These surveys are administered through the internet, typically via email,
+
+social media, or dedicated survey platforms like Google Forms,
+SurveyMonkey, or Typeform.
+
+O Advantages:
+
+| « Cost-effective, with the ability to reach a large audience quickly.
+
+» Automated data collection and analysis tools.
+
+» Flexible design options (multi-media content like images or videos can
+
+be included).
+‘i a Bs
+============================================================
+PAGE 333 of 785
+============================================================
+|
+
+310 Fundamentals Of Stas.
+2. Target Audience:
+Identify the group of respondents from whom the data should be 6
+Understanding the demographic (age, gender, literacy levels) 1S Crucial in
+questions that are easily understood by the target population.
+
+3. Question Types:
+
+Choosing appropriate question types (open-ended or closed-ended) based on te
+nature of data to be collected. For quantitative studies, closed-ended Questions ,
+preferred, while qualitative research benefits from open-ended questions,
+
+4. Clarity:
+
+Ollect,
+Craftin
+
+Questions should be simple, direct, and unambiguous. Leading or biased questi
+that may influence the respondent's answer should be avoided.
+5. Length:
+
+Keeping the survey concise. Long surveys often lead to respondent fatigue, which
+can result in incomplete answers or dropouts.
+6. Pilot Testing:
+It includes conducting a pilot test of the survey with a small group of respondent
+before rolling it out ona larger scale. This help
+or technical issues in online formats.
+Advantages of Surveys and Questionnaires
+¢ Scalability: Able to reach |
+data collection.
+Cost-Effectiveness: Particularly
+relatively low compared to other
+* Versatility: Can be used to gather both quantitative (structured questions)
+qualitative (unstructured questions) data. }
+* Standardization: Ensures Consistency in how data is collected, which makes ite”
+to compare and analyze Tesponses across different respondents.
+Challenges and Limitations of Surveys
+
+-ate a)
+* Low Response Rates: Especially in online and mail surveys, the response raté™
+be low unless incentives
+
+are offered or follow-up reminders are sent. ae
+* Bias: Respondents may not always provide truthful answers, especially in fa°¢
+face ortelephone surveys where social desirability bias may come into ply.
+* Limited Depth: Structured surveys may lack the depth and richness of insigh's
+can be gathered through methods like interviews or focus groups.
+Sampling Errors: Surveys often rely on samples ofa population, which can res
+sampling errors if the sample is not representative of the entire population.
+
+S identify any ambiguous question
+
+arge populations quickly, making it ideal for widesprea!
+
+with online or telephone surveys, the costs *
+data collection methods.
+
+I
+============================================================
+PAGE 334 of 785
+============================================================
+Research Methodology & Biostatistics : 309
+2. Unstructured Surveys
+
+fe}
+
+ie)
+ie)
+O°
+
+These surveys use open-ended questions that allow respondents to provide
+detailed and descriptive answers. These are useful for qualitative data
+collection.
+
+Advantages:
+
+« Provides richer, more detailed insights into the respondent's thoughts or
+experiences.
+
+* Flexibility in responses.
+Disadvantages:
+« Harder to analyze due to variability in responses.
+
+Example: An unstructured survey might ask amavat patients to describe how
+their treatment has improved their quality of life.
+
+Example of an Unstructured Question:
+"Can you describe your experience with the new medication in detail?"
+
+"What challenges did you face during your hospital stay?"
+
+3. Semi-Structured Surveys
+
+© Acombination of both closed-ended and open-ended questions, allowing for the
+collection of both quantitative and qualitative data.
+
+O Advantages:
+= Provides the balance between structured data and deeper insights.
+
+= More flexibility for respondents to share additional information.
+O Disadvantages:
+= More time-consuming to administer and analyze.
+
+O Example: A hospital feedback survey might ask patients to rate their satisfaction
+with the service on a scale of 1-5 (structured) and then provide space for
+additional comments (unstructured).
+
+Designing Effective Surveys and Questionnaires
+
+Designing a survey requires careful planning to ensure that the data collected is reliable,
+Valid, and useful. Below are the key components to consider:
+
+1. Purpose:
+Goal of the survey should be clearly defined. Are you trying to measure patient
+
+Satisfaction, understand the side effects of a medication, or gather demographic data?
+============================================================
+PAGE 335 of 785
+============================================================
+Fundamental of Stat
+i)
+
+ame Tes On en
+tracking Chang,
+
+[company may use a longitudinal Survey to track
+hippo ee oa
+‘ug Over the course of several Years to asses
+effects.
+
+questions with predefined answer choies:
+or Likert scale). They are primarily use
+
+ey in a hospital might ask patients to rate the
+ith predefined options for each question.
+MTA, 4
+
+(a) Excellent (b) Good
+(c)Average (d) Poor
+
+(a) Daily (b) Weekly (c) Rarely
+============================================================
+PAGE 336 of 785
+============================================================
+j Paved: 313
+Rt Cae, fra met Fr eee fa a a pena Rehr rarer
+
+aad Rize fate Rass a8 create see A seth 2 site oefire, vera efea Ser CHA HA
+
+researcher studying patient satisfaction with a new healthcare service
+itative data by categorizing responses as "Very Satisfied," "Satisfied,"
+"Dissatisfied."
+
+tative data on how patients describe their emotional state: "anxious,"
+ul," or "depressed."
+
+e; Ina weight-loss study, researchers measure the body mass index (BMI) of
+nts at the start and end of the study.
+
+intitative Data in a Weight-Loss Study
+
+Initial BMI Final BMI
+
+28,5 25.2
+
+31.0 29.5
+27.8 24.6
+============================================================
+PAGE 337 of 785
+============================================================
+|
+
+312
+4. Covert Observation:
+
+In this type of observation, subjects are unaware that they are bein
+method is used when researchers want to avoid influencing behavior, tho
+ethical concerns. Covert observation is typically used in public
+environments where privacy expectations are lower.
+
+Fundamentals of Stat
+Uc
+
+& observeg Thi
+ugh it often Taigg
+or less Sensitiy
+
+Example: Observing how people interact in a waiting room without info
+their behaviors are being monitored.
+
+Use of Direct Observation
+* Behavior needs to be studied in natural settings.
+* Complex behaviors or social interactions are the focus.
+° Self-reported data is unreliable.
+Benefits of Direct Observation
+¢ Authenticity of data
+° Richcontextual information
+¢ Identifying hidden patterns
+Challenges of Direct Observation
+© Observer Bias.
+
+ming them thy
+
+¢ Ethical considerations regarding privacy and consent.
+¢ Limited generalizability.
+* Influence of observer's presence.
+
+A clinical trial is a type of experimental research used to assess the effectiveness, sal)
+and side effects of new drugs, medical treatments, or interventions. Clinical trials at ™
+gold standard in medical research, as they use rigorous protocols to ensure that the results a
+_ Teliable and applicable to broader populations. Clinical trials are conducted in ph#*
+starting with small groups of participants and gradually expanding to larger populatio" ‘
+determine how wella treatment works and whether it causes any harmfulsideeffects.
+Se Hee AA a a &, Shore —arern itr eet & foe ss ahh ee HCH
+De STEM 861 Get 8 Bred Ta hal 8 Bi wa oy at FAR, FS
+Pretfea Sercqranstt @ sire war ae & fore Fares rar ren 2, free saad aTaTR, i
+Sie, Be A AMAT ceteceTH at Seat Fase ST AT a varaet, er ce fee
+Biche wat & Area & serereTst @ fare ore wens ae £1 3 Aarat aera wh, ae
+An rept What @, Forme Ser wie a einfer ahaa ate By alent a sitar, eT ;
+BU, Settles A Stes GAT Helter fea HM AeA a, we vier zeal ae Aix scar 31 sa greta
+
+J
+============================================================
+PAGE 338 of 785
+============================================================
+|
+
+Research Methodology & Biostatistics 311
+
+By selecting the right type of survey and designing it effectively, researchers can
+gather comprehensive data that provides actionable insights, ultimately contributing to
+better decision-making and know. edge buildin in their field of study.
+
+This concept is extensively covered under the MODULE 3 of Section 1 .
+By understanding the different types of interviews, their advantages, and their
+limitations, researchers can choose the best approach for their study. When conducted with
+
+care, interviews provide invaluable data that can inform research, policy, and practice across
+various fields.
+
+Direct observation is a method of primary data collection in which researchers observe
+subjects in their natural environment or controlled settings without intervening or
+influencing their actions. This method is often used in behavioral research, social sciences,
+healthcare, and psychology. The goal of direct observation is to gather accurate and unbiased
+data on how subjects behave or respond to certain stimuli, tasks, or situations.
+
+Types of Direct Observation
+
+1. Participant Observation:
+
+In this method, the researcher becomes actively involved in the environment or activities
+they are studying. For example, a researcher may join a classroom to observe the interactions
+between students and teachers while participating in classroom activities themselves.
+
+Example: In healthcare, a researcher might work alongside nurses to observe how they
+handle patient care, becoming a participant in the setting while collecting data on their
+interactions, decision-making, and efficiency.
+
+2. Non-Participant Observation:
+
+The researcher remains an outsider and does not interact with the subjects being
+observed. This is the most common form of direct observation, as it allows researchers to
+gather unbiased data without influencing the environment.
+
+Example: A researcher standing quietly in the back of a classroom, observing how
+Students interact with their peers during a lesson, without making their presence known to
+
+‘the students.
+
+3. Overt Observation:
+
+In overt observation, subjects are aware that they are being observed. While this might
+introduce some bias (as people might alter their behavior if they know they are being
+watched), itis often necessary when ethical considerations are involved.
+
+Example: In a hospital setting, doctors may observe patients undergoing physiotherapy
+Sessions, with patients being fully aware that they are being observed as part of a clinical
+
+Study on rehabilitation outcomes.
+============================================================
+PAGE 339 of 785
+============================================================
+_
+
+316 Fundamentals Of Stati |
+Example: A line graph tracking the weight loss of patients in a clinical trial over 17 W
+
+can help visualize the changes each patient undergoes. If the line shows a Cong
+
+ley |
+
+ely
+
+F Stey |
+downward trend, this signifies continuous weight loss. | |
+
+2.2 Bar Graph:
+
+tee A bar graph is used to compare different categories of data. The data is Tepresenty
+
+_ by bars, with the length or height of each bar corresponding to the value it represents,
+Bar graphs are especially helpful when comparing distinct STOUPS OF categories, sy |
+
+___ aspatient responses to treatments, sales numbers, or age groups.
+
+Types of Bar Graphs:
+
+‘ ertical Bar Graphs: Bars stand vertically.
+
+ntal Bar Graphs: Bars run horizontally.
+
+d Bar Graphs: Bars are stacked on top of each other to show cumulati: |
+
+ne category, and the height/length shows its value.
+lata (€.g., types of treatment or product categories).
+
+mparing the number of patients who responded to differ |
+'S which treatment had the highest number of respondents.
+
+20; '
+Vertical 70 Stacked bargraph | |
+‘S tial | §
+Ordinal/Sequen: ca
+100 89 50
+H 57 40) ;
+fe hg 28 37 30
+sia a | ie
+Younger 301039 401049 501059 60 or uo |
+‘Than3 older Ole a a AOS
+crete categories or groups.
+i
+kb
+
+presents data in a circular
+
+portion of the total. It's a
+Categories or segments,
+
+graph divided into slices, where each ~
+Sreat way to visualize parts ofa whole ands!” |
+
+G3 Wheat
+GB Pulses
+GEBB Groundnuts
+GD Jowar
+(«Vegetables
+============================================================
+PAGE 340 of 785
+============================================================
+3 } 315
+ee n that Treatment B has the shortest recovery time, which
+cultto visualize with a simple text description.
+
+Cs
+
+anf
+
+| representation of data and are especially effective for
+
+3, comparisons, and proportions.
+
+, points connected by straight lines. It
+ver time. Each point on the graph
+in sequence to display the overall
+
+of variables like stock prices, temperature
+
+finuous data over time.
+visualizing trends, peaks, or declines. :
+for datasets that have frequent time intervals (e.g., daily, weekly,
+
+a, a.
+============================================================
+PAGE 341 of 785
+============================================================
+i |
+
+314
+Subtypes of Quantitative Data
+
+Fundamentals Of Statisi
+CS
+
+Definition
+
+Data that can take any value
+within a range, often involving
+measurements.
+
+Continuous
+
+Blood pressure (€.g., 120/89
+Data
+
+mmHg), height (e.g., 5'7”)
+
+Discrete
+Data
+
+Data that takes specific,
+
+Number of patient visits (e.g,
+countable values.
+
+3 visits), number of siblings
+
+oe
+
+Presenting data is a critical element in any research or communication process. |
+transforms raw, unstructured data into formats that are easy to interpret, allowing the
+audience to extract valuable insights. The effectiveness of the presentation often determines
+how well the data is understood and how it influences decisions or further actions. Various
+
+methods such as tables, graphs, and diagrams are used to convey the data clearly, depending
+on the type of data and the message intended.
+
+Methods of Data Presentation
+1. Tabular Presentation
+Tables are a classic and fundamental method for displaying data. The)
+
+consist of rows and columns that organize information in a structured way, making!
+
+easier to compare variables or Categories. Tables are particularly effective whet
+
+dealing with large amounts of numerical data or when a precise comparison of values
+is necessary.
+
+O Advantages of Tabular Presentation:
++ Direct and easy to understand.
+¢ Suitable for detailed comparisons,
+* Can handle large datasets,
+
+Example: In a hospital study, a table can show the recovery times of patients a"
+different treatments,
+
+clearly laying out the differences and allowing for
+comparison.
+
+Treatment Group Average Recovery Time (Days)
+Treatment A
+
+Treatment B
+Treatment C
+============================================================
+PAGE 342 of 785
+============================================================
+Research Methodology & Biostatistics 319
+
+Sample data flow diagram
+
+iamonds (decisions).
+process mapping, instructional design, or showing workflows.
+
+2 has been presented using tables, graphs, or diagrams, the next step is to
+extract meaningful insights. Data analysis can reveal underlying trends,
+erns, helping to make informed decisions based on the findings.
+
+iptive Analysis
+
+4 Descriptive analysis provides a summary of the data using basic statistics
+the mean, median, mode, and standard deviation. It helps understand the
+
+1 structure of the data and gives an overview of the central tendencies and
+
+Inastudy involving 100 hypertension patients, descriptive analysis might
+w that the average systolic blood pressure is 145 mmHg, with a standard
+iation of 10 mmHg. This offers insights into the overall blood pressure levels in
+
+p-
+============================================================
+PAGE 343 of 785
+============================================================
+y
+
+Fundamentals of Stati
+icy
+
+318
+Key Characteristics:
+
+* Displays the distribution of continuous data.
+* The bars touch each other to show the continuity of the data.
+* Useful for showing how data is distributed across different intervals.
+
+Example: The above figure of histogram illustrates a cancer study showing the distributig,
+of patients' ages, where each bar represents an age group (e.g., 20-30, 31-40 years)
+
+» aNd the
+height of the bar represents the number of patients in each group.
+
+3.2 Pictogram:
+
+A pictogram (or pictograph) uses icons or symbols to represent data. Each icy
+corresponds to a certain quantity, and the repetition of these icons visually represents tt
+data. Pictograms are particularly useful when presenting data to a general audience becays
+they make complex information more engaging and easier to understand.
+
+NUMBER OF CHILDREN
+star Fe HE HE EEE EK 5 FRUIT WHO CHOSE iT
+ddz
+
+circe@ @©@OOOOOOOOOOOOOCO
+Hexson@ SSOSS
+
+TameAAAAAAAAAAAA
+
+square i A
+lee
+a@e@eeeeeaeeaeaeede
+
+BANANA
+
+Key Characteristics:
+¢ Uses symbols or images to represent data,
+* Good for showing relative quantities in an engaging way.
+* Best for simple, easy-to-visualize datasets.
+
+Aap egorl®
+Example: A pictogram showing the number of patients in various health risk ¢4***
+could use heart symbols, where each heart represents 10 patients.
+3.3 Flowcharts and Diagrams:
+
+Flowcharts and diagrams are versatile tools used to depict processes 0
+making pathways, or step-by-step instructions. A flowchart represents a sequen os f
+or events in a process, with different shapes symbolizing various types of 8
+
+decisions.
+============================================================
+PAGE 344 of 785
+============================================================
+odology & Biostatistics 317
+0 ics:
+
+ofall slices adds up to 100%.
+
+¢ is proportional to its category's contribution to the whole.
+
+for representing proportions or percentages, but less effective when
+
+many categories at once.
+
+can be used to show the percentage of patients in different heart disease
+ich slice represents a risk level, making it easy to understand the
+‘among patients.
+natic Presentation
+
+s like histograms, flowcharts, and pictograms offer another layer of
+pecially when trying to represent large or complex datasets. They
+e representation of distributions and relationships, making them
+
+2 |
+flowers
+
+Bs 31-40 41-50 51-60 61-70 71-80
+
+0-10 11-20 21-30
+============================================================
+PAGE 345 of 785
+============================================================
+ana mK ‘of the most critical steps. However, to correctly interpret the
+d the scales of measurement and types of variables. Fach
+and variable plays a unique role in determining how data canbe
+
+rize ee into different levels based on the type?
+ales guide researchers in choosing the right statisti”
+
+ost basic level of measurement. It categorizes data 4
+at have no inherent order. The data classified unde
+
+zing a community health check-up, where participants ar cn c
+ealth insurance they have: public, private, or none. These catego

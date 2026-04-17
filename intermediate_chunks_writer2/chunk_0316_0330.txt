@@ -1,0 +1,584 @@
+# CHUNK 22/30 — Pages 316 to 330
+
+============================================================
+PAGE 316 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for 4, Weis
+~S
+
+(ID) Measures of variability of samples-
+
+1. Standard error of mean
+
+2, Standard error of difference between two means
+
+3. Standard error of proportion
+
+4. Standard error of difference between two proportions
+
+5. Standard error of co-relation coefficient
+
+6. Standard deviation of regression coefficient
+
+(1) Range- Range is defined as the distance between the lowest ang
+
+values in a series Range is the simplest measure of dispersion and is usually
+
+measure of variability in medical practice by one who has a little knowlegde cr Stag
+
+methods. a
+No single measusement or observation ofa variable is considered as an ind d
+
+ommalty, So a range defines the normal limits of a biological charecterstc in Pop
+
+tion
+8. _systotic blood presure- 100-140 mmHg
+Fasting blood sugar- 70-110 mmHg
+Serum urea- 15-40mg
+Serum Bilirubin- 0.2-1.2mg
+Menstrual cycle- 21-34days,
+
+Range isnot a satisfactory measure as itis based only on extreme values, ns
+the distribution ofall other observations within the extremes, i
+
+€8. Sytolic blood pressure of ten individuals is as
+
+110, 120, 90, 100, 130, 110, 100, 140, 120
+
+Larger value = 140
+
+Smaller value = 90
+
+Rang = Larger Value - Samller Value
+
+Range = 140-90
+
+Range = 50 mmHg
+
+e value - smaller value
+value + smaller value
+
+ICo-efficient of range
+
+140+ 90
+
+= 50/230
+= 0.21 Hence coefficient of range = 0.21
+
+Scanned with CamScanner
+============================================================
+PAGE 317 of 447
+============================================================
+we of Va ty OF Mea:
+Importance of Range.
+
+(i) Range is the simplest Measure of pi
+
+°F Dispersion
+. of Measure of Sentte
+
+a1
+
+dispersic
+am Persion which provide uick and easy in.
+Gi) Range is easy to understand ang
+M4 €88y 10 compute
+Gil) Range has well defineg formula :
+
+Limitations of Range-
+
+| the bi (Range isnot bassed on cach and every o a
+love (i) Range is subjected to fuctuations Of considerable magnitude n,
+sane : nitude from sample to
+Ba) Rane comct indicate about the «
+Rae Pele <0 Starter Of the ditbution witha daa ped
+na ponte | eaeme observation
+Popuia. (iv) Range is not considered as the
+
+800d measure of dispersion,
+
+(1D) Inter Quartile range-The Tange of a variable between the
+sate rd quartile (,) is called inter Quarile range
+Q=Q-Q
+(11) Quartile deviation/Semi-in
+interquartile range is half of the inter qu
+to median,
+
+first quartile (Q,)
+
+terquartile range-The quartile deviation or semi
+artile range. It has only limited application similar
+
+> ignores
+
+Q =1* quartile value or 25" Percentile
+
+4
+Q  =3" quartile value or 75 percentile
+3N
+
+A
+
+The quartile deviation (Q.D) is also defined as the average deviation within the first
+anlle and the third quartile. It is also called as semi Inter quartile range
+
+Incase ofungrouped data, the Q.D. is not usually calculated due to limited number
+
+of
+
+. ;
+The quartile diviation is usually computed if there are few abnormal obser-
+Vaion i (Q.D,) is u P ¢
+» Within the first quartile or after the 3" quartile so as to nullify effect.
+
+Scanned with CamScanner
+============================================================
+PAGE 318 of 447
+============================================================
+odotogy and Metical Statistics for Ayurvegi
+fas hy
+
+312 Basics of Research Met
+Example-
+Ina clinical trial the angular measurement of teeth was recorded as f
+Angular measurement | No.of patients
+of teeth (Degrees)
+10-20 10
+20-30 20
+30-40 40
+40-50 20
+Sipe emesis alerTO PPV
+Total 100
+Let us reconstruct the table as-
+‘Angular measurement | No. of patients | Cumulative
+of teeth frequency _ frequency
+| 10-20 10 fom, —
+L, 20-30 208, 30
+30-40 40 70m,
+L, 40-50 Q, 208, | 90
+50-60 10 [100
+dim,
+Qal +2 — xi
+3
+L,=20
+
+Q=20+ 45 x10 =275°
+
+3N.
+Tee
+f
+
+xi
+
+Scanned with CamScanner
+============================================================
+PAGE 319 of 447
+============================================================
+"Vedic ay of Variability OF Measure op eis
+— we - 40 Persig
+N= 100
+
+m,=70
+i=10
+£=20
+
+75-70
+20
+
+q=40+ x 10= 42 50
+
+ap. 252
+
+425-275 _ 15
+2
+
+QD. =
+Qp.=7.5°
+
+Mean Deviation-The m
+; lean deviation as
+, ion is defined
+, ! ‘one of the mena the mean of the absolute
+salen fom the arithmatic mean, it is called « oi aaon
+i More: Bed Mean deviation about mas hs Sree
+; the med ian, c lean deviatioy Rican je
+= suite eae mn about median”, For derivation from
+it is not specifically
+Ii specifically stated, then mean deviation signifies “mean deviat bc
+tion about
+
+a”
+1. Forungrouped data-
+
+deviation is easy to calculate and easy to understand and is good representa-
+€ group. but it is not considered as a good measure of dispersion since it is
+
+desirable properties.
+the weight of the children was recorded as follows. Find the mean
+
+12, 9, 16, 8, 11, 5, 10, 10, 11, 12,8
+
+Scanned with CamScanner
+============================================================
+PAGE 320 of 447
+============================================================
+314 Basics of Research Methodology and Medical Statistics for Ayurvegi, Set,
+tn
+
+x
+Weight (x) 2x10 xed |X!
+in Kgs =10
+
+8 2 2
+12 2B 2
+9 aT 1
+16 6 6
+8 2 2
+i 1 1
+5 5 5
+10 0 0
+10 0 0
+u 1 1
+12 2 2
+
+| bei baer oH nA both n= 2
+
+Ex=120 Bpe-xi=24)
+MD. aEIeRI By
+7
+sash.
+=o»
+MD.=2kg.
+
+(2) Ina study, the Hbgm% of 78 patients was given in table below. calculate MD.
+about mean.
+
+No. of patients
+2
+
+Scanned with CamScanner
+============================================================
+PAGE 321 of 447
+============================================================
+variability OF Measure of py,
+ispersion «
+
+oF Men,
+
+Mid vale | No, of
+
+Pati
+en
+j_Patients
+
+19
+
+(iv) Standard deviation- The standard deviation i
+(S.D.) is defined as the squ:
+
+sstaftheaverage of the sum of squares of deviations taken frorp, thearithmatic meas ti
+
+sealed “Root mean square deviation” where the deviation is taken from the arthmatic
+
+Merits:
+(Best measure of dispersion
+(@) Considered as gold standard for measuring the deviation from the mean, If
+‘ata is quantitative. ;
+e MD. (iil) It has got all the desirable
+ed by abnormal observations just like mean.
+(i) Itis rigidly defined
+(¥) Itis based on all observations
+() Itis capable of ‘further mathematical treatment
+Itis not much affected by sampling fluctuation,
+
+Properties of a good measure of dispersion, but
+
+the deviations of a large distribution from mean in one fingure
+
+of variation, er
+tes whether the variation of difference of an individual is by chance, ie.
+
+ue to some special reasons.
+
+Scanned with CamScanner
+============================================================
+PAGE 322 of 447
+============================================================
+Basics of Research Methodology and Medical Statisties for Ayurvedic Sep,
+lary
+termines whether the diffeso>
+
+316
+
+3. Helps in finding the standard error which det
+
+between two similar samples is by chance or real.
+helps in finding the suitable size of sample for vaild conclusion,
+
+4. Ital
+Standard deviation is denoted by ‘0 (Sigma)
+
+o = [EGcx)
+1. Ungrouped data- N
+
+2. Grouped data-
+
+SD. («) = [Sum of Squares of deviations from mean
+‘Number of observations
+
+Exercise-
+1), Systolic B.P of 10 patients is given as below-
+140, 120, 260, 120, 150, 140, 200, 170, 120, 180 mmHg.
+
+Let us calculate the standard deviation
+
+(xP =P
+
+E (wx)? = 17800
+
+Scanned with CamScanner
+============================================================
+PAGE 323 of 447
+============================================================
+mmHg
+97822
+
+caculate the standard deviation op
+2
+
+: Brouped d,
+Systolic B. P,
+a |
+T10- 130
+130 - 150 20
+150 - 170 40
+170- 190 20
+190 - 210 10
+Total 100
+Mid value No, otaiens] x. =- get] aa] wal GP
+@) © iol
+a Ce
+a0
+140 | 202500 Ia-iod [20 Joon | ano
+7 0 |‘o |
+10 | 20 | Seon 2» | 400 | stoo
+200 | 10 _| 2000 40 [i620 | scano
+Nao | Bet Bont
+16000 80
+
+Scanned with CamScanner
+============================================================
+PAGE 324 of 447
+============================================================
+Basics of Research Methodolony and Medical Statistics for Ayurvedic sy,
+
+318
+For sample size less than 30 on
+-For sample size less than 30
+-Short cut method
+
+S.D. = ffx ety
+Sample size < 30-] a
+mH
+
+SD. = Fx-Efx)
+
+For Large samples-| eet bc}
+a
+
+Where as-[x = (-X)
+Merits of S.D.
+1. Its rigidly defined
+
+2. It is based on all observations.
+
+3. It is capable of further mathematical treatment
+
+4. It is not much affected by sampling fluctuations
+
+Variance-
+
+The square of the standard deviation in a set of observations is called the varie"**
+It is denoted by ‘s for sample variance and by ‘o” for population variance.
+
+Scanned with CamScanner
+============================================================
+PAGE 325 of 447
+============================================================
+el:-It is als0 called degree
+ate of variance
+
+Standard deviat
+
+Exercise-
+1. Find S.D. of the ESR found to be 3,4,5,4,2,4,583 in § normal individuals.
+
+zr
+
+m
+oe
+Ed
+
+OUR Ae Ole
+
+9
+16
+25
+16
+4
+16
+=}
+9
+
+Scanned with CamScanner
+============================================================
+PAGE 326 of 447
+============================================================
+320 asics of Research Methodology and Medical Statistics for Ayuryey,
+
+120.900,
+3
+
+7
+
+= 120:1125.25
+7 “
+
+=107
+
+S.D.= {Variance
+S.D.= ={107= 1.03
+By another merthod-
+============================================================
+PAGE 327 of 447
+============================================================
+SD. = /6-445 = 2.54
+
+Grouped series-
+| Calculate the $.D. of intelligence quotient (1Q) of 50 boys given below as an
+] deviation of group] Squad dvaion|
+
+| in working unit |“ of group
+f fe
+
+Tae
+
+4:63)'-36
+
+32-12
+4
+
+nqy-2
+#0)-2
+
+Scanned with CamScanner
+============================================================
+PAGE 328 of 447
+============================================================
+oon SPR Fe ae
+
+RS Basics of Research Methodology and Medical Statistics for Ayuryay,
+
+of OE ently
+
+Variance ae
+
+baron sag
+sOl8 = 3.4
+
+SD. =/348 = 1.86 in working units
+
+cv.o!
+so S.D. = 1.86 x 20=37.2,
+where 20 is the class interval. CNv.o
+Note- In working unit x=x-w, the difference of 20 (Class interval) is taken y
+
+80 ‘Thus |
+
+x= 10-90 =-80, x= 39 =-4 i
+Ratio
+Steps for S.D. in grouped series- rc.
+1. Make frequency table Q)In
+2. Reduce value to working units Hb gr
+
+3. Find mean by multiplying frequency by working units
+4 Find S.D. by multiplying frequency by square of working units
+5. Apply formulls to find $.D. & mean in working units
+
+© Convert value of S.D. in real units, multiplying $.D. in working units by sie
+class interval
+
+(V) Co-efficient of variation (CV).
+
+The co-efficient of variation i s defined as the ratio of the standard deviation tote
+Corresponding arithmatic mean, which is always expressed as Percentage.
+SREY =
+CV * animator “199
+
+=_S.D.
+or CV, sae 100)
+
+son. inn eticent of variation is considered as the best relative measure of dit
+Sion Ttis. a measure of comparsion,irespective ofthe units
+
+Scanned with CamScanner
+============================================================
+PAGE 329 of 447
+============================================================
+ple-In two series of horn: 20
+ae Riven below m
+
+ar old
+[Person] Mean Py
+
+ulse Fate
+Adults 7o/min
+
+[Children 82/min
+
+‘adults = SD. « 199
+CV of: aot
+10 100= 13.15»
+6
+
+CV. of Children
+
+= 4 * 100 = 6.00%,
+
+aken as
+MS | ey Thus pulse is found to have less vari
+3.15=22 I
+6.09
+
+(@)ina study, Hb gm% was recorded
+Hb gm = 5,12,8,5,10,5,8,11,12,4
+
+lity in children,
+
+as follows, calculate Cy,
+
+| OCR) (xx)
+
+2 9
+4 16
+( hari
+3.9
+er
+3 ae
+On 3p
+Bos
+4 16
+A. 16
+Fen =88
+
+Scanned with CamScanner
+============================================================
+PAGE 330 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayurvedic Seg
+
+- Foxy 88 _
+
+SD. =3gm%
+
+Scanned with CamScanner

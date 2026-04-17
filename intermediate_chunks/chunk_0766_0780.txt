@@ -1,0 +1,506 @@
+# CHUNK 52/53 — Pages 766 to 780
+
+============================================================
+PAGE 766 of 785
+============================================================
+Previous Question Papers & Bibliography
+
+pes and laws of probability.
+student's 't' test and its significance.
+lain the tests of significance for a research study involving more
+
+ps with more than two observations in each group.
+============================================================
+PAGE 767 of 785
+============================================================
+Research Methodology & Biostatistics
+SECTION - I
+Q.5 Explain sampling and the census method of sampling. Write down the advant
+sampling over the census. (15) “
+_ Q.6 The following are the hemoglobin values (g/100ml) of 12 children receiving ty
+for hemolytic anemia: Satment
+_ [73, 91,83, 110, 99, 114, 94, 69, 124, 75, 98, 67)
+Compute the mean and variance. (10)
+s ANY THREE short notes out of four. (15)
+
+74)
+
+Ses of
+
+soo
+
+University of Health Sciences Karnataka
+
+eda (PART-I) Degree Examination - APRIL-2019
+Hours Max. Marks: 100 Marks
+
+DOLOGY AND BIOSTATISTICS - PAPER-I
+
+ing and bibliography.
+fication and explain in detail about the
+============================================================
+PAGE 768 of 785
+============================================================
+746 Previous Question Papers & Bibliography
+PG Ayurveda Preliminary Examinations — October 2013, KUHS
+
+Paper I - Research Methodology and Medical Statistics (Common for all
+Specialties)
+Time: 3 hrs | Max marks: 100
+
+Part A
+Essays (4x10=40
+is is ess to find out the recurrence chance of Bhagandara with Ksharasutra
+treatment”. Explain the research protocol to conduct this study. :
+2. Explain the principles and methods of fundamental drug research and literary
+research design.
+3. Discuss the concept of pratyakshadipramanapariksha and its types. Add a note on
+its applications for research in Ayurveda.
+4. Define cohort and describe it with illustration & suitable examples.
+Short notes (4x5=20)
+1. Bioinformatics
+2. Pharmacovigilance
+3. Anusandhanam
+4. Good clinical practice
+Part B
+Essays (4x10=40) —
+1. “Mean is the best measure of central tendency.” Comment on the statement.
+2. Differentiate standard deviation and standard error.
+3. Mention the different fertility rates and its limitation.
+4. The midyear population of a town in Kerala was 125000 in 2010 with a birth rate
+of 20/1000. The total infant deaths in the area were 25 for the same year. Find out
+the infant mortality rate and compare it with that of Kerala.
+
+2 ODoe-
+
+PG Ayurveda Preliminary Supplementary Examinations — February 2014, KUHS
+
+Paper I - Research Methodology and Medical Statistics (Common for all
+Specialties)
+Time: 3 hrs | Max marks: 100
+
+eee |
+PartA
+
+Essays (4x10=40)
+
+1. Deseribe in detail the steps in a double-blind randomized controlled trial using a
+' suitable example. s
+============================================================
+PAGE 769 of 785
+============================================================
+endency with examples.
+
+# ‘
+random sampling methods.
+
+ethods of research.
+
+i
+============================================================
+PAGE 770 of 785
+============================================================
+744 Previous Question Papers & Bibliography
+2022 - PG Ayurveda Preliminary Supplementary Examinations (2022), KUHS
+Time: 3 hrsMax Marks: 100
+
+oo ww
+
+-PartA
+Essays (4x10=40)
+1. Ethical aspects of human experimentation and Institutional Ethics Committee
+(IEC).
+2. Scientific writing and IMRAD structure with examples.
+3. Drug standardization and quality control of Ayurveda medicines as per API
+standards.
+4. OECD guidelines.
+Short Notes (4x5=20)
+1. Good Clinical Practices (GCP).
+2. Pubmed, Medlar and Scopus databases.
+3. TKDL (Traditional Knowledge Digital Library).
+4. Define Anusandhana and discuss research in Ayurveda with examples.
+Part B
+Essays (4x10=40)
+1. Definition and types of variability. Explain standard deviation.
+2. Correlation and examples from Ayurvedic research.
+3. T-test with examples.
+4. SPSS and GraphPad.
+
+- -2ODeoe
+2023 - PG Ayurveda Preliminary Regular Examinations (2023), KUHS
+
+Time: 3 hrsMax Marks: 100
+ss
+
+PartA
+Essays (4x10=40)
+
+1. Define research and explain research designs used in clinical research.
+
+2. Contents and structure of a thesis.
+
+3. Comparison between Ayurveda and contemporary research methods in health
+
+sciences.
+
+4. Good Manufacturing Practices (GMP),
+Short Notes (4x5=20)
+
+1. Role of Pratyaksha and Yukti in research.
+
+2. Data mining techniques and searching for new literature.
+
+3, Latest trends in drug discovery.
+
+4. Aims and objectives of pharmacovigilance for ASU drugs.
+============================================================
+PAGE 771 of 785
+============================================================
+“eam ‘9
+
+> eainatven i in medical research
+eons practices (GMP)
+
+ed in testing of hypothesis and explain confidence interya)
+ion and mention the properties of a normal distribution,
+ion and variance and calculate them in a study where ESR
+
+20 Doe
+
+pplementary Examinations — April 2016, KUHS
+and Medical Statistics (Common for all
+
+tests.
+============================================================
+PAGE 772 of 785
+============================================================
+Previous Question Papers & Bibliography
+
+Ayurveda Preliminary Examinations — November 2014, KUHS
+earch Methodology and Medical Statistics (Common for all Specialties)
+Time: 3 hrs | Max marks: 100
+
+ch protocol to assess awareness of dengue fever in a particular
+
+rimental studies in Ayurveda.
+it the concept of fundamental research in Ayurveda.
+jn clinical research and describe with a diagram.
+
+ze ae
+
+n. The following numbers give the
+tients of infectious hepatitis: 26, 22, 36,
+tandard deviation.
+
+100,000, there were 6,050 live births, 110
+irth, 480 deaths in the first month of
+ate all possible rates.
+
+ion coefficient is interpreted.
+============================================================
+PAGE 773 of 785
+============================================================
+ch Methodology & Biostatistics
+
+*xplain drug research. Describe the pharmacopeal standards and
+¢ pharmacopoeia of India.
+the significance of cross-sectional study and ¢ prepare a sury
+fe example in the present scenario.
+eral guidelines and steps in the research process,
+
+747
+Parameters 8 sey
+
+ey Using an
+
+re t 2 The severity of a disease and blood type
+n in the following table. Find out if there is
+of disease and blood group. (Chi-square table
+
+is 3.84)
+
+id d disadvantages.
+e birth rate (CBR) and all
+============================================================
+PAGE 774 of 785
+============================================================
+752
+Short notes (4x5=20)
+
+1. Structurj
+rin
+Biasoa & of a research article
+anufacturing Practi
+
+3. Biicity aindies * ‘a Tactices (GMP)
+
+4. Praty akshadip g research
+Part B
+Essays (4x10=40)
+
+1. What is data? i
+
+? Explain various
+: , types of d.
+: callin, tabulation, ier ae elaborate on the methods for the
+: ion the definition, various ty;
+ee 3 pes, and iabili
+: een of an ideal measure of Sei. cs
+i rate the steps involved in testing a hypothesis
+4. Explain the following: ;
+° Simple Random Sampling
+
+Binomial Distribution
+Infant Mortality Rate
+Arithmetic Mean
+Standard Error
+
+Previous Question Papers & Bibliograph
+Taphy
+
+raman i
+as and their methodological perspective
+
+@ 0. 0: id
+
+2 Dor
+
+PG Ayurveda Preliminary Supplementary Examinations — April 2019, KUHS
+
+Paper I - Research Methodology and Medical Statistics (Common for all
+
+Specialties)
+Time: 3 hrs | Max marks: 100
+PartA
+s (4x10=40
+parc tals of research methodology, significance of ancient
+
+1. Describe the fundamen'
+methods of research, and a note on Anumanapramana.
+
+2. Define and explain clinical research. Explain randomize
+3, Define cohort study and exp
+cohort studies.
+4, Explain the structuring of a research article.
+pagent ore and standardization of Ayurvedic drugs
+
+1. Quality em ‘og in Ayurvedic research
+; ional narmacovigilanceProne lt tigi ae
+3, Nationa! P cow edge Digital Library
+
+d controlled trials.
+
+Jain design, strength, weakness, and analysis of
+============================================================
+PAGE 775 of 785
+============================================================
+ndomized Controlled Trial (RCT)? Describe various co a
+aner, eS ntrols t
+s of research in Ayurveda and contemporary methods ;
+============================================================
+PAGE 776 of 785
+============================================================
+Previous Question Papers & Bibliography
+
+¥e PG Ayurveda Preliminary Examinations — October 2016
+_ Paper I - Research Methodology and Medical Statistics (Common for all
+Specialties)
+
+ia
+Time: 3 hrs | Max marks: 100
+
+is proposed to assess the efficacy of KirataTiktha in Kamala (Jaundice)
+con al drug. Explain the research protocol for the study.
+lic methods of research with contemporary methods.
+
+gy of survey studies with types, utility, and analysis.
+sting a case-control study.
+
+‘random sampling.
+ests. Discuss about chi-square test.
+
+ntages. The serum cholesterol levels (mg/dl)
+0, 190, 230, 220, 240. Calculate the
+============================================================
+PAGE 777 of 785
+============================================================
+Research Methodology & Biostatistics
+
+SHORT ESSAY 155
+4x 10 =40 Marks
+
+3. Explain about Fundamental Research.
+
+4. Explain about Clinical Research.
+
+EOL Mean, Median, and Mode.
+
+Nat aetna
+
+6. Mention the tests of Significance. Write the students 't' test with suitable
+============================================================
+PAGE 778 of 785
+============================================================
+754
+
+Previous Question Papers & Biblio:
+i gtaphy
+PG Ayurveda Preliminary Supplementary Examin
+
+Paper I - Research Methodology and Medical
+| Specialties)
+Time: 3 hrs | Max marks: 100
+Part A
+Essays (4x10=40)
+1. Explain the Steps in the research process,
+2. Define Survey. Write the method of conducting medicinal plant survey.
+3. Describe guidelines of CONSORT.
+4. Write the importance of Tantrayukti in research.
+Short notes (4x5=20)
+1. Explain fundamental research with relevant examples.
+2. Measures to improve
+3. LD-50 test.
+4. Define Randomized Controlled Trial. Explain the phases of a clinical trial.
+Part B
+Essays (4x10=40)
+1. Classify hypotheses. Explain the fundamentals of testing a hypothesis.
+2. Explain various methods of presentation of data.
+3. Describe vital statistics and its importance.
+4. Define Coefficient of Variation (C.V.). Ina series of boys, the mean blood
+pressure was 120, and the standard deviation (S.D.) was 10. In the same series,
+
+the mean height and S.D. were 160 cm and 5 cm, respectively. Find which
+character shows greater variation.
+
+ations — December 2020, KUHS
+Statistics (Common for all
+
+quality control and standardization of Ayurvedic medicine.
+
+f
+[
+’
+
+2ODoe-
+
+Rajiv Gandhi University of Health Sciences
+First Year M.D. Ayurveda Degree Examination - APRIL-2019
+Time: 3 HoursMax. Marks: 100
+RESEARCH METHODOLOGY AND MEDICAL STATISTICS PAPER I
+
+LONG ESSAY
+2 x 15 = 30 Marks nica ..
+1. Discuss the concept of Co-relation and Regression with Interpretation. Give an
+example. i : :
+2. Define 'Anusandhan'. Explain in detail about Literary research.
+============================================================
+PAGE 779 of 785
+============================================================
+1 Methodology & Biostatistics
+erent methods of presentation of statistical data.
+
+stical tests and write about the “+” test with examples.
+
+| and type II errors, power of test, and critical region.
+slication of statistics in Ayurvedic researches.
+
+edic research study.
+ew drug development
+============================================================
+PAGE 780 of 785
+============================================================
+@
+
+758
+
+partB :
+1 Describe the measures of centr
+
+2, Discuss the parametric and non-parame
+Q.3 Write short notes on-
+a) Types of error b) Hypothesis testing
+Q.4 Describe the Statistical Power and
+clinical significance.
+Q.5 Write short notes on any four of the following-
+a) SCOPUS b) ISSN andISBN c) Web browsing 4) Google scholar e) Student's t-Test
+
+oor he
+
+Previous Question Papers & Bibliography
+
+al tendency. Explain ANOVA and F-test
+tric tests and discuss McNemmar's test in detail.
+
+difference between statistical significance and
+
+Ph.D. (Ay-) COURSE WORK EXAMINATION, F EB.2024, NIA (DU), Jaipur
+Research Methodology & Medical Statistics and Computer Applications
+
+Rae = cae
+
+Time: 3 Hours Maximum Marks — 100 (Part A - 50 Marks; Part B - 50 Marks)
+
+PART A
+Q.1 You want to know the blood pressure pattern among adolescents of age 14 to 19 year
+
+either gender residing ina defined area. Prepare the appropriate design for this study
+
+considering all the aspects that might influence the results.
+dto ethics in biomedical researc
+
+Q.2 Explain the 12 general principles relate
+Q.3 Write short note on the following:
+
+a) Difference between conservation an
+b) Differentiate between emendation and conjectura
+
+brihatrayi or laghutray!.
+
+Q.4 Write the obj ectives for the following Aim of the study?
+
+a) Across-sectional study where the Aim of the study is - To assess the prevalence of goitre
+
+and its association with various risk factors among school- going children.
+
+b) A Randomised Controlled Trial where the Aim of the study is - To determine the protec tion
+
+and efficacy of drug Ain sufferers with mild hyperlipidemia. Here particularly Primary
+
+efficacy, Secondary efficacy, Exploratory efficacy and Safety objectives should be
+
+mentioned.
+
+Q.5 Suppose you use a histological test for cancer that has sensitivity, specificity, positive
+£90 percent. Which of the four indicators
+
+predictivity and negative predictivity in excess 0 i
+would youuse to reassure a patient that the positive result could still be an error? Explain your
+
+answer.
+
+ae d McNemmar's test in detail
+
+Q.1 Discuss Mann Whitney y' test and MeNemmar's est in detar.,
+
+Q.2 Describe measures of central tendency. Explain ANOVA and F-test.
+
+Q.3 Write short note 00° id Aer Polis
+
+a) Write the steps for testing the significance and discuss clinical significance.
+ur of the following:
+
+b) Types of Error 4
+
+H i rt note on any 10 ; ‘
+
+: ie a 5) pmedc) Dhara online d) SPSS e) Word processing
+Internet and explain data base software in detail.
+
+Q.5 Discuss about
+
+s of
+
+has per ICMR.
+
+drestoration in manuscriptology
+lemendation with examples from

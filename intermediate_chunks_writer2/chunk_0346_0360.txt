@@ -1,0 +1,839 @@
+# CHUNK 24/30 — Pages 346 to 360
+
+============================================================
+PAGE 346 of 447
+============================================================
+340 Basics of Research Methodology and Medical Sta
+
+ies for Ayurvedic 5,
+
+SE 037
+
+(2) Ina sample study of 450 patients in control group, the cure rate was %
+
+treatment group of 800, the cure rate was 80% calculate SE. (Difference between
+
+P,=90, q,=10,n, = 450
+P.=80, 800
+
+sx. -/20210,, 80%
+
+SE.=2
+Smapling procedure invariably generates difference between the sample and the
+tion parameters because of chance/Biological variability. Such a difference between samy
+population values is measured by statistic known as sampling error or standard error(S E
+
+Standard errors thus a measure of chance variation and it does not mean error orn
+
+take
+
+Greater the standard deviation, greater will be the standard error, asin small an
+Sampling error can be minimised by reducing the standard deviation, This can only be done
+taking large samples.
+
+Application and uses of S.E. of mean in large samples-
+
+(2) Todetermine whether the sampleis drawn from aknown population or not tenis
+means known  e, ifthe sample mean is larger than the known population mean «1 96SE
+chances aretha the sample snot drawn from the same population or the sample sun
+influence of some exlernal factors.
+
+(3) Tofind the S.E. of difference between ‘two means or to know ifthe observed diffe
+ence between the means of two sample is real and statistically ‘significant/ due to chance.
+(4) To calculate the size ofthe sample.
+Standard ¢rror of difference between two means
+
+Scanned with CamScanner
+============================================================
+PAGE 347 of 447
+============================================================
+pistribution
+
+n=no of observation
+
+® hey Confidence interval (C1),
+Sampyetin Theestimation of mean, median, 5
+“) soaspeciictrue value point of por HOM the sing
+suaaina specific value, Theref ning “Aled point ee nei
+lofsample estimates that are fixe, eae sn ate i iv 2
+Miedesree of confidences fixed appr aes
+ean 96S.) suchan interval is cated go, 9 8° Mean 5 25,4:5
+on S% confidence intervar. 4
+Simil’arly 99% confidence int
+erval is
+a se) Sapproximately mean «3 $F. (Exact ieervalis
+le a 99% C.L.
+E) [CT =Mean=2SE
+OF mis.
+Asitis difficult to take repeated sam
+‘ diffi ples from the same
+oa Boece oe ere nena? Population to see whether the
+vs ements eect Qing computed from the study sample
+ire aes i
+Inanormal distribution, 95% of sample means le in confidence init
+
+jens 1.96S.E.
+0F 95% C.1I= + 1.96 SE
+ys Thepropability or: relative frequency of such occurence by chance will be 5% or 0.05 ie.
+‘once in 20 times,
+____ Ifthe confidence limits are extended to cover wider interval/range between mean + 2.8
+means at 99% confidence interval, any value lying outside this interval will be rare. Its
+ability (P) will be 0.01 or 1%, once in 100 times.
+
+- Exercise-
+
+32% calculate 95% C.1. for one sample %
+
+‘Ans~ p=82, q= 100-82 = 18
+n= 164
+
+Scanned with CamScanner
+============================================================
+PAGE 348 of 447
+============================================================
+342 Basics of Research Methodology and Medical Statistics for Ayurvedic 54.
+
+95% C1 mean + 2S.E.
+
+=8246
+ie, mean - 2 S.E. = 82 -
+Mean + 2 S.E. = 82 +6 = 88
+95 % confidence interval = 76 - 88%
+(2) Ina comparative study, there are 625 patients in the study group, in which
+'S.D. = Skg and in the control group of 160 patients the mean 52 ky and)"
+CL. for difference between two means? ‘
+Ans. §,=5, n,= 625, w,=52
+S,=4, n,=160, u,=50
+
+=8242%3
+
+16
+
+[Sivas
+
+nT
+
+= eas + 18
+
+=037
+95% C.L of difference between two mean
+= Difference between two means +: 2 S.E
+
+Difference between two means =p, - jt,
+=52-50
+
+=2
+95% CL. =2 4 2%037
+=240.74
+ie, mean-2S.E.=2-0.74= 1.26
+mean +2S.E,=2+0.74=2.74
+95% CL. = 1,26 - 2.74kg
+
+Scanned with CamScanner
+============================================================
+PAGE 349 of 447
+============================================================
+Or the ‘anticipated happening’ is called Hy-
+‘age of doubt or research question, itis termed
+
+Hypothesis isa wild guess and significance isa search forts proof
+
+forward to accept or reject the claim often termed as tests of significance.
+
+Ifhypothesis are formulated in some measurable terms, itis called stat
+pothesis. A statistical hypothesis may be true or false. For acceptance or rejection of such
+hypothesis need some scientific approach, termed as ‘Testing of hypothesis’, and the sta-
+tistical tools that are used to do these tests are called ‘Tests of significance’.
+
+Testing of hypothesis-The word testing of hypothesis signifies the testing of one’s
+claim over the other. It is defined as the methodology that is used to see whether the differ-
+ence between the sample estimate (statistic) and the true value of pupulation (Parameter) or
+between two or more sample estimates themselves is due to sampling variation or other
+
+wise
+It measures the strength of evidence to prove or disprove the claims put forward by
+
+the investigator.
+Steps involved in testing of hypothesis-or stages in performing a test of
+
+significance-
+1, To setup a null hypothesis (H,)
+2. Set up an alternate hypothesis (H, or H)
+2. Calculate the appropriate test statistic with the relevant formula.
+4. Fix up the probability level : (P < 0.05, P< 0.01, P<0.001 ete.)
+5. Calculate the degree of freedom (4.f)
+
+6. Cor he calculated value of the test statistic with the table value and inter-
+. Compare the cal
+
+Scanned with CamScanner
+============================================================
+PAGE 350 of 447
+============================================================
+344 Basie of Retereh Methodology and Media Stic or Ayurvedic,
+(1) Nall hypothesis (Ht states that there i no difference between they
+ues and sample values. Its als called hypothesis of of no difference betscun sy
+sample and parameter of popultaion or between statistic of two samples Thi. 3
+nullifies the claim that the experimental result sciferent fiom or beter than,
+served already. “"
+
+Null hypothesis states that there is no difference before
+
+and after the treatmen:
+(i). Guduchi is not effective in jwara
+
+Gil. There is no association between prostitution and HIV/AIDS
+il). The mean Hbgm% in group I=mean Hbg,% in group Il
+(iv), The effectiveness of drug_A = effectiveness of drug B
+(¥). Drug Ais inferior or equal to drug B
+
+(vi). The Navaka gugglu has no role in medoroga etc.
+
+(2) Alternate hypothesis (H,/H,)-
+
+It states that there is significant difference b
+
+etween true values and sample values jy
+also states that there is significant difference befor
+
+e and after the treatment
+
+The hypothesis that is being accepted by the researcher, in the event of rejection
+null hypothesis is called ‘Alternate hypothesis’ usually denoted by H, or H, Otten te
+alternate by pothesis will be the real hypathesis of interest
+
+The hypothesis that “there is association” or “tow groups are unequal” orth snl
+estimate is not comming from the same population” and so on is called “Alternale by-
+pothesis”.
+
+eg.-
+(i) Guduchi. is effective in jwara.
+(ii) There is association between prostitution and HIV/AIDS infection
+(iii) The mean Hbgm% in group I 4 the mean Hbgm% in group II
+(iv) The effectiveness fo drug A ~ effectiveness of drug B
+(v) Drug Ais superior to drug B etc.
+(vi) Navaka gugglu has definite role in medoroga etc.
+(3) Calculate the appropriate test statistics with the relevant formula-
+
+The type of the statistical test depends upon the orgnial probability ee ‘
+from which the sample is drawn. Generally the normal distribution
+
+jon 0
+
+Scanned with CamScanner
+============================================================
+PAGE 351 of 447
+============================================================
+ple Values I
+
+f rejection op
+A, Often the
+
+“the sample
+ternale hy-
+
+345
+
+for most OF the biological data and hence ooo
+
+ence intervals are being applied ee
+Usually test for normality 2, tet)
+
+mim siaiy of particular staincal tex canyon” a me
+
+(i) whether the data is qualitative (
+
+Pt of standan
+
+U test, chi-square test,‘
+
+xpressed
+
+| ele aS percentage) or quantitative (Mean
+Bape GeAlfstive data. Chi-square (2) tes
+* For quantitative data- ‘t’ test
+
+(ii) Whether the sample size is large or
+S large or small (Sample size less than 3
+
+cred small sample) all (Sample size less than 30 is consid-
+
+(ii) Whether itis an one sample test or »
+
+Or two sample test, or more than two sample
+
+fea earapts test), uple test, or more than two samp
+
+Be Pie test One sample estimate like mean percentage es teted auninist a
+standard value or known value. Zs
+
+‘Two sample test-The statistic of two different samples are taken and tested
+
+After considering all these factors decide about the suitable test statistic and calcu-
+late the value with appropriate formula.
+
+(4) Fix up the probability level (P<0.05, P< 0.01, P<0,001) -
+
+The test of significance (Z test, t test or z°test etc) is performed to accept the null
+hypothesis (H.) or to reject it and accept the alternate hypothesis (H,)
+
+To make minimum error in rejection or acceptance of H,, The sampling distribution
+or the area under the normal curve is divided into two regions or zones-
+
+(a) A Zone of acceptance
+(b) A Zone of rejection
+falls in the plain area ie, within
+(a) Zone of acceptance- If The result of the ample pla
+the a 1.96 SE eal hypothesis is accepted, hence this area is called *Zone of
+
+acceptance’ for null hypothesis. :
+So Zone of acceptance contains 95% (mean + 1.96 S.E.) or 99% (Mean +. 2.58
+
+SE.) sample estimates
+
+(b) Zone of rejection-If the result of the sample falls in the shaded area i.e. beyond
+ne
+
+Mean + 1,96 S.E. it is significantly different from the universal value. Hence the H, of no
++1:
+
+. as is accepted, This shaded area is therefore called zone of rejec-
+seen is pic pt Adalat ot SL ENIRg e at Re Sk Oe the orca
+tion for null hypothsi:
+
+under the normal curve:
+
+Scanned with CamScanner
+============================================================
+PAGE 352 of 447
+============================================================
+Basics of Research Methodology and Medical S
+
+es for Ayurvedic Sey
+Olay
+
+‘Acceptance
+region of
+Ho
+
+Rejection region Rejection region
+25% 23
+
+196SE
+2= 1968
+
+Rejection region distributes in two tails
+
+Rejection
+Tegion of
+m0) Z=-196
+Rejection region for H, Rejection region for H,
+distributed in right tail distribution in left tail
+(High extreme) (lower extreme)
+
+As a routine we follow these zones of accep\
+significance of the result or estimated diffe
+of significance,
+
+‘Types I and Types II Error-
+
+1. Types I Error/ a Error-The
+hypothesis, even if it is true.
+
+If null hypothesis of no difference i
+
+Zone of acceptance at 5% level. It
+
+6,8 r0 10% etc. This is
+
+____ For example it we generate a null hypothesis that there is no association ker
+“the Weight of the drivers and chances of accidents, which is Feally true, But the stats
+sppened to be significant and hence the researcher is compelled to reject the ™
+
+tance and rejection to interpret the
+rence from the universe parameters at 5% level
+
+error that may be possible due to rejection of null
+
+is rejected even when the estimate falls in the
+means we are changing level of significance from 5% 10
+Committing type I error, also called ‘a’ error by changing the level o!
+
+Scanned with CamScanner
+============================================================
+PAGE 353 of 447
+============================================================
+ey gamentals of Testing of Hypothesis
+oy B
+= Fae and accept the alternate hypothesis th
+
+ae at there ig =
+peativs nd MNES Of accident. Th eg wn hich this son oferor eats woe
+oe rtor is agreeable to
+Type | Error.
+2, Type I Error/f Exror-The error that my
+Perici ir alse ‘at May be possible due to ace, al
+et eption of null
+Ifnull hypothesis of no differe,
+
+f rence is accepted
+ofngection it means we are changing level of acre
+significance.
+For example, if we generate a null hy
+
+¢ 'ypothesisi that there is no asso
+: I S no association betw.
+smoking and lung cancer which is realy false, But Statistical test happened tobe significant
+and hence the researcher is compelled t ris eecn-
+
+a ‘© accept the null hypothesis that there i
+tion between smoking and lung cancer. * resins
+
+Sven when the results fall in the zone
+Ince from 5% to 4,3,2, or 1 % level of
+
+‘Acceptance
+region of
+Ho
+Rejection region
+
+of Ho 2.5% : 2%
+
+of Ho 2 5%
+2-21968E_%
+
+(Committing Type I error rejecting H, at the point ‘A’ in the zone of acceptance)
+
+ied
+pret the / “0
+9% Tae Feta raion aera
+offo  —__ Iam ofio
+7=2196SE_ BOX)
+of null (Committing types II error accepting H, at the point ‘B’ in the Zone of acceptance),
+
+Inmedical science, type I error is considered more serious. To minimize the error of
+chance, we should select a large and random sample and interpret the result at 5% critical
+level of significance ‘ :
+
+i Terrors not serious, because it only needs confirmation of result by changing
+
+tance, i i
+a _ ied tailed test, if the result is interpreted at 10% (equivalent to 5% in two
+
+via isk of committing type I errors reduced, Ttis desirable to interpret the
+sic ee eare aece of 1% or 5% rather than committing type TI error
+‘null
+
+Scanned with CamScanner
+============================================================
+PAGE 354 of 447
+============================================================
+348 Basics of Research Methodology and Medical Statisties for Ayurvedic Setojy,
+
+To summarize, when a statistical hypothesis is treated there are 4 posibl
+interpreting the result
+
+1. The hypothesis *H,” is true and our test accepts it because the result fall
+the zone of acceptance at 5% level.
+
+2. The hypothesis *H,’is false and our test rejects it because the estimate fal
+shaded area of rejection,
+Hypoth
+tance zone at 5% level in plain area (Type I error)
+
+SH, is true still itis rejected, even when the estimate falls in
+
+4) Hypothesis ‘H,” is false still it is accepted, even when the estimate falls in rej
+
+tion zone (type Il error)
+
+Tnference ‘Accept it Reject it
+1. Hypothesis is Ture | Correct decision | ‘Type! Error
+2. Hypothesis is False | Type I Error Correct Decision
+
+(5) Calculate the degree of freedom-
+
+The degree of freedom denotes the number of sample items that can be choosen
+freely from all the samples in each group as it can influence the precision of the estimate
+considerabley.
+
+In order to do the statistical test, the calculated value of the tes
+compared with the corresponding table value- ‘t’ table, 7° table, ‘F” table etc, Such tables,
+are two way tables (columnwise & row-wise), in which level of probability is taken column
+wise and the degree of freedom is taken row-wise.
+
+If“n’ is the sample size, all the (n-1) subjects except the last one (nth) has got some
+‘amount of freedom to get selected, that is why degree of freedom (d.f) is always taken one
+less than total number i.e. (n-1).
+
+If there are two sample, the degree of freedom is taken as (n,+
+df. for one sample = (n-1)
+dif. for two samples = (n,-1)+(n-1)
+n+ n,-2]
+2 (6) Compare the calculated value of the test statistic with the table value and
+interpret-
+
+As a general rule, computed value is compared with that mentioned in reference
+table at 5% probability level (P<0.05) correspending to the appropriate degrees of freedom
+to get the minimum level of significance
+Ifthe calculated value of test statistic, z, t or zor F is more than the table value tht
+testis statistically significant at 5% level (0.05) ie. the probability of differing the a2"
+
+‘of the researcher (alternate hypothesis) is less than 5, if 100 sample studies have take"
+
+statistic is to be
+
+2)
+
+Scanned with CamScanner
+============================================================
+PAGE 355 of 447
+============================================================
+Set uals of Testing of Hypothesis
+
+ene ee
+we words, in 95% oF more of such sample sudiao ah ternate h =
+we alternate hypothesis may b
+
+ym
+
+Us
+Vithin ieee calculated value is less than or equal to tabl
+cally siriticant (P>0.05) wig HE vale, the inference i tt th
+fal 4 Giference between the two gene ea” Mil pothesis is accepted. That
+n Beaton 8 ‘any present numerically it ng
+ace, < ist of the statistical studie:
+De Inmo: studies, the levels of significance
+9% (P-0.005 nificance are set at 5% (P-0.05) 1%
+‘ eaten pee yy
+Tejey it el of significance = 1.96 § § —
+jee. Critical lev : ; ificance = +1.96 S.E. = 5% (0.05) level of significance.
+y significant level = + 2585.5. = 19, =
+Highly significant level 2.58S.E. = 1% (0.01) Level of significance
+p-value & Its Interpretation-
+‘value is defined as the probability of obtaining a result equal to or more extreme
+than what was actually obeserved, assuming that the hypothesis under consideration is true
+The distance from mean at which null hypothesis is rejected is level of significance
+poe (a) Before performing a test a significance level or threshold value is chosen traditionally
+imate s%0r 1%.
+1, Asmall p-value (< 0.5) indicates strong evidence against the null hypothesis (H),
+0 be so itis rejected
+ibles 2.A large P-value (> 0.5) indicates weak evidence against null hypothesis, so it
+umn fails to reject.
+3. P Value very close to cut off (0.05) are considered to be marginal, which needs
+ome attention
+isa So P-value helps to determine the significance of the results. The p-value is a num-
+
+berbetween 0-1 and is interpreted as-
+P<0,5-Significant (H, is false)
+P>0.5 - Not significant (H, is true)
+P-0.5- Need attention/Go either side
+
+‘istical power-
+i oo the null hypothesis (H,) when the alternate
+
+as tly rejectin: ins niivi
+peer Saas aie of the test or statistical power or sensitivity of the
+hypothesis Lis true
+test,
+
+ing wl
+ff the effect act
+
+a he alternate hypothesis (H,) when it is true or the
+The porbabilty of ccePE pec actualy exists called the power ofthe test
+. ability of a test to detect an elTECl
+
+P |Power Reject HH, is ture
+
+Scanned with CamScanner
+============================================================
+PAGE 356 of 447
+============================================================
+350 Bi
+
+of Research Methodology and Medical
+
+Uses =
+(i) To calculate minimum sample size
+Gi) To calculate minimum effect size
+
+Gil) To Make comparison between different statistical testing procedures © 6 i.
+tween a parametric and non-parametric test of the same hypothesis
+
+Factore that influence statistical power-
+
+(i) The statistical significance criterion used in the test ie
+0.05 (5%, 1 in 20)
+0.01 (1%, 1 in 100)
+0,001 (0.1%, 1 in 1000)
+
+‘The magnitude of the effect of interest in the population can be quantified in
+terms of an Effect size.
+
+Effect size =
+
+¥ - Treated group
+x - Control group
+G-- Standard deviation of outcomes in the treated and control sroups
+
+Pat’ Ga haa
+
+ent in a test
+
+Statistical power a sample size.
+(iv) The precision with which data are measured also influences statistical power
+
+er 1
+Statistical power & Mfeasurement emor
+
+(¥) The design of an experiment or observational study often influences the power
+
+As the statistical power incereases the chances of type II error ic., false negative
+decreases, it is also reffered to as false negative rate ().
+
+Power=1-B
+
+Statistical significance-
+
+The statistical significant means that the ‘statistic’ is reliable, and it doesn’t mea
+the finding is important. A researcher’s finding may be true without being important. Whe?
+the results are highly significant, they mean it is very porbably true.
+Statistical significance is attained when a ‘p’ value is less than the significance ©!
+i ‘a? (probability of rejecting the null hypothesis given that it is true). Significance eves
+how lilkely a result is due to chance. The most common level used to ™e*"
+
+Scanned with CamScanner
+============================================================
+PAGE 357 of 447
+============================================================
+entals of Testing of Hypothesis
+
+itt
+
+‘agg cance of Being true (P<0.05). cry
+
+Only random representative samples should he Used in signifi
+Bikes geal emiicance i ll about the chance of findings that ye es emi
+a at wall not hold up in the
+
+Clinical
+
+Clinical significance is a decision based on
+
+On the practical valu eva
+passes i mlb e practical value or relevance of a
+patteeance has little to do
+
+ws
+
+95 out of 100. This n
+Significance levels are p<0.01 and p
+
+8 that the finding
+00)
+
+6
+future
+
+want ist
+“Hedin | gis ean be statistically sign
+
+sody might find a new drug lowered blood pressure on ave
+pressure wouldn't Justify the action of new drug significant
+Measures of clinical significance-
+
+Anumber of methods have been developed to assess ‘Clinically significant’, mean-
+ing ful, ‘minimal important change’. However there are no clear consensuses regarding
+Ol groups sandards for determining clinically meaningful change
+t in a tes, (i) Effect size- Effect size was first developed by Cohen to assess the magnitude of
+treatment effect. Effect size is based on the ratio of the difference between baseline score
+(X) and follow up (X,) scores to the standard deviation of the baseline score (S.D.,). Un-
+like significance tests, “Effect size’ is independent of sample size, it doesn't increase by
+increasig sample si
+
+tly.
+
+al power
+
+e powe ;
+Be (ii) Reliable chance index (RCI)-Jacobson and Tridax developed RCI, the past
+esi (after) treatment score is subtracted from the pretreatment score and divided by the stan-
+dard error of the differences, if the absolute value of ‘tis greater than 1.96 then change is
+Considered statistically reliable. Identification of clinically meaningfull change requires
+that norms be available for a normal population.
+bee (X past-X pre)
+When ete -
+J2(S prev-yxx)
+level
+eves X past = Individual’s raw score at past eo
+~ ”. re tre
+ag X pre = Individual’s raw score at P
+
+Scanned with CamScanner
+============================================================
+PAGE 358 of 447
+============================================================
+382
+
+Basics of Research Methodology and Medical Statistics for Ayuryey Sty
+
+Spre = Stantard deviation
+
+Orx,, = Se SE
+
+Scone = Pre-therapy S.D.
+Yor ~ Reliability of measur
+
+YX = Reliability of measure
+
+Where-S.£.=S,_., /1-Ysample
+
+|
+
+of sample at pre treatment
+
+ire
+
+LX pup =-5 Past = S.E
+on = ast
+
+0)
+
+useful statistics for assessing in
+individual.
+
+Score is estimated by multipl
+Of one minus its reliability coefficis
+
+Stastical significance V/S
+
+I. Statistical significance fo
+cance is defined by the smallest cli
+
+4. ‘Q’ value encot
+Statistical conventions.
+
+Standard error of measurement (SEM)-
+Me Horney and Tarlov prop.
+ivi
+
+ient.
+
+2. Clincial trials have relied almost exclusively on the
+in scores from outcome measures in intei
+
+uurages cllinical significant interpretations away from the arbite
+
+5. Statistical significance measures how likely any apparent differences in ¢ 0%
+come between treatment and control groups are real and not due to chance
+
+osed the standard error of measur
+
+fement (SEM) as
+tual chance. The SEM is the stand
+
+lard deviation ofa
+
+lying the standard deviation for a sample by square ro
+
+clinical significance-
+
+uses on the null value of the effect, clinical signifi
+ically beneficial and harmful values of the effect
+
+Scanned with CamScanner
+============================================================
+PAGE 359 of 447
+============================================================
+pundamentals of Testing of Hy pothesig
+
+I practice
+
+he differ
+
+8. Relative risk is independe,
+
+9. Clinical significance provides an ans...
+10. Arecent review by Hogan (2007) fost ier Bat Ocean
+
+fiom random clinical trials (RCT's) may be sigue
+futber go and prove that these been? “ttscally significa but researc
+
+are clinical relevant eo
+Importance of test of significance.
+
+( The natural variation or chan,
+
+Has cautioned that many ofthe reported «
+
+ce variation from sample to sample or between
+(Sey), | sample and se wich cd be due to some extemal factors. The tests of reine, os
+. 3 : of significance are
+Viationopge | sasieal test which measure the probability of chance of ovcureace cron differences in
+° / ature
+iia (ii) The test defines the confidence limits of population value
+
+(ii) If population mean is known, then through applicaton of tests of significance
+we can also know whether a particular sample is drawn from a particular universe or not
+
+(iv) ‘Z’ test/ ‘t’ test express the difference observed in terms of standard error, this is
+a measure of variation in sample estimates that occur by chance
+
+Application of tests of significance in medical research-
+
+cal signi
+a (1) Measure of individual variability such as standard deviation (S.D.), normal dis-
+eect
+
+tribution, standard error are calculated by test of significance
+changes
+
+| intervel
+e of these
+
+(2) These tests are used to interpret the results and find the significance level of
+difference.
+
+(3) The difference observed is expressed in terms of significance/probability/rela-
+thedng | We equency.
+rdless of
+
+_grbita
+g ot!
+
+ys"
+
+Scanned with CamScanner
+============================================================
+PAGE 360 of 447
+============================================================
+Univariate Analysis of Categorical Data
+SS
+
+Odds Ratio (OR)-
+
+The odds ratio (OR) is a measure of association between an exposure and an
+come. It represent the odds that an outcome will occur given particular exposure, Th
+of the outcome are compared with presence and absence of exposure.
+
+The odds ratio is measure of effect size, describing the strength of association.
+non-independence between two binary data values. It is used as a descriptive statistics Ty,
+odds ratio treats the two variables being compared symmetrically and can be estimates
+using some types of non-random samples.
+
+‘Odds ratio are used to compare the relative odds of the occurence of the outcome f
+interest (e.g. disease). given exposure to the variabale of interest (e.g. medical history)
+
+This ratio can determine whether a particular exposure is a risk factor for a particu
+lar outcome and to compare the magnitude of various risk factors for that outcome
+Calculation of O.R-
+Method-1
+
+PG,= Represents the odds of the event of interest of group 1.
+PG,= Represents the odds of the event of interest of group 2
+Method-2
+
+Using 22 contingency table
+
+Scanned with CamScanner

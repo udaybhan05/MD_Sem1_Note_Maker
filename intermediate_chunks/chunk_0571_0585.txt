@@ -1,0 +1,382 @@
+# CHUNK 39/53 — Pages 571 to 585
+
+============================================================
+PAGE 571 of 785
+============================================================
+SIS & DISEASE
+FREQUENCY
+
+in dence, prevalence, odds ratio, and relative
+intervals for key epidemiological
+
+is in healthcare
+
+- mode of transport, Some rope pref er cars, others prefer buses, and some use bicycles. The
+cyc le); rather than numerical values, making it an ideal
+
+: equally essential, particularly when evaluating
+ents, (e.g., effective, ineffective, partially
+understand how many patients fall into each —
+
+Mis pty
+is stical eine used to analyze and
+orical variable. It examines how
+
+ng relationships with othet
+============================================================
+PAGE 572 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 573 of 785
+============================================================
+Research Methodology & Biostatistics
+Numerical Example: 51
+_ Ina case-control study of lung cancer, 80 out of 100 patients with lung cancer —
+smokers, while 40 out of 100 people without lung cancer (controls) are smokers, *
+calculated as:
+t of 100 people with lung cancer are smokers (Group A).
+00 people without lung cancer are smokers (Group B).
+
+p Calculation:
+ate the odds of exposure (smoking) in the lung cancer group (Group A):
+
+8) ate
+e Odds
+
+; oui 80.
+Odds inGroupA= [99 —80 ~ 20
+
+40
+
+ae
+roupB= 100 — 40 ~ 6
+============================================================
+PAGE 574 of 785
+============================================================
+Diseas,
+e Fr
+equency, Demography, and Vital Statistics
+
+proportion of individuals in
+
+a Cit : . Fs a ‘
+single point in time, population who have a specific disease
+
+Number of
+existing ¢
+same pointin time. & Cases at a specific point in time/Total
+
+ber of c cases (existing and nov) during a period / Total
+
+24, there were 500 cases of
+
+‘the ee prevalence of flu for that year would be
+
+ere is comparison of two groups of
+e who don't—and teh question is in
+
+vant to calculate the odds ratio is
+earchers want to
+ersus individuals
+
+; of an event
+trol studies.
+============================================================
+PAGE 575 of 785
+============================================================
+ital's patients are dj
+
+ify a find that 10% of a hospita ia
+
+<r : youn interval to estimate how confident YOu are th, vig
+
+rue pre alence in the population. For example, you Might be ot
+cen eis between 8% and 12%.
+
+Osed y,
+
+uf values that is likely to contain the true
+ith a given level of confidence (e.g.,95%).
+
+POPUlation
+
+7 confidence level (€.g., 1.96 for 95%
+
+i
+
+and we want a 95%
+============================================================
+PAGE 576 of 785
+============================================================
+Measures the absolute difference in risk
+between two groups
+
+Range of values likely to contain the
+true proportion
+
+ence the chances of winning. The comparison involves two groups:
+ntensive training (Group A) and another without intensive training
+
+eness of treatments or
+alth outcomes.
+
+val with a new cancer
+» 3.8], this interval
+============================================================
+PAGE 577 of 785
+============================================================
+“Oeil & Biostatistics 553
+RD =0.10-0.05=0.05 (or 5%)
+This means the drug reduces the absolute risk of a heart attack by 5%.
+
+Importance:
+
+¢ Relative Risk (RR) helps quantify how much more (or less) likely an exposed group
+is to experience an outcome compared to an unexposed group.
+
+e Risk Difference (RD) provides an absolute measure of how exposure affects
+
+outcome risk, aiding in evaluating the impact of interventions.
+
+¢ Both are important for understanding the potential benefits or harms of treatments.
+
+especially in cohort studies and clinical trials.
+Guides policy decisions and clinical recommendations by quantifying the effects o¢
+risk factors.
+
+Univariate analysis of categorical data, along with epidemiological measures lik
+incidence, prevalence, odds ratio, relative risk, and risk difference, play a pivotal role in
+understanding patterns within data and making informed decisions in both research ang
+healthcare. Confidence intervals add precision by providing a range of likely values for these
+measures, ensuring that decision-makers can trust the robustness of their findings. Whether
+assessing disease risk, treatment effectiveness, or behavioral patterns, these statistical tools
+are essential for analyzing and interpreting categorical data.
+
+Univariate analysis & AiferHr fala e HI categorical variable Aa HI AAA He,
+an 34 ares Gere 8 oa: Host & ahora apr strepers Het fore soa feat sar 31 Incidence
+HK prevalence sat sraereome fet population tag sik ager Stare & Ae Al AT TS
+%, wal confidence intervals #4 Sami a faaetiaa gee Ha a feu aunlsa ai SI ww ST
+JEM td @| safe ratio 3K relative risk 94 Sa GiRan SAH sik ohona sta Gada Hl aaa, F4
+fe Qa ait bes & her} sha aaa | Confidence intervals 4 Sat FH Steal Hl ATA EL
+oH i Sisal i AsgS Sard @1 a Tiferala soa fatten sada F Ser ted ar eas SEA
+cane Berar a Preheat ee, afk erea—srentta Paola aay fare siftarl SI
+
+Summary Table
+
+a es Inerpetaton
+
+Odds Ratio (OR) OR=4/b axd Compares the odds of an event between
+eld bxe two groups
+
+Relative Risk a z Db Compares the risk of an event betwee?
+RR=
+(RR) <q two groups.
+============================================================
+PAGE 578 of 785
+============================================================
+Disease Frequency, Demography, and Vital Statistics
+
+Kk (RR): The ratio of the Tisk of an outcome in the exposed group to the
+unexposed group.
+ence (RD): The absolute differe
+
+nce in risk between the exposed and
+groups.
+
+Risk of outcome in exposed group _
+Risk of outcome in unexposed group
+
+ses in the exposed group
+
+hon-cases in the exposed group
+in the unexposed group
+
+cases in the unexposed group
+
+posed group - Risk of outcome in unexposed group
+============================================================
+PAGE 579 of 785
+============================================================
+s. Vital Statistics offer critical
+A mortality rates, and the
+- formulating public health
+
+Ith and well-being
+ng health issues, _
+\ entions.
+
+offices, health
+
+documents such
+and medical
+============================================================
+PAGE 580 of 785
+============================================================
+Disease Frequency, Demography, and Vital Statistics
+
+diabetes in a population of 1,009 people is 15%, Calculate the 95%
+for the prevalence,
+
+t € risk of developing heart disease in smokers is 12%, while the
+
+the relative risk (RR) and interpret the result.
+
+‘0 out of 200 patients in the treatment group experienced side
+
+out of 1 50 in the placebo group. Calculate the odds ratio (OR)
+
+%. Calculate
+
+€ in a city is 2 per 10,000 people per year. What is the
+cidence rate?
+
+C developing an adverse reaction is 8% in the treatment
+1 group. Calculate the risk difference (RD).
+============================================================
+PAGE 581 of 785
+============================================================
+Research Methodology & Biostatistics
+confidence interval includes
+there may beno difference between the treatment and control groups.
+O Guiding Clinical Decisions: Confidence intervals are essential for guiding .);
+~ decision-making and public health policies. They help healthcare sists Clinicas
+evaluate the precision of the odds ratio and communicate the certain
+nce-based medicine, treatments Picton, ,
+
+S
+
+treatment effects to patients. In evide
+es with narrow confidence intervals are often preferred, as they provide o....”
+Steate,
+
+1, this indicates that the effect could be ny ti Ss
+ani
+8
+
+about the potential benefits and risks.
+Example: If the odds ratio is 2.5 with a confidence interval of [1.5,3 9) ;
+ar that the treatment is likely effective. Conversely, if the count
+[0.8, 2.9], the effect is less certain, suggesting Bas oa
+en
+
+, Statistical Significance: Confidence intervals complem
+value can indicate whether an effect exists, confidence a a
+s ible effects. For example, if the confidence interval for aii ;
+this suggests that the result is statistically significant and ‘a
+tween exposure and outcome. However, the width “ae
+
+| Decision-Making: Confidence intervals far
+- of estimates and play a pivotal role in
+
+By providing a range of likely values,
+icians to better understand the
+============================================================
+PAGE 582 of 785
+============================================================
+Disease Frequency, Demography, and Vital Statistics
+Hon:
+
+Health Interventions: Helps identify age groups with higher mortality rates,
+r targeted health interventions and resource allocation.
+
+licy Development: Assists in developing age-specific health policies and
+
+anding Health Risks: Provides insights into the specific health risks faced by
+ge groups.
+
+pecific Mortality Rate: Indicates higher mortality in that specific age
+hich may be due to age-related diseases, accidents, or inadequate healthcare for
+cific Mortality Rate: Suggests better health outcomes for that age group,
+ective health interventions and access to healthcare.
+
+tio (MMR):
+of maternal deaths per 100,000 live births.
+
+of Maternal Deaths
+ber of Live births
+
+deaths out of 10,000 live births:
+
+} 100,000
+
+00 live births
+
+wality and accessibility of maternal
+gaps in maternal healthcare and
+
+aternal health and reducing
+
+be due to inadequate
+poor healthcare
+
+S to skilled
+============================================================
+PAGE 583 of 785
+============================================================
+ch Methodology & Biostatistics 5
+e Death Rate (CDR): =
+
+mn: Measures the total number of deaths in a population over as
+expressed per 1,000 or 100,000 people.
+
+CoR= ( Number of Deaths
+
+Total Population
+
+) 1000
+
+eare 500 deaths in a population of 100,000 the CDR would be:
+| X 1,000 = 5 per 1,000 people
+
+bring: Provides a broad measure of overall mortality in q
+B
+
+tor trends in population health over time.
+
+systems, and higher
+th interventions and
+============================================================
+PAGE 584 of 785
+============================================================
+Disease Frequency, Demography, and Vital Statistics
+
+By analyzing vital Statistics, researchers can pinpoint health disparities
+
+: ae is of public health programs. For instance, high mortality
+gl Y Prompt targeted health interventions or resource allocation.
+
+. a nae use these statistics to inform policies on healthcare,
+cee, Wousre, For example, trends in fertility rates can influence
+maternity leave policies and child care services.
+
+pported in aggregated forms such as annual reports or
+are. crucial for stakeholders, including researchers,
+‘public, to access and utilize vital information.
+
+aber of live births in a population over a specific
+000 people.
+
+- Number of Live Births yy
+_ Total Population 9
+
+00,000 has 12,000 live births in a year:
+
+to the rate of population growth,
+============================================================
+PAGE 585 of 785
+============================================================
+Research Methodology & Biostatistics
+_ impacts to inform policies aimed at balancing population growth with enviro
+conservation.
+
+ulation Growth Rate:
+
+563
+nMental
+efinition: The rate at which the population increases or decreases over time.
+
+Population at Start of Period
+
+ion at End of Period - Population at Start of Set
+I

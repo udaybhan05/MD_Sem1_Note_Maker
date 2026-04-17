@@ -1,0 +1,733 @@
+# CHUNK 4/53 — Pages 46 to 60
+
+============================================================
+PAGE 46 of 785
+============================================================
+Research Methodology & Biostatistics as
+© Minimal technology usage: Often does not require advanced technology.
+
+© Minimal funding: Generally requires fewer resources.
+oO Controlled variables: Focuses on highly controlled environments.
+°
+
+Outcome: Results in new theories or principles that could serve as a
+foundation for future applied research.
+
+© Universal applications: Findings often have a broad range of potential
+applications across different fields.
+e Examples:
+© Comparative study of different commentaries on same text.
+© Restructuring the causes of a disease mentioned in the text with current food
+habits & lifestyle.
+2. Applied Research
+Applied research is conducted to solve a specific, practical problem. The goal is defined
+from the beginning, and the research aims to apply scientific methods to address real-world
+issues.
+e KeyCharacteristics:
+© Problem-focused: Research is driven by a specific, real-world problem.
+© Descriptive: Often seeks to describe or evaluate a solution to the problem.
+© High technology usage: Often relies on advanced technologies and
+methodologies.
+© Good funding: Requires substantial financial resources due to the practical
+nature of the research.
+© Outcome: Results in new products, services, or technologies that have
+immediate commercial or practical value.
+© Real-life variables: Conducted in real-world scenarios where multiple
+variables are present.
+¢ Examples:
+© Developing anew vaccine to combat a viral outbreak.
+O Designing an AJ algorithm for Ayurveda diagnosis.
+Major Differences between Pure Research and Applied Research
+
+Parameter
+
+Pre-Research
+Mindset
+
+Pure Research Applied Research
+
+No specific goal Clear, pre-defined goal
+============================================================
+PAGE 47 of 785
+============================================================
+22 Research Basics
+Objectives that do not directly address the research problem or contribute
+meaningfully to solving it may waste time and resources.
+
+4. Unrealistic Timelines:
+Objectives must be achievable within the study's timeline. Overestimating
+how quickly objectives can be met may cause delays or hinder the quality of the
+research.
+stu ea SMART @8 atte - fae, aeia, sa eet aie, sreifte, aie area
+
+STAR Bea Saas Tet Ruitta ard 3, safe fare seve sa ares ahs pret H ferrfsta aed SI ze
+
+darter 2 H aa: A are Taka F steve at teaaarhtce cei ar Peake ak sarees aera
+
+Sinai ar Rater eS waa fer Sle S, Bit Mer AT Tora Ske aaa HK Poa HST Stel Ad |
+Once clear objectives have been established, the next step is to create a research
+
+design. This design acts as the blueprint for how the research will be conducted, ensuring that
+the methods align with the study's goals and objectives.
+
+The research design is the blueprint of the research project. It outlines the strategies that
+will de used to address the research question and achieve the objectives. Research design
+should reflect a deep understanding of observational and experimental designs, as well as
+qualitative and quantitative approaches.
+
+In research methodology, various classifications of research exist depending on the
+objectives, nature of data, and approaches used. Understanding the types of research helps in
+selecting the appropriate methods and techniques to solve specific problems or expand
+knowledge in a particular field. This section elaborates on the types of research based on
+goals, variables, and interventions.
+
+Research can be categorized into Pure Research and Applied Research depending on
+the intention behind the investigation.
+
+1. Pure Research (Fundamental Research)
+
+Pure research is conducted to enhance knowledge, driven primarily by curiosity, interest,
+
+and intuition. It is exploratory in nature and does not aim for immediate practical
+applications.
+
+e Key Characteristics:
+
+© No specific goal: The research does not start with a pre-defined practical
+outcome but seeks to expand knowledge.
+
+9 Exploratory: It focuses on exploring new ideas and theories.
+============================================================
+PAGE 48 of 785
+============================================================
+Research Methodology & Biostatistics pal
+2. Identify Key Outcomes or Variables:
+Based on the research problem, determine the variables or outcomes you need to
+measure. This will guide the formulation of specific objectives that focus on these
+variables.
+3. Break Down the General Objective:
+After defining a broad, general objective, deconstruct it into several specific
+objectives that are feasible to accomplish within the research timeline.
+4. Ensure Each Objective is SMART:
+Review each objective to ensure it follows the SMART criteria, making it easy to
+- track progress and measure success.
+Example ofa SMART Objective Breakdown
+_ Research Topic:
+"Byaluating the Impact of Physical Activity on Mental Health in University Students”
+e General Objective:
+To evaluate the impact of physical activity on the mental health of university students
+over the course of one academic year.
+e Specific Objectives:
+To measure the change in students' levels of anxiety and depression after 12 weeks of
+regular physical activity using validated psychometric tools.
+= Specific: Focuses on anxiety and depression.
+= Measurable: Uses validated psychometric tools.
+= Achievable: Data can be collected via student self-assessments.
+= Relevant: Tied to mental health outcomes of the research.
+= Time-bound: Withina 12-week period.
+
+1, Being Too Vague:
+
+Vague objectives such as "to improve patienthealth" lack the specificity needed for
+actionable research, It is essential to clarify what aspect of health is being targeted
+and how it will be measured,
+
+2. Overly Ambitious Objectives:
+
+Trying to achieve too many outcomes or solve too broad of a problem can overwhelm
+the research process. Objectives must be narrowed to what can be realistically
+accomplished within the given resources and timeframe.
+
+3. Lack of Alignment with Research Problem:
+============================================================
+PAGE 49 of 785
+============================================================
+aT va
+
+te Research Basics
+
+Another way to categorize research is based on whether the researcher atl In the
+study or simply observes, leading to two types: Observational Research and
+Interventional Research.
+1. Observational Research
+In observational research, the researcher does not interfere with the subjects but observes
+and collects data without introducing any changes. This type of research often focuses on
+real-world settings and natural behaviors.
+e Key Characteristics:
+© Non-interference: The researcher does not modify the environment or the
+subject's behavior.
+© Natural settings: The research takes place in real-world environments.
+© Time-efficient: Generally quicker as it does not require long-term
+manipulation of variables.
+O Examples:
+© Observing the behavior of children in a playground to study social
+interactions.
+
+© Tracking eating habits of a population over time to understand the link
+between diet and health.
+
+2. Interventional Research
+
+Also called clinical research, this involves introducing some kind of intervention (e. g.,
+
+drug, procedure, or treatment) and studying its effects. It often takes longer and requires
+rigorous planning and ethical considerations.
+
+¢ Key Characteristics:
+
+© Intervention: The researcher applies an external factor, such as a drug or
+treatment, to observe its effects.
+
+© Longer duration: Requires monitoring over time to study the effects of the
+intervention.
+
+© More funding required: Since interventions often require expensive
+equipment, medications, or procedures.
+
+e Examples:
+
+© Aclinical trial studying the effectiveness of anew cancer drug.
+
+O Anexperimenttesting the effect of a new surgical procedure on patient recovery.
+============================================================
+PAGE 50 of 785
+============================================================
+Research Methodology & Biostatistics 25
+e KeyCharacteristics:
+© Numbers and graphs: Data is represented numerically.
+
+O Close-ended: Typically uses structured methods like surveys, experiments, and
+observation with predefined variables.
+© Objective: Less susceptible to researcher bias compared to qualitative methods.
+© Biases: Can face challenges like sampling bias or measurement bias.
+e Examples:
+© Conducting a clinical trial to test the effectiveness of anew drug.
+© Surveying a large population to understand IQ patterns.
+3. Mixed Approach
+The mixed approach combines both qualitative and quantitative methods to provide a
+more comprehensive understanding of a research problem. This approach can be applied
+sequentially or simultaneously.
+
+e Key Characteristics:
+© Combines both methods: Integrates qualitative insights with quantitative rigor.
+© Hblistic view: Offers both depth and breadth in the analysis.
+
+e Examples:
+© Astudy that surveys patient outcomes (quantitative) while also conducting in-
+depth interviews to understand patient satisfaction (qualitative).
+
+Major Differences between Qualitative and Quantitative Research
+
+Qualitative Research Quantitative Research
+Data
+
+oe
+Formulating hypotheses Testing hypothesis
+
+Respondents Few respondents needed Requires a large sample
+size
+
+uestionnaire
+ae Open-ended Close-ended
+Data i
+
+In-depth understanding Statistical testing of hypothesis
+============================================================
+PAGE 51 of 785
+============================================================
+Research Basics
+
+Applied Research
+
+Solving a particular problem
+
+24
+
+Advancement of knowledge
+Nature of Work Exploratory
+
+May have future implications
+| Seopa! 4 | Universal and theoretical
+Technology Ue
+
+Descriptive
+
+Designed for immediate
+application
+
+Specific and practical
+
+Requires significant funding
+
+Leads to new products,
+technologies, or services
+
+Commercial Nh
+Outcomes i
+
+Se ee st 2 sony
+
+‘Research can also be categorized based on the type of data or variables studied, leading to
+Qualitative Research, Quantitative Research, anda Mixed Approach.
+1. Qualitative Research
+Qualitative research focuses on exploring and understanding human behavior, beliefs,
+experiences, or social phenomena through words and meanings. It often involves open-
+ended data collection methods like interviews, focus groups, and observational studies.
+¢ Key Characteristics:
+© Words and meanings: Data is collected in the form of text, stories, or narratives.
+© Open-ended: Uses flexible data collection tools like interviews or focus groups.
+O Subjective interpretation: The researcher plays a central role in interpreting the
+data.
+O Biases: Susceptible to biases such as observer bias or recall bias.
+¢ Examples:
+© Interviewing cancer patients to understand their emotional experiences during
+treatment.
+© A focus group exploring consumer perceptions of anew brand.
+2. Quantitative Research
+Quantitative research focuses on numerical data and statistical analysis. It seeks to test
+
+theories or hypotheses by quantifying variables and using mathematical or computational
+techniques.
+============================================================
+PAGE 52 of 785
+============================================================
+Research Methodology & Biostatistics 29
+Key Features: hi
+
+e Focuses on what is happening, not why it happens.
+
+e¢ Nomanipulation of variables or control groups.
+
+e Describes relationships between variables without establishing causality.
+Data Collection Methods:
+
+e Surveys
+
+e Observations
+
+e Case Studies
+
+e Cross-sectional studies
+
+e Longitudinal studies
+Variants of Descriptive Research:
+A. Cross-Sectional Studies
+
+Cross-sectional studies observe a population at one specific point in time, often to
+examine the prevalence ofa condition or characteristic.
+
+e Key Features:
+© Datais collected once, providing a "snapshot" of the population.
+© Commonly used in public health, social sciences, and marketing.
+© Cannotestablish temporal relationships between variables.
+B. Longitudinal Studies
+Longitudinal studies involve repeated observations of the same subjects over a period of
+time.
+© Key Features:
+© Helps track changes or developments in a population over time.
+© Useful for studying trends, behaviors, and health outcomes.
+© Datacollection can occur over years or even decades.
+
+* Example: A study tracking the academic performance of students from elementary
+school to high school.
+
+C. Case Studies
+Case studies provide an in-depth analysis of a single individual, group, or situation.
+% Key Features:
+
+© Offers a detailed examination ofa particular instance or case.
+
+© Cannot be generalized to a larger population but provides rich, qualitative
+insights.
+============================================================
+PAGE 53 of 785
+============================================================
+se Research Bas;
+
+3. Phase III: Confirms efficacy and monitorsadverse reactions ina larger
+patient population. F ip
+4. Phase IV: Post-market surveillance to track long-term effects and safety.
+e Key Characteristics: ip
+© Human subjects: Involves testing on humans in carefully controlled conditions,
+© Regulatory approval: Often requires approval from bodies like the Ethica|
+commnittes before trials begin.
+© Ethics: Requires informed consent and ongoing monitoring for adverse effects,
+Examples:
+© Aclinical trial for anew prameha drug.
+©. Testing anew Agnikarma on patients with chronic pain.
+©. Testing anew Ksharakarma on patients with chronic pain.
+Major Differences between Preclinical and Clinical Research
+
+Preclinical Research Clinical Research
+| Subjects | Animals or cell cultures Human subjects
+
+Test safety and efficacy in
+humans
+
+Ny, Establish basic safety and
+
+Ethical Concerns
+
+Later-stage testing
+
+Requires strict ethical
+
+Fewer ethical i
+cal concerns oversight
+
+1. Descriptive Research
+Descriptive research is designed to describe the characteristics, behaviors, or conditions
+ofa specific population or phenomenon, It does not attempt to determine cause-and-effect
+relationships but focuses on providing a comprehensive overview of a subject.
+Purpose:
+
+The goal of descriptive research is to observe, describe, and document aspects of a
+
+situation as it naturally occurs. It answers "what," "When," "where," and "how" questions but
+does not explore "why."
+============================================================
+PAGE 54 of 785
+============================================================
+ae
+
+Research Methodology & Biostatistics 27
+Major Differences between Observational and Interventional Research
+
+Observational Research Interventional Research
+
+a : : j External intervention (e.g.,
+tion i
+Interven’ No intervention g or treatment)
+| Duration Shorter Longer
+
+Can enroll in multiple Can enroll in only one
+Hs ts ,
+eo observational studies interventional study
+
+May have future implications ilies ee uatoite ensign
+/ application
+Universal application Specific to a particular field
+
+| Outcome
+
+1. Preclinical Research
+
+Preclinical research involves laboratory studies, often using cell cultures or animal
+models, to test the safety and efficacy of new treatments, drugs, or medical devices before
+they are tested on humans.
+
+° Key Characteristics:
+© Early-stage testing: It precedes human clinical trials.
+© Non-human subjects: Often involves testing on animals or in vitro (outside ofa
+; living organism).
+
+© Safety and efficacy: The goal is to establish basic safety and biological efficacy
+a before moving to human trials.
+
+_¢ Examples:
+© Testing the effects ofanew drug on cancer cells in the lab.
+© Animal studies to assess the safety ofa new dosage ofa drug.
+
+2, Clinical Research
+Clinical research involves testing new drugs, treatments, or medical devices on human
+- subjects. It follows strict protocols and ethical guidelines to ensure the safety and well-being
+of participants.
+e Phases:
+1. Phase I: Tests safety and dosage in a small group of healthy volunteers.
+2, Phase II: Evaluates efficacy and side effects in patients with the disease.
+
+e
+============================================================
+PAGE 55 of 785
+============================================================
+32 Research Basics
+E. Cross-Sectional Analytical Studies his
+While cross-sectional studies are typically descriptive, they can be used analytically
+when relationships between variables are analyzed statistically.
+e Key Features:
+© Datacollected ata single point in time.
+© Relationships between variables are analyzed (but not cause and effect).
+© Lesscostly and quicker compared to longitudinal designs.
+e Example: A cross-sectional study analyzing the relationship between obesity and
+diabetes in a population. :
+F. Quasi-Experimental Designs
+Quasi-experimental designs involve the manipulation of an independent variable
+without random assignment to groups.
+e Key Features:
+O Used when randomization is not feasible.
+O More prone to bias compared to RCTs but still allows for causal inference.
+© Common in educational and social science research.
+e Example: Studying the effect of a new teaching method on student performance
+where random assignment to teaching methods is not possible.
+Major Differences Between Descriptive and Analytical Research
+
+Descriptive Research Analytical Research
+Describes the "what" of Explores "why" and "how
+phenomena phenomena occur
+Vocus Describes characteristics Tests hypotheses,
+or behaviors establishes relationships
+Variables No manipulation of
+variables
+Data Analysis Descriptive Statistics,
+frequencies
+Research Design Cross-sectional,
+case studies, surveys
+
+Involves manipulation or
+analysis of variables
+
+Statistical tests (e.g.,
+regression, ANOVA)
+
+Cohort studies, case-
+control, RCTs
+
+Cause-and-effect
+conclusions
+
+Detailed documentation
+============================================================
+PAGE 56 of 785
+============================================================
+Research Methodology & Biostatistics 31
+e Key Features:
+©. Retrospective study design.
+© Focuses on comparing exposures between cases and controls.
+© Efficient for studying rare diseases or conditions.
+e Example: A study comparing the smoking habits of lung cancer patients (cases) to
+those without lung cancer (controls)
+B. Cohort Studies
+Cohort studies follow a group of people (a cohort) over time to examine the relationship
+between exposures and outcomes.
+e Key Features:
+© Prospective or retrospective design.
+© Subjects are grouped based on exposure to a risk factor and followed over time.
+© Useful for studying incidence and risk factors for diseases.
+e Example: A study following a group of individuals exposed to asbestos to observe
+the incidence of lung disease over time.
+C. Randomized Controlled Trials (RCTs)
+
+RCTs are experimental studies in which participants are randomly assigned to different
+intervention groups to compare the effects of treatments.
+
+© Key Features:
+© Randomassignment reduces bias.
+© Includes control and experimental groups.
+
+© Considered the "gold standard" for testing the efficacy of medical treatments or
+interventions.
+
+¢ Example: A clinical trial comparing a new drug to a placebo in treating high blood
+pressure.
+D. Nested Case-Control Studies
+
+A nested case-control study is conducted within a cohort study. It identifies cases of a
+specific outcome and selects matched controls from the same cohort
+
+ws Key Features:
+
+O Cost-effective, as it uses data already collected in a cohort study.
+© Reduces recall bias and ensures better control over confounding variables.
+
+_ © Example: A study within a cohort of nurses examining those who develop breast
+cancer and matching them with controls who do not develop the disease.
+============================================================
+PAGE 57 of 785
+============================================================
+Research Basics
+
+30
+with a rare medical condition to understand their
+
+¢ Example: A case study of a patient
+treatment and recovery process.
+D. Descriptive Surveys
+
+Descriptive surveys use questionnaires t
+characteristics ofa population.
+
+e Key Features:
+
+© Large-scale data collection froma representative sample.
+© Structured questionnaires with predefined questions.
+© Cannotexplore cause-and-effect relationships.
+
+e Example: A national survey assessing food preferences in a particular season.
+2. Analytical Research
+
+Analytical research, also known as causal research, goes beyond simple description.
+It seeks to understand and explain the relationships between variables and often tests
+hypotheses to determine causal links. Analytical research explores why things happen
+and what their effects are.
+
+Purpose:
+
+The primary aim of analytical research is to establish cause-and-effect relationships
+between variables. It involves using statistical tools to analyze data and draw conclusions
+about the relationships between factors.
+
+Key Features:
+
+e Focuses on why things happen.
+e Tests hypotheses.
+e Often involves manipulation of variables or comparisons between groups.
+
+© collect data about opinions, behaviors, or
+
+¢ Requires statistical analysis to interpret results.
+Data Collection Methods:
+¢ Controlled experiments
+¢ Observational studies (with an analytical focus)
+¢ Case-control studies
+¢ Cohort studies
+¢ Randomized controlled trials (RCTs)
+Variants of Analytical Research:
+A. Case-Control Studies
+
+| Case-control studies compare individuals with a specific condition (cases) to those
+without the condition (controls) to identify risk factors or causes.
+============================================================
+PAGE 58 of 785
+============================================================
+Research Methodology & Biostatistics 35
+2. Minimizing Bias:
+"Careful selection of the sampling method reduces the risk of bias, making the results
+more credible. For instance, probability sampling techniques like simple random
+; sampling or stratified sampling minimize the risk of selection bias.
+_ 3. Feasibility and Resource Efficiency:
+Hh Sample design helps researchers manage resources efficiently. A well-planned
+____ design reduces costs and time while maximizing the quality of the data collected.
+Cluster sampling, for example, reduces logistical costs by focusing on specific
+_ geographic areas or groups.
+4. Generalizability:
+The ability to generalize findings from the sample to the broader population is a key
+goal in most research. Probability sampling methods enhance generalizability, while
+non-probability methods limit it.
+5. Ethical Considerations:
+In some research areas, such as clinical trials, sample design must also account for
+ethical considerations, ensuring participants! rights and well-being are respected
+throughout the study.
+oct fSsisa sl Seva Stes S fee Say SHS HI TAA HET @, ale lett TAGS HT
+Heal aiafafetca St Sk Gael SHR SSIS BI S ATA | SAH THA (probability sampling) Ak
+7k opt Safer (non-probability sampling) faferat pt aaa Mes H Sevat H stem ae eat
+2l Ge Aaga Get feast Yale Hl HA HUTS, GAA HT PMT WI Tia HUT s, Skt Fresh
+Al SIA AT chi Sera S| Ale spt S , farsa sarin site F, ws afta sik
+RAK A Cal Haas Se |
+With the sample design in place, the researcher can now proceed to the data collection
+phase. This step involves gathering the necessary information to test the hypothesis and
+answer the research questions.
+
+Data collection te Mies gathering information from various sources to address the
+research question.
+Major Data Collection Methods:
+
+¢ Surveys and Questionnaires: Structured instruments used to gather quantitative
+
+data.
+e Interviews and Focus Groups; Common in qualitative research for obtaining in-
+depth information.
+
+¢ Experimental Data: Collected from controlled environments, often in clinical or
+
+laboratory settings.
+============================================================
+PAGE 59 of 785
+============================================================
+34 Research Basics
+¢ Faster Disease Treatment: By focusing on translating discoveries into therapies,
+translational research can accelerate the development of treatments for diseases such
+
+as cancer, Alzheimer's, and heart disease.
+
+¢ Public Health Impact: Translational research can influence public health on a large
+
+scale, such as through the development of new vaccines or disease prevention
+strategies.
+
+Translational research is essential for advancing healthcare by bridging the gap between
+scientific discoveries and patient care. It accelerates the development of new therapies,
+improves health outcomes, and addresses complex diseases like cancer, heart disease, and
+genetic disorders. Challenges include long timeframes, regulatory hurdles, and high costs,
+but its impact on public health makes it a crucial aspect of medical research.
+
+site fesrga feet sft eter afatsra & fore uch earch Star @, St Sse Weal & sae 2a Siz see
+Sl STA HE HT ALT WE HLA BI Mle H casi H Sra HW sa Ys (Fea) sik saya wily a
+Sige feat stat 81 Ye Me Agiften a ol ag K clea ger 2, safes sage wile omractice
+PASTS & SATA TC Ter Ferhat ast ax a sree ae yO ATH aT fra fale F siz) w
+BHAT V1 STAT Sh STL I MMT MATH A Ale St Gena Vl Sa alee Al aaa ate fakes &
+SAA H Mera Stele Bt Fe Origa sec S fH ale Ht vyla sas steal H ars ana sik ats a
+
+Sample design refers to the method used to select units of study. This includes defining
+the target population, sample size, and sampling method. The sample design must ensure
+statistical validity and reliability for any type of research.
+
+Sample Size Determination: Using power analysis to determine the appropriate sample
+size, it can be ensured that the study has adequate power to detect statistically significant
+results.
+
+Types of Sampling:
+¢ Probability Sampling: Includes techniques like simple random sampling,
+stratified sampling, and cluster sampling.
+
+¢ Non-Probability Sampling: Includes methods such as purposive sampling, quota
+sampling, and snowball sampling, which are often used in qualitative research.
+The details of types of sampling will be dealt in the later dedicated chapter.
+Importance of Sample Design
+1. Statistical Validity and Reliability:
+A well-structured sample design ensures that the study produces valid and reliable
+
+results. The sample must adequately represent the target population to make accurate
+generalizations.
+============================================================
+PAGE 60 of 785
+============================================================
+Research Methodology & Biostatistics — 33
+
+1. Prospective Studies:
+In prospective studies, researchers follow participants forward in time from the
+
+initiation of the study to observe future outcomes. These studies are particularly useful for
+studying risk factors and the natural history of diseases.
+
+Example: A prospective study on the impact of diet and exercise on cardiovascular
+health in middle-aged adults, where participants following a specific diet are observed over a
+two-year period to determine how many develop cardiovascular disease.
+
+2. Retrospective Studies:
+
+___ Retrospective studies, on the other hand, involve looking backward in time using
+existing records or data to assess past exposures or conditions and their impact on current
+outcomes.
+
+Example: A retrospective study evaluating the causes of asrigadhara among perimenopausal
+
+women, where existing medical records of diagnosed cases are analyzed to determine the
+factors responsible for the condition.
+
+Translational research is the process of applying scientific discoveries made in the
+laboratory or through basic research to real-world clinical applications, such as new
+treatments, diagnostics, and medical procedures. It follows a "bench-to-bedside" approach,
+where findings from laboratory experiments are tested in clinical trials and ultimately
+integrated into everyday healthcare practice.
+
+This research is divided into phases:
+
+1. Ti: Movesbasic research into early-stage clinical trials.
+
+2. 72: Converts clinical trial results into medical guidelines.
+
+3. T3: Implements new treatments or protocols into widespread clinical use.
+
+4. T4: Assesses the public health impact and outcomes of these innovations.
+
+Importance of Translational Research
+
+© Bridging the Gap: Translational research bridges the gap between basic science
+discoveries and clinical applications, ensuring that scientific advancements lead to
+
+real-world benefits.
+
+Innovation in Healthcare: It drives innovation by turning laboratory findings into
+novel treatments, devices, and diagnostics, improving the quality of life and
+
+healthcare outcomes.

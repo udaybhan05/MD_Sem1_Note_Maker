@@ -1,0 +1,736 @@
+# CHUNK 10/53 — Pages 136 to 150
+
+============================================================
+PAGE 136 of 785
+============================================================
+Research Methodology & Biostatistics
+II. Descriptive and Analytical Studies
+
+Descriptive Studies:
+
+113
+
+Descriptive studies are designed to provide detailed information about the
+characteristics of a population or phenomenon. These studies are particularly useful for
+reporting prevalence, incidence, and distribution patterns of health conditions.
+
+Example: A survey reporting the prevalence of tamakashvasa in Jaipur city, where a
+specific population is assessed to determine the incidence of asthma.
+Analytical Studies:
+
+Analytical studies go beyond description to investigate associations or causality
+
+between variables. They are typically used to test hypotheses and establish relationships
+between risk factors and outcomes.
+
+Example: A case-control study examining the relationship between smoking and
+lung cancer, which compares individuals with lung cancer (cases) to those without it
+(controls) to identify potential causal factors.
+
+II. Longitudinal and Cross-Sectional Studies
+Longitudinal Studies:
+Longitudinal studies involve following the same subjects over an extended period to
+
+observe changes and developments. These studies are highly valuable for understanding
+long-term effects and causal relationships.
+
+Example: A 10-year study tracking the health outcomes of children who received
+garbhasamskara during their maternal pregnancy, where the same subjects are followed over
+along duration to assess the lasting impact of the treatment or procedure.
+
+Cross-Sectional Studies:
+In contrast to longitudinal studies, cross-sectional studies analyze data from a
+
+population at a single point in time, providing a snapshot of the population's characteristics
+orhealth conditions.
+
+Example: A survey assessing the dietary habits of a population at a specific time
+point, where participants are evaluated for dietary patterns at that moment without following
+them over time.
+
+IV. Prospective and Retrospective Studies
+Prospective Studies:
+
+In prospective studies, researchers follow participants forward in time from the
+initiation of the study to observe future outcomes, These studies are particularly useful for
+Studying risk factors and the natural history of diseases,
+============================================================
+PAGE 137 of 785
+============================================================
+Unit Outcomes: | :
+° Understand different classification of research.
+. Understand qualitative research-concept, data collection technique. |
+
+Note: Various types of research based on design such as descriptive, observational &
+others are explained in module 1 under the topic ‘research process'. In this section, the
+qualitative research is explained in detail.
+
+L Observational and Interventional Studies
+Observational Studies:
+
+Observational studies involve the collection of data by researchers without any
+intervention or manipulation of the environment. These studies are primarily used to identify
+associations and generate hypotheses.
+
+Example: A study examining the dietary habits of a population and their correlation
+with the incidence of hridroga, where data is collected purely by observing the participants
+without any direct intervention.
+
+Interventional Studies:
+
+Interventional studies involve actively applying a treatment or modifying a variable
+to assess its effects on a population,
+
+Example: A clinical trial testing a new herbal medicine for diabetes, where
+participants are randomly assigned to treatment and control groups. The intervention
+involves administering the new herbal medication, while the control group receives @
+placebo or standard medication. In addition to medications, interventions can also include
+activities such as walking or any form of physical exercise,
+============================================================
+PAGE 138 of 785
+============================================================
+Module -3
+
+Research Types
+Part 1
+
+Learning Outcome:
+
+Introduction to qualitative and quantitative research methods,
+focusing on descriptive and observational study designs relevant to
+Ayurveda.
+============================================================
+PAGE 139 of 785
+============================================================
+116 Research Types Part |
+3. Observations: Participant or non-participant observation is used to understang
+behaviors and interactions ina natural setting.
+
+4. Document Analysis: Reviewing documents, texts, or media to interpret content,
+themes, and patterns.
+
+5. Diaries or Journals: Participants' written records provide a personal view of their
+daily experiences and emotions.
+
+6. Case Studies: Collecting data from multiple sources (¢.g., interviews, observations,
+documents) for a comprehensive examination ofa single case or instance.
+
+Ways to Maintain Standards in Qualitative Research
+
+To ensure qualitative research is thorough, reliable, and meaningful, researchers
+apply four main criteria: credibility, transferability, dependability, and confirmability,
+These criteria help establish a study's robustness, enhancing the quality and integrity of its
+findings.
+
+1. Credibility (Internal Validity)
+
+Definition: Credibility reflects the accuracy and truthfulness of the findings, ensuring they
+authentically represent the participants’ perspectives and experiences.
+
+Ways to Ensure Credibility:
+O Triangulation: Multiple data sources, methods, or researchers are used to cross-
+check and verify findings, adding layers of validation to the data.
+
+O Member Checking: Participants are involved in reviewing the data or
+interpretations to verify their accuracy, helping to ensure that findings genuinely
+represent their views.
+
+O Prolonged Engagement: Spending substantial time in the field allows researchers
+to gain a thorough understanding of the context, build trust with participants, and
+capture nuances that might otherwise be missed.
+
+Goal: These practices ensure the research findings are believable and aligned with the
+participants’ reality, adding depth and authenticity to the study.
+
+2. Transferability (External Validity)
+
+Definition: Transferability assesses whether findings can apply to other contexts or settings.
+providing insights that could be meaningful in similar situations.
+Ways to Ensure Transferability:
+
+QO Thick Description: Providing rich, detailed descriptions of the research context,
+
+setting, and participants allows others to determine if the findings are relevant of
+applicable to their own contexts,
+============================================================
+PAGE 140 of 785
+============================================================
+Research Methodology & Biostatistics 115
+
+=
+
+6.
+
+Open-Ended Approach: The research process is flexible and can adapt as new
+insights emerge, allowing for deeper exploration.
+
+Holistic Perspective: It considers the phenomenon as a whole, often examining
+interconnected factors and relationships.
+
+Relevance of Qualitative Research
+
+Qualitative research holds significant relevance in fields where understanding complex,
+context-dependent phenomena is critical. It is particularly valuable for:
+
+Oo
+
+Oo
+
+Oo
+
+oO
+
+Oo
+
+Exploring New Areas: Suitable for research areas where little prior knowledge
+exists.
+
+Understanding Human Experiences: Provides insights into people's beliefs,
+feelings, motivations, and social interactions.
+
+Developing Theories: Often used as a foundation for developing theories and
+hypotheses that can later be tested quantitatively.
+
+Informing Policy and Practice: Findings can guide practitioners, policymakers,
+and organizations in decision-making and practice improvements.
+Patient-Centered Research: In healthcare, it helps researchers understand patient
+perspectives, needs, and experiences, improving patient care.
+
+Types of Qualitative Research
+
+i
+
+2.
+
+Ethnography: Focuses on studying cultures and communities through immersion in
+their daily lives.
+
+Phenomenology: Examines the lived experiences of individuals to understand their
+perspectives and the meanings they ascribe to certain phenomena. -
+
+Grounded Theory: Aims to develop theories based on data systematically gathered
+and analyzed through the research process.
+
+Case Study: Provides a detailed exploration of a single case, individual, or
+organization, offering insights into complex issues.
+
+Narrative Research: Explores the stories of individuals to understand how they
+make sense of their experiences.
+
+Content Analysis: Analyzes texts, media, or documents to identify patterns, themes,
+and meanings.
+
+Methods of Data Collection in Qualitative Research
+
+1.
+
+2.
+
+Interviews: Semi-structured or unstructured interviews allow for in-depth
+exploration of participants’ thoughts, feelings, and perspectives.
+
+Focus Groups: Group discussions provide insights into social interactions and
+
+collective perspectives ona topic.
+============================================================
+PAGE 141 of 785
+============================================================
+114 Research Types Part |
+
+Example: A prospective study on the impact of diet and exercise on cardiovascular
+health in middle-aged adults, where participants following a specific diet are observed over a
+two-year period to determine how many develop cardiovascular disease.
+
+Retrospective Studies:
+
+Retrospective studies, on the other hand, involve looking backward in time using
+existing records or data to assess past exposures or conditions and their impact on current
+outcomes.
+
+Example: A retrospective study evaluating the causes of asrigadhara among
+perimenopausal women, where existing medical records of diagnosed cases are analyzed to
+determine the factors responsible for the condition.
+
+Cohort Studies:
+
+Cohort studies involve following a group of individuals (a cohort) over time to study
+the development of specific outcomes based on exposures. These studies can be either
+prospective or retrospective and are valuable for studying disease incidence and the effects
+ofrisk factors.
+
+Example: A cohort study on the association between long-term air pollution
+exposure and respiratory health in urban residents of Delhi, where individuals exposed to
+environmental pollutants are followed over time to observe if they develop respiratory
+conditions
+
+Qualitative research is a research methodology focused on understanding human
+behavior, experiences, and social phenomena through in-depth exploration. Rather than
+relying on numerical data, qualitative research emphasizes subjective insights, gathering
+rich, detailed information to uncover underlying reasons, motivations, and patterns in the
+studied phenomena. It is widely used in fields like psychology, sociology, anthropology,
+healthcare, and education. fa
+Characteristics of Qualitative Research
+
+1. Exploratory Nature: Qualitative research aims to explore phenomena in detail,
+often addressing “how” and “why” questions.
+
+py, Contextual Understanding: The emphasis is on understanding the context and
+environment of the subject, considering cultural, social, and environmental factors.
+
+3. Non-Quantitative Data: Data are typically non-numerical, collected through
+words, images, observations, or interactions rather than measurements.
+
+4. Subjectivity and Reflexivity: Researchers acknowledge their role in the research
+process and are aware of personal biases that may influence data interpretation.
+============================================================
+PAGE 142 of 785
+============================================================
+Research Methodology & Biostatistics 119
+
++ Data Analysis: Use statistical tools to analyze the collected data. Interpret the results
+to draw meaningful conclusions.
+
+¢ Reporting: Present the findings in a structured format, including charts, graphs, and
+tables to aid understanding.
+
+Types of Surveys
+
+« Descriptive Surveys: Aim to describe characteristics of a population.
+Example: A survey to determine the average age of students in a university.
+
+« Analytical Surveys: Aim to explore relationships between variables.
+
+Example: A survey investigating the relationship between study habits and academic
+performance.
+
+« Cross-Sectional Surveys: Collect data ata single point in time.
+Example: A survey conducted to understand current cause on a new disease outbreak.
+« Longitudinal Surveys: Collect data over an extended period.
+
+Example: A survey tracking the disease of chronic diseases.
+
+Utility of Surveys
+* Understanding Trends: Surveys help in identifying trends and patterns within a
+population.
+
+* Decision Making: Organizations use survey data to make informed decisions.
+
+* Policy Formation: Governments and institutions use survey findings to shape
+policies and programs.
+
+* Customer Insights: Pharmacies use surveys to understand customer preferences and
+improve services or products.
+============================================================
+PAGE 143 of 785
+============================================================
+118 \ Research Types Part |
+Qualitative research provides a deep, nuanced understanding of human behavior anq
+social contexts. By applying rigorous criteria like credibility, transferability,
+dependability, and confirmability, researchers ensure that qualitative studies are
+robust, reliable, and valuable for understanding complex phenomena.
+
+Teus 8 ener 2, fad cera Ser Ht sora fereqa sik ferserra arrepret Usha Bl SAT 81 ae Teh
+
+TARA, FAITE, Cae Sat sik fran a Bat F soeeh V1 Tos ee at yea fesse gaa}
+
+ral veh, deel srenkta ara, ik stores staghee HGH Ste Fl ach TELA AS ATALOTGH Sa
+
+SIA, Ail sequal Sl Gast, sik fagiel or fara Her Ste V1 eI THR A wee, see
+
+faa (SacI), sss NG, He eee, ait aula xls met V1 Ser HET & alts Ba
+
+TAIHR, BHT AAS, HaHa, Sie ceTraal faery Hacaqel Mla S| TMs Mes A Sea AS TAT
+
+waa & fae Baan, setacctiaa, fsicar, sit gen Sa aradet cor ores fee sat 21 faaertam
+
+Fe Gaia sect 2 fe Pend wfronbral & keener al sel atch S aarit @l SEMA ae cect
+
+feat a dent any al wend 8 a ad Pic sacar sheen wt fee al airfaia aed 2, sal
+
+Gea Mechat & yatzel @ frepst cht ges Tar a Se Set Vl ga ATIaST & Beas a TUT sls afte
+
+faaera sik meq fagctro & fere saat eat 2
+Now, the important data collection methods especially for qualitative research such
+
+as survey, interview and focus group are described in detail.
+
+Survey Studies:
+
+Survey studies area common research method used to collect data from a predefined
+group of respondents to gain information and insights on various topics of interest. This
+method is widely used across disciplines, including social sciences, health sciences, market
+research, and more.
+
+Methodology
+The methodology of survey studies involves several key steps:
+
+* Define the Objective: Clearly state the purpose of the survey. What information do
+you seek to gather?
+
+* Design the Survey: Develop questions that are clear, concise, and relevant to the
+objective. Ensure that the survey is neither too long nor too short.
+
++ Sampling: Decide on the target population and how you will select your sample:
+Common sampling methods include random sampling, stratified sampling, a4
+convenience sampling,
+
++ Data Collection; Distribute the survey through appropriate channels (e.g., onlin®
+platforms, face-to-face interviews, phone surveys).
+============================================================
+PAGE 144 of 785
+============================================================
+Research Methodology & Biostatistics 117
+O Purposeful Sampling: Participants and settings are selected based on their
+
+relevance to the research question, ensuring that the insights gathered are applicable
+and meaningful.
+
+Goal: By offering detailed context and thoughtful sampling, qualitative research findings
+
+can be more applicable to broader settings, enhancing their generalizability and value in
+
+related studies.
+
+3, Dependability (Reliability)
+
+Definition: Dependability refers to the consistency of the research process over time,
+
+ensuring that findings remain stable under similar conditions.
+
+Ways to Ensure Dependability:
+
+O Audit Trail: Detailed documentation of the research process, including data
+collection methods, decisions made, and changes in protocol, provides a clear
+pathway for other researchers to follow or replicate the study.
+
+O Stepwise Replication: Repeating parts of the study or analysis with another
+researcher to verify consistency in findings helps identify potential biases or
+deviations.
+
+O Reflexivity: Researchers engage in self-reflection to examine how their biases,
+assumptions, or perspectives may affect the study, enhancing the objectivity and
+reliability of the process.
+
+Goal: Dependability ensures that the research process is transparent, well-documented, and
+consistently applied, contributing to the reliability of the findings.
+
+4. Confirmability (Objectivity)
+
+Definition:Confirmability safeguards against researcher bias, ensuring that the findings are
+shaped by the participants’ perspectives rather than the researcher's preconceptions.
+
+Ways to Ensure Confirmability:
+O Audit Trail: Comprehensive documentation of all research steps, including data
+collection, analysis, and decision-making processes, enables verification and
+
+transparency.
+O Reflexive Journals: Researchers maintain journals where they reflect on their
+thoughts, biases, and emotional responses, helping to identify and manage their
+
+influence on the study.
+
+O Peer Review or Debriefing: Engaging peers or colleagues in reviewing the research
+process and findings provides an external perspective, helping to identify potential
+biases and confirming the study's objectivity.
+
+O Goal:Confirmability ensures that the study's results genuinely reflect the data
+
+collected, providing an objective and unbiased perspective on the research topic.
+>
+============================================================
+PAGE 145 of 785
+============================================================
+122 Research Types. Part |
+
+Example:
+
+A hospital might use structured interviews to collect data on patient satisfaction with
+specific services. The interviewer asks every patient the same set of questions
+regarding their experience with the staff, the facilities, and the treatment they
+
+received.
+
+Sample of a Structured Interview (Healthcare Setting):
+
+Response Options
+
+(a) Excellent (b) Good (c) Fair (d) Poor
+
+Question
+
+How would you rate your overall
+experience at the hospital?
+
+Did the staff communicate your
+
+treatment plan clearly? (a) Yes (b) No
+
+How long did you wait before seeing a
+doctor?
+
+(a) Less than 15 minutes (b) 15-30
+minutes (c) More than 30 minutes
+
+2. Semi-Structured Interviews
+
+Asemi-structured interview offers more flexibility. While the interviewer has a set
+list of questions, they are free to deviate from these and ask follow-up questions or
+probe deeper into specific areas based on the respondent's answers.
+
+Advantages:
+
+© Flexibility: Interviewers can explore interesting or unexpected responses in
+greater depth.
+
+(e) Balanced Approach: Combines the consistency of structured interviews
+with the ability to explore more nuanced or complex issues.
+
+© Better for Qualitative Data: Ideal for collecting qualitative data, as it allows
+fora more natural and conversational exchange of information.
+Disadvantages;
+
+(oe) Time-Consuming: Semi-structured interviews can take longer than
+structured interviews because of the freedom to ask follow-up questions.
+
+O Complex Analysis: Since respondents may provide varied ‘and detailed
+
+answers, analyzing the data is more complicated compared to structured
+interviews.
+============================================================
+PAGE 146 of 785
+============================================================
+Research Methodology & Biostatistics .
+
+. Depth of Information: Interviews provide rich, detailed data that cannot be easily
+
+obtained through other methods. They allow respondents to explain their thoughts,
+opinions, or experiences in their own words.
+
+- . Flexibility: Interviewers can adjust their questions based on the respondent's
+answers, probing deeper into areas that need clarification or further exploration.
+
+« Non-Verbal Cues: In face-to-face interviews, interviewers can observe body
+language, facial expressions, and tone of voice, offering additional layers of insight
+that go beyond verbal responses.
+
+¢ Clarification: Respondents can ask for clarification on any questions they don't
+understand, ensuring that the data collected is accurate.
+
+Types of Interviews
+
+Interviews can be classified based on their structure and the medium of communication.
+Below are the major types:
+
+I. Based on Structure
+1. Structured Interviews
+
+A structured interview involves asking a predetermined set of questions in
+the same order for every respondent. This ensures that all respondents are asked the
+same questions, which allows for easier comparison of responses and quantitative
+
+analysis.
+Advantages:
+
+O Consistency: Because all respondents are asked the same questions in the
+same manner, responses are standardized, making it easier to compare and
+analyze data.
+
+© Efficiency: Structured interviews tend to be quicker, as the interviewer
+follows a script and doesn't deviate from the planned questions.
+
+© Useful for Quantitative Data: Often used in situations where
+researchers want to quantify responses and analyze them statistically.
+
+Disadvantages:
+© Limited Depth: Since the interviewer sticks to a set list of questions, there is
+little opportunity to explore unanticipated responses or delve deeper into
+certain topics.
+O Less Flexibility: The rigid structure doesn't allow for personalized follow-
+
+up questions based on the respondent's answers.
+============================================================
+PAGE 147 of 785
+============================================================
+120 Research Types Par |
+
+Interviews _ Ce
+
+Area primary method of data collection that allows researchers to gather detailed and in’
+depth information directly from respondents. Unlike surveys or questionnaires, interviews
+involve direct, face-to-face or virtual interaction between the interviewer and the
+respondent. This form of data collection is versatile, being used in fields like healthcare,
+social sciences, market research, business, and education. The personal nature of interviews
+allows for the exploration of complex topics, making it a preferred method for collecting
+qualitative data.
+
+Definition:
+
+An interview is a structured, semi-structured, or unstructured conversation between an
+interviewer and a respondent, aimed at gathering information for research purposes. The
+interviewer asks questions, and the respondent answers, providing detailed insights into
+their experiences, opinions, or behaviors. Unlike surveys, which often rely on standardized
+questions and responses, interviews allow for a more dynamic and interactive exchange,
+offering the interviewer the chance to probe deeper and clarify responses.
+
+Utility of Interviews
+Interviews are particularly useful in scenarios where the research requires in-depth
+
+understanding, and the nuances of human behavior, thoughts, or emotions need to be
+explored. They offer several key advantages:
+============================================================
+PAGE 148 of 785
+============================================================
+Research Methodology & Biostatistics 125
+Advantages:
+
+© Wider Reach: Telephone interviews allow researchers to reach respondents
+in distant or remote locations.
+
+© Cost-Effective: They are less expensive than face-to-face interviews, as
+there is no need to travel or arrange a physical meeting.
+
+© Faster: Telephone interviews can often be conducted more quickly than
+face-to-face interviews.
+
+Disadvantages:
+
+© No Non-Verbal Cues: The interviewer cannot observe the respondent's
+body language, which may limit the depth of understanding.
+
+© Potential for Distractions: Respondents may be distracted by their
+surroundings, leading to incomplete or less thoughtful responses.
+
+Example:
+
+A health organization may conduct telephone interviews with senior citizens to
+understand their satisfaction with home healthcare services, focusing on
+accessibility, quality of care, and improvements.
+
+3. Online Interviews (Video or Text)
+
+Online interviews are conducted using video conferencing tools like Zoom,
+Skype, or Google Meet, or through text-based chat interfaces. These are becoming
+increasingly common due to the rise of remote work and globalized communication.
+Advantages:
+© Convenience: Online interviews allow respondents and interviewers to
+participate from anywhere, reducing logistical challenges.
+
+© Visual Cues: In video interviews, body language and facial expressions can
+still be observed, providing richer insights.
+
+© Recording and Analysis: Most video conferencing platforms allow
+interviews to be recorded for later review and analysis.
+Disadvantages:
+© Technical Issues; Connectivity problems, video lag, or audio issues can
+interrupt the interview process, affecting data quality.
+
+O Less Personal: Online interviews may feel less personal than face-to-face
+interviews, which could affect the rapport between the interviewer and
+respondent.
+============================================================
+PAGE 149 of 785
+============================================================
+Research Types Part
+
+124
+Sample of an Unstructured Interview (Mental Health Setting):
+Interview Question Respondent Answer
+Can you tell me about your journey (Respondent shares their personal story)
+through recovery?
+
+How did your family support you during (Respondent discusses family dynamics
+this period? and emotions)
+
+II. Based on Medium of Communication
+
+1. Face-to-Face Interviews
+
+Face-to-face interviews involve direct interaction between the interviewer and the
+respondent in the same physical location. These interviews allow the interviewer to
+observe non-verbal cues, such as body language and facial expressions, providing
+additional context to the respondent's verbal answers.
+
+Advantages:
+
+© Non-Verbal Cues: The interviewer can observe non-verbal behavior, such
+as body language, gestures, and facial expressions, which provide more
+insight into the respondent's feelings.
+
+© Rapport Building: Face-to-face interviews allow for better rapport and trust
+between the interviewer and the respondent, which can lead to more honest
+and detailed responses.
+
+Disadvantages:
+
+O Logistically Complex: It may be difficult and expensive to arrange face-to-
+face interviews, especially for large-scale research or in geographically
+dispersed locations,
+
+© Time-Consuming: Face-to-face interviews can take longer to conduct than
+other interview formats,
+Example:
+
+In clinical trials, face-to-face interviews may be used to gather detailed data on
+patient experiences with a new treatment, The interviewer can assess not just the
+patient's verbal responses but also. their body language, revealing additional
+information about their comfort or discomfort with the treatment.
+
+. Telephone Interviews
+
+A telephone interview is conducted over the phone and is often used when it's 10!
+feasible to meet face-to-face. Telephone interviews are popular for public opinion
+polls, market research, and healthcare surveys.
+============================================================
+PAGE 150 of 785
+============================================================
+Research Methodology & Biostatistics 123
+Example:
+In an educational study, a semi-structured interview might be used to understand
+teachers’ perspectives on remote learning. The interviewer has a list of core questions
+but is free to explore specific areas like challenges with student engagement or
+technology issues as the conversation unfolds.
+
+Sample of a Semi-Structured Interview (Education Setting):
+
+Core Question e Follow-up Probes
+
+Can you give specific examples of
+How do you feel about the shift to challenges?
+
+remote learning? What tools have you found most helpful
+in engaging students?
+
+3. Unstructured Interviews
+An unstructured interview is more like a casual conversation. The
+interviewer may have a general idea of the topics to be covered, but there are no
+predefined questions or set order of discussion. Unstructured interviews are often
+used in exploratory research to uncover new insights.
+
+Advantages:
+© Deep Exploration: Unstructured interviews allow for a deep dive into the
+respondent's experiences or opinions, providing very detailed and rich data.
+
+O Respondent-Centered: The conversation can flow naturally, allowing
+respondents to guide the discussion based on what they find most relevant or
+important.
+
+Disadvantages:
+
+O Lack of Comparability: Because each interview may take a different
+direction, it's harder to compare responses across different participants.
+
+O Time and Skill Intensive: Conducting and analyzing unstructured
+interviews requires more time and expertise, as there is no clear structure to
+follow.
+
+Example:
+A mental health professional might conduct unstructured interviews
+
+recovering from trauma. The conversation could cover various asp
+patient's emotional and physical recovery without a strict agenda, allo
+
+patient to lead the discussion.
+
+with patients
+ects of the
+wing the

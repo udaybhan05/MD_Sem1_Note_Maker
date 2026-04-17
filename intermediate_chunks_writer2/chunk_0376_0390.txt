@@ -1,0 +1,825 @@
+# CHUNK 26/30 — Pages 376 to 390
+
+============================================================
+PAGE 376 of 447
+============================================================
+370 Basics of Research Methodology and Medical Statistics for Ayurvedic g
+
+wih 2 LSI
+~ OS48 ~ 0548
+
+2.74
+Refering to ¢ tab, #,, = 2.74 is significant at 0.2 or 2% level
+74 P<0.02 which is highly significant which mean difference in two ergy
+real in 98% of cases.
+
+is rejected and H, is accepted that Vit. A and Vit.D were respg
+
+Therefore
+for the difference in increase of weights in two groups
+
+2. Paired -Test:~
+The statistical test that is being used to test whether there is difference in 1
+mate before and after a trial in the same group is called Paired ‘t’ Test
+
+It is applied to paired data of dependent observations from one sample onk
+each individual given a pair of observations.
+In paired ¢- test for each patient there will be pair (two) of observations an
+difference ‘d’ is tested by ysing the formulla
+dl
+
+Xn
+
+Paired ¢= 5
+
+a = mean of difference
+SD, = standard deviation of difference
+a = number of pair of observation
+
+Uses of paired f- test:-
+1 To study the role of a factor or cause when the observations are made befol
+after its play e.g effect of a drung on blood pressure.
+2, To compare the effect of two drugs, given to same individual in the sample
+different occasions e.g. number of hours for which sleep is induced by two hyp
+a: To study the comparative accuracy of two different instruments e.g two 1)
+a . sphygmomanometers.
+
+Scanned with CamScanner
+============================================================
+PAGE 377 of 447
+============================================================
+je Tests
+
+edi sri — 1
+— ee compare results of two different labaroion techniques ¢ g estimation of Hb
+i
+
+Tee and sali’ method 8 estimation of Hb by
+
+compare observations made at two diffe
+Aegperature between toes and betwe
+semper
+
+it sites
+
+s in the same body e.g
+en fingers or i
+
+compare
+in axilla
+
+and mouth oF in mouth
+esting by paired method eliminate
+
+S individual sampling
+eis one and the observations on each
+a
+
+variations because the
+Person in the sample
+
+are taken before and after
+iment.
+ein Ce 3 Li
+90 gr Pared f test is applicable to diseases like Diabetes, Hypertension ete in which
+“Psi, ig no permanant cure possible and if the treatment is stopped for some time. the
+Were resne orginal severity May recur.
+"sible Steps to test significance of difference in paired /- test
+Find the difference in each set of paired observations before and after (X, - X,~ €)
+1
+SPCC in the cy, MEARE the teen of diference @
+< it the S.D of difference and then S.E of mean from the same
+mple only wie, ee
+
+ations and iy
+
+before and
+
+eedom= 7! ing to nlf.
+Find degree of pe probability ofthe eaeulated / corrosponding 10
+Refer‘? table and find EPI ence observed has no significance. But
+sple on 18° 6. pility is more than 0. os pare
+re fe ete Ne cine OeN™
+of if P< 0.5, t
+10 types
+
+Scanned with CamScanner
+============================================================
+PAGE 378 of 447
+============================================================
+and Medical Stati
+
+8 FOr Ayurvedig
+
+BP of 9 normal individuals, who had been recumbent for
+then 2ml of 0.5% solution of hypotensive drug was given ay
+‘orded again. Did the injection of drug lower the BP?
+
+B. B, Pafter Difference Square
+injection injection
+x ie d-X_-x, a
+122 120 2 3 |
+121 us 3 9
+120 us 5 2s
+4 us 10 s 25
+5 126 122 4 16
+6. 130 130 o 0
+7. 120 116 4 16
+8 125 124 1
+9 | 128 125 3
+Total
+Mean of difference @ = 24
+a Wey
+~Zes
+
+(dy
+es a
+71
+05-2727
+a 3 = /105—87
+a rn,
+sp= [E-f-1n
+
+SD
+ou
+
+Scanned with CamScanner
+============================================================
+PAGE 379 of 447
+============================================================
+7
+
+a pe ann eet 5% sinican init of is 2.31, The ob
+a7 tin d error hence there is no doubt that the drug nected produced ty,
+tnsve effec, = 5.17, P<O.001, Mec gc ts the rg ineted produced by
+
+(© Variance Ratio test
+
+Comparison of sample varian
+: riance involves what i variance ri :
+test involves anther dstbution called“ dstrbuon ns te sts TS
+
+Calculate S,* and S,*i.e variance of two sample first and then calculate
+
+$; should be greater of two and be kept as numerator,
+
+‘The significnade ‘/” can be found by refering “F” table. Degree of freedon will be
+(0-1) and (n,-1) in the two samples 1 table gives variance ratio values at diferent levels,
+of significance at df (n,—1) given horizontally and (n,-1) given vertically.
+
+Example:-
+
+Apply “F° test of two samples of 9 and 10 observations of height
+‘Sample Sum of squares | _df(n-l) | Variance]
+1 36 z 3618
+2 42 9 42/9
+
+Scanned with CamScanner
+============================================================
+PAGE 380 of 447
+============================================================
+ties for Ayurvedic Scholae
+
+Medic
+
+Basics of Research Methodology at
+in F table at P-0.05, then
+
+374
+
+The value of F is much lower than the one gi
+the samples may very well be regarded as drawn form thy
+
+not at all significant a
+population.
+(D) Analysis of variance Test (ANOVA):-
+Itis also called the ‘#*test which is developed to test the homozeneity of more tay
+‘two sample means. As the variance between the groups is analysed, the procedure is
+
+known as Analysis of variance (ANOVA)
+In F- test the total variability is divided into two
+Variability due to assignable cause (treatment effect) or difference between
+
+@
+
+€ group
+
+groups
+Varibability due to chance cause (unknown effect) or differece within the
+
+co)
+experimental error or simply ‘Error’. It is expressed as a ratio of the diffe
+between groups to difference within groups and hence known as “F-ratio’
+
+fp Natiablity due to assignable causes per df
+"Variability due to chance cause per df
+a
+‘Mean variability between groups
+
+> Mean variability within groups (Error)
+
+"Mean sum of squares between the groups
+Mean sum of squares within the groups
+In order to apply F-test (ANOVA) the following assumptions must be fulilled
+
+The samples must be drawn independently at random
+
+The distribution of population from which the samples are drawn must follow nor
+ality criteria.
+
+The treatment effect and chance effect (error) must be additive in nature
+
+The variability (variance) of the population from which the samples are drawn must
+
+be equal
+
+To test the homogeneity (equality) of several means (more than two)
+To test the linearity of a fitted regression line.
+
+Types-
+
+@ One way analysis of variance
+
+Gi) Two way analysis of variance
+
+Scanned with CamScanner
+============================================================
+PAGE 381 of 447
+============================================================
+"edie
+
+Scho,
+hereh
+
+orm the vitis
+Sam,
+
+ont Tests
+1 Systolic blood pressure va
+
+at difference in mean biog
+son in causation of BP?
+
+ues (x)
+
+4
+od De
+Pressure
+
+© of
+
+oF more >
+edure. is than ‘Oiticers: Clerks
+als, x, s
+| 120. —
+EEN tn 130 122
+be 135 us
+differ or 120 110
+yp remee 115 125
+120 122
+130 120
+135 120
+140 126
+135 120
+DX,= 1285
+
+2X= EX, + EX, + EX, + EX,
+EX= 1285+ 1200 +1206 + 1196
+
+led: 5X= 4887
+
+ats, Sum of Squares of all the 40 observations
+2X= 125? + 130? -
+Total sum of ==x
+
+ae of squares = DX:
+
+~=598751 -
+
+(4887)°
+40
+
+= 1681.78
+Occupation Sum of Squares (Sum of squares between the classes)
+
+“OXY @x) ex) exy_ EX!
+
+ty
+
+Scanned with CamScanner
+============================================================
+PAGE 382 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayurvedic
+
+(1206)* , (1196)? _ (4887) 7
+
+85)* , (1200)"
+
+10 10 10 10 40
+= 538.48
+Error sum of squares (Sum of Squares with in the classes)
+
+= Total sum of squares ~ occupation sum of squares
+= 1681.78 ~ $38.48 = 1143.30
+ANOVA Table
+| ‘Square of variance [df Sum of Squares ] Mean Sum
+
+of Squares
+
+538.48
+
+Between the 41-3 [538.48 = =179.49
+
+‘occupation
+Within the
+
+1143.30
+
+occupation (Error) | 40-4=36 | 1143.30 3031-76
+
+Table F'value for 3 df across (_..) and 36 dF vertically (|) at 5% level of signif-
+
+cance © 7-86. Since the computed F ratio is greater than table F ratio (critical rato), te
+mean BP of the 4 types of employees differ significantly,
+
+On looking at the means of'4 occupations ie, ‘¥
+
+Xz = 120 ¥, = 1206,
+4 = 1196, we find thatthe mean B.P of clerks, lab technicians & attendents are compa:
+‘able but mean BP is apparently highest in the officers
+
+Note:- The concepts of “Analysis of Vari
+Fisher and hence the statistical test is named
+
+128.5,
+
+lance’ were originally put forward by R.A
+after the first letter of his name as “F-test
+
+Scanned with CamScanner
+============================================================
+PAGE 383 of 447
+============================================================
+level of signif.
+ical ratio), the
+
+¥; = 1206,
+
+'S are compa-
+
+vard by R.A.
+as “F-test”
+
+Chapter -11
+
+Non Par; Metric Tes
+
+Those test n which no constant of
+
+folow any specific distribution and no assumporne eden
+
+wi ‘re made, are called non-param
+When data is normally distributed the mean i
+
+ohsentes Therefore just like parametic tests (Z, 1, F tes) naka
+eee OP Parametric tests make inference about the powiaae ee
+The non-parametric tests are-
+@ Chi-square test
+Q) Wilcoxon test
+(a) Wilcoxon rank sum test
+(b) Wilcoxon signed rank test
+
+about the population median
+
+@) Mann-whitney U test
+4) Post hoc tests
+
+6) Kruskall-Wall’s test
+© Fisher's Exact test
+a) Me-Nemar’s test etc.
+
+(1) Chi-Square Test (x?
+It is defined as the sum of the ratios of the squares of difference between the ex-
+pected frequencies (E) and observed frequencies (O) to expected frequencies, i
+Chi-square test is applied when data are in frequencies such as in number of re-
+sponses in two or more categories. The data follows a specific distribution known as chi-
+square distribution. This type of test is used in handling biomedical & multinomial data
+Chi-square test is basically a test for qualitative data. It canbe used irrespective of
+
+le and large sample).
+. e (both for small sample and : :
+am aa test is applicable, if following assumptions are satisted:~
+
+must be qualitative
+: iin eae must be drawn independently at random
+: e
+
+Scanned with CamScanner
+============================================================
+PAGE 384 of 447
+============================================================
+eal Statistics for Ayurvedic Sey,
+
+Basics of Research Methodology and Me
+
+ved fr
+Ia.
+
+ral pratice obsé
+Expected frequency (in actual p
+
+than 5 or else use Yate’s correction fort
+ist be whole numbers and not in percentages
+
+4 The data
+General procedure for Ch
+
+square test
+
+Write down the null hypothesis (H,)
+Obtain the expected freqencies
+Ps
+
+© (Observed-Expected)
+Expected
+
+TOE
+Of ieee
+
+npute the values of chi-square test statistic
+
+4. Find out the degree of freedom
+Obtain the table value from chi
+
+© Compare chi-square calculated with table value if calculated 17> table value, ny
+hypothesis is rejected, ifit is less than table value, null hypothesis is accepted F
+Z Write down the conclusion.
+Uses of Chi-square test:- |
+1 Itis a test for association or test of independence 1}
+2. It is used as a ‘test for goodness of fit’ to test whether a particular data is a ‘good fir re
+into a specified distribution like normal distribution. at 2
+3. To test a specified population variance (S*) ’
+4. It is used as a large sample as well as small sample test :
+5. It can be used even if more than two groups are involved. :
+Applications of Chi-Square test:- |
+1 Proportion
+2 Association
+3. Goodness of fit
+
+1. Test of Proportion:-
+
+ignificance of difference in two or more proportion
+binomial samples even if they are small ie <30. The
+rection
+
+0
+test can be applied through Yates Cos
+
+Example To com pet
+oe ipare two multinomial e hy
+Pataein trent owen al samples such as hypertensive and non by
+
+Scanned with CamScanner
+============================================================
+PAGE 385 of 447
+============================================================
+Fest ofassociationis applied between two eventint
+yes the probability of association betweey
+weticd for their association. e.
+spats
+
+"There are two possibilities either they influence o
+spis test measures the probability (P) or relative fre
+
+ibutes.
+Association betwee
+
+quency of a
+
+7f test can be applied to association between t
+there are more than two classes or samples.
+
+3. Test of “Goodness of fit”:-
+
+This testis applied to see ifthe actual numbers are similar to the expecte
+retical numbers i.e, we can find whether the observed frequency distribution fits in
+theticaltheoretical/assumed distribution of qualitative data
+
+# test determines whether an observed frequency distribution differ from the the
+retical distribution by chance if the samples are drawn from a different population
+
+Formula of chi-square test:-
+
+2 value,
+
+ull
+accepted
+
+L(O-£Y
+E
+
+| Chi-square (2
+
+egeood es (0 = observed frequecy
+
+E = Expected frequency
+When yate’s correction is applied
+
+(iii) For 2 « 2 contigency table
+
+eg [Group Cancer Present | Cancer Absent | Total
+AWB
+i A 2 ach
+i ers c
+70 Te = ABCD
+30, The Total Are BD
+
+non hy-
+
+Scanned with CamScanner
+============================================================
+PAGE 386 of 447
+============================================================
+‘ch Methodology and Medical Statistics for Ayurvedic ¢,
+Vee Seka,
+
+ww) 's correction is applied
+
+Degree of freedon (df) for ch-square test:
+
+la
+
+RD]
+
+C=No, of columns
+R=No. of Rows
+Exercise:
+
+Ina study on a particular drug against the complaint of urinary stones
+some association noted between the types of urinary stone identified and cure rate
+
+Test statistically to see whether the association abserved is significant
+
+Type of stone detected | Cured Not Cured
+iG co
+Oxylate 10 10 R=20
+Phosphate 10 20 R,=30
+Other type 20 [30 R= 50
+C= 40 C= 60 G=100
+
+Since each cell contains more than 5 frequecies and hence yate’s correction is not
+applicable.,
+
+is applied let us calculate the expected frequecy
+
+Vcol Total(C,)x\rowTotal(R) 40x20
+Grand total (G) maior. °
+
+Scanned with CamScanner
+============================================================
+PAGE 387 of 447
+============================================================
+Ayurve,
+Bete Sex,
+
+NS, there
+
+erate. | Y8S
+
+ction is not
+
+40x50
+B7 100
+
+C.xR, _ 60x50
+G10
+ype of urinary | Cured | Not Curea
+stone detected vat |
+aime O=10E=8 | _oOminEsa Ta
+Phosphate O=10,E=12 0-20, E18 o
+Dies type 020820 | 030. F=30 Ra]
+Teal C=40 C60 G 107]
+
+G0.
+
+(20-20)
+
+Beye, 4 4
+
+ney 12 12°18
+
+= 1,38
+df= (C-1) (R-1)
+= (2-1)G-1) = 12=2
+
+Table value of chi-square at 5%
+than table value, the test is not
+
+cepted. That is there isino associ
+
+square (1.38) is les
+
++0+0
+
+lavel for df= 2 is 5.99 since calculated value of chi-
+Jgnificant statistically (P<0.05) and
+jon between the type of urinary stone
+
+null hypothesis is ac
+ee, the followi lt tained. Te i
+a control trail, the following results were obtained Test statist
+call ee here ¢s any association between the drug administered and the cure rate,
+Se eee caraan 7] No cured= | No-not eared
+Drug A 10 65
+Control 30 95.
+Total C\=40 C=160
+
+Scanned with CamScanner
+============================================================
+PAGE 388 of 447
+============================================================
+“Not cured
+
+Drug A feet
+
+D=95
+
+B+D = 160
+
+Comrol
+
+(AD-BC)'XG
+*D) (BD) (A*C)
+
+“Tied scores ar
+
+“The sum for
+
+“Avalue “S’ is
+
+Since the calculated value of Chi-square (3.33) is less than the table value
+not significant statistically (P>0.05) and Hi, is accepted that there is no ass
+type of treatment and cure rate.
+
+Note:-
+
+Chi square test is denoted by 32 which is a Greek letter read as °Chi’ It was de
+oped by Karl Pearson.
+
+Restrictions in application of 72 test-
+Ifexpected value in any cell is less than 5, Yate’s correction is necessery to apy
+
+% test doesn’t measure the strength of association
+
+3. _x* test doesn’t indicate the cause and effect. It only tells probability of occurenst\!
+assciation by chance.
+
+basin? test with caution if. ‘sample total or total of values in all the cells, is
+than 50.
+
+In tables larges than 22, yate’s correction can’t be applied. If any cel feae™
+
+a than 5, it may be pooled or combined wiht that in the next group or"
+le.
+
+Scanned with CamScanner
+============================================================
+PAGE 389 of 447
+============================================================
+© Value, the
+Oci
+
+testy
+ation between
+
+i” Tt was deve,
+
+ery to apply x
+
+yecurence of
+cells, is less
+
+equency
+Jass inthe
+
+parametric Tests
+
+wt :
+(2) Wielxon Sum Test: " ia
+
+Wileoxm sum testis «non parametric
+psn posed he rank sume in 18 MEM ARS Fank Wiconon gn,
+The wilcoxon rank sum test ig
+4n alternative to the
+he two sample “test which i
+
+us solely On the order in which the obec
+
+The test says that the null hy
+pees soeiic conte, Is often used is yaa
+safer the experimental manipulation ‘The.
+
+Steps t0 apply Wilcoxon sum tes
+Scores exactly equal to the centre
+
+rations from the t
+1 {Wo samples fall
+
+le is symmetrically distrib
+in scores of data berore
+Centre point is said to be zero,
+
+Point are excluded
+ee ed scores are ranked such that salon g
+
+Tied scores are assigned a mean rank
+
+1
+2 leviation has a ran’k of one
+4 Thesum for ranks of scores with 4
+
+5
+
+deviation form the central
+
+BA ranks form the central point is calculated
+A value ‘S' is defined asthe smaller ofthese two rank sums,
+§ The ‘Sis then compared to a table of al possible distributions of ranks to calculate
+
+probability <P”
+
+The Sum of al ranks must be equal to “W+D
+
+The wilcoxon sum test is used for identical population distributions. This test is a
+lear transformation of Mann whitney *U” test
+
+(3) Wilcoxon Signed Rank Sum Test:-
+
+This is a non-parametric or distribution free test. Itis used to test the null hypothesis
+that ‘the median of a distribution is equal to some value.’ Iti used to compare one sample
+or paired two samples, otherwise the ‘t’ testis applied to test the difference between two
+Population mean. But if the population is too small or not normally distributed, Wilcoxon
+signed rank testis applied. This test is used-
+
+(a) in place of a one sample ‘test
+(b) in place ofa paired ‘t’ test :
+(©) for ordered categorical data where a numerical scale is inappropriate, but itis
+
+Possible to rank the distribution
+Steps for carrying out Wilcoxon signed rank sum test:
+A. For paired dati-
+
+1. State the null hypothesis. pune
+Calculate the each paired difference 4,
+
+Scanned with CamScanner
+============================================================
+PAGE 390 of 447
+============================================================
+ology and Medical Statisties for Ayurvedic
+
+Rank the difference (d)
+in increasing order
+
+noring the sign. Assign ran
+
+4. Restore the sign (+/-) to the ranks.
+5. Sum up the ranks (+/-) to get w/v
+w+ the sum of ranks of positive d,
+
+w-: the sum of ranks of negative d,
+The total should be equal to n(n1)/2, where nis the number of pair of obse
+
+5. It the two population means are equal, it indicates that the sum of ranks also shou
+be equal
+6 If the difference of sum of ranks is more, the population means are equ:
+
+reject the null hypothesis.
+B. For single set of observation-
+1. State the mull hypothesis : the median value is equal to some value ‘M
+2. Calculate the difference between each observation and the hypothesized Medi,
+M
+d=X-M
+Rank the differences ignoring the signs, Assign rank 1 to the smallest difference g
+then assign ranks in ascending order.
+4. Now label each rank with its sign according to the sign of d,
+5S. Calculate w+ and w—
+n(n +1)
+2
+
+wht we
+
+Assumptions
+
+Data are paired and the difference come from the same population
+Each pair is choosen randomly and independent
+The data are measured at least on an ordinaly scale
+
+(iv) The data need not to be normally distributed, but the distribution of the diferences
+should be symmetric arround the median,
+
+(4) Mann Whitney Test :~
+
+a ahah sg test is a non-parametric test that is used to ‘compare two popula-
+| uns that Comes from the same population, to test whether two means are eqs

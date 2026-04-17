@@ -1,0 +1,534 @@
+# CHUNK 26/53 — Pages 376 to 390
+
+============================================================
+PAGE 376 of 785
+============================================================
++h Methodology & Biostatistics 351
+4 out over a wide range. A smaller standard deviation indicates that the data points are
+acked around the mean, showing consistency, while a larger standard deviation
+acts greater variability in the data.
+- Forinstance, consider two different clinical trials testing two drugs that reduce blood
+e, Both trials show an average reduction of 20 mmHg. However, in the first trial, most
+ienced a reduction between 18 and 22 mmHg, while in the second trial, the
+varied widely, with some patients seeing reductions as small as 5 mmHg and
+Jarge as 35 mmHg. Even though both trials report the same average reduction, the
+sviation in the second trial would be much larger, indicating that the results are less
+
+andard Deviation, o = / LyX
+ei n-1
+
+tandard Deviation (for Sample)
+ps will guide through calculating it for a sample.
+
+Each Observation:
+subtract themean to find the deviation from the mean.
+============================================================
+PAGE 377 of 785
+============================================================
+7
+
+ay Fundamentals of Stat;
+Where x is each data point, 1 is the mean, and n is the number of observations, tistg
+Solved Examples:
+Example 1:
+For 5 patients with weights (kg) of 55, 60, 65, 70, and 75, the mean is 65
+Mean deviations: 4
+|55-65| =10,| 60-65 |=5, |65-65| =0, |70-65| =5, |75-65| =10
+
+Mean deviations:
+eae 10+5+0+5+10
+meg act =6
+
+Gon: aa sae the patients’ weights deviate 6 kg from the mean,
+
+on.
+
+ty, times for a group of patients aft”
+gathered, and the average recovery ie
+ctly 10 days to recover—some may aise
+S Simply knowing the average recovery
+
+he consistency of recovery times acto
+
+or test scores) deviate ne /
+tightly clustered around the ™
+============================================================
+PAGE 378 of 785
+============================================================
+, Methodology & Biostatistics 355
+jved Examples for Variance:
+gxample 1; Patient Recovery Times
+. er studying how long it takes for patients to recover after surgery. You have the
+following recovery times (in days) for 5 patients:
+1,8, 10,9 6
+
+J. Step 1: Calculate the mean:
+
+Be Ort 09+ 6:40;
+a 5 sii
+
+R
+
+2. Step 2: Calculate the squared deviations from the mean:
+
+(1-8) = 1, (8-8) =0, (10- 8)=4, (9 - 8)=1, (6-8) =4
+Step 3: Sum the squared deviations:
+
+-140+4+1+4=10
+
+4. Step 4: Divide by n—1(since this is a sample):
+
+~ 10/(5-1)=10/4=2.5
+
+1e variance is 2.5.
+
+tat on: On average, recovery times from the mean is 2.5 days, which shows how
+
+recovery times are.
+
+Sugar Levels
+
+ag the blood sugar levels of 6 patients with diabetes(in mg/dL):
+
+late the squared deviations from the mean:
+2 = 0.11, (115 - 119.67) = 21.81, (110-119.67)° = 93.50
+
+u
+
+the squared deviations and sum them.
+============================================================
+PAGE 379 of 785
+============================================================
+oN
+
+354 Fundamental, Of Stay
+4. Sum All the Squared Deviations: tt
+182.25 + 72.25 + 42.25 + 0.25 + 2.25 + 42.25 + 90.25 + 132.25 = 564
+5. Divide by n-1 (degrees of freedom):
+
+564 _ 564_
+Ba 7 8087
+
+6. Take the Square Root:
+\80.57~ 8.97
+
+amid) ng the effectiveness of two different exercise programs
+th lt in a similar average cholesterol reduction
+is, it becomes apparent that in one grup
+tion in cholesterol, while others shows
+tients’ cholesterol levels were ™*
+imilar average outcomes, the variant
+ctable results. Another example!"
+s significantly higher or lowe" be
+from the average blood pressu*™
+
+tia
+============================================================
+PAGE 380 of 785
+============================================================
+ch Methodology & Biostatistics 353
+4, Sum All the Squared Deviations:
+49 + 484 + 0+ 169 + 324 + 484 + 49 + 144 +36 + 625 = 2364
+he sum of squared deviations is 2364.
+5, Divide by n-1:
+— 2364 _
+= 262.67
+Take the Square Root:
+262.67 = 16.20
+tation:
+ard deviation of 16.20 means that, on average, the marks of the students differ
+by about 16.20 points. A higher standard deviation would indicate a greater
+students’ marks, while a smaller standard deviation would indicate that the
+the mean.
+============================================================
+PAGE 381 of 785
+============================================================
+_
+
+358 Fundamentals of Statis
+Mean ® araura sift fea 81 Standard deviation ft Tr fee Mean #1 toy] fea ~~
+Variance U aft Hecayet ATT 8, St afita feraerat or atta eter 3 SHES IAA snp, q
+aug t yee ara 81 wei Standard deviation saa ferret HI HIT @, Fé Variance Sige .
+& Hregy a Ser wa sr aT GRcHIT eqa HUA G1 Standard error 1 SvaIT ay aS
+
+feat stat 2 At sample mean, population mean @ fret adterat a fren Gera 2; ay coal
+error aftr ferrerftact qatiat @| Standard deviation, Variance, 3% Standard error te ay i
+Sah Gera ait faaadiaen al sas & fae sravarH sp , fasta 4 & faftecar aaa,
+
+eat al
+
+1. Range
+
+1. A group of 8 patients’ systolic blood pressure readings (in mmHg) are as follows:
+120, 132, 140, 125, 118, 145, 135, 130. Calculate the range.
+
+2. The heights (in cm) of 6 children are recorded as: 105, 110, 98, 115, 102, 120. Whatig
+the range of the dataset?
+
+2. Quartile Deviation (Interquartile Range)
+
+Me The recovery times (in days) for 10 patients after surgery are: 7, 8, 5, 6,9, 12, 11,4
+; 10, 8. Determine the interquartile range.
+
+. The cholesterol levels (in mg/dL) of 12 patients are: 190, 195, 205, 210, 215, 220
+(225,230, 235, 240, 245, 250. Find the interquartile range.
+
+.
+
+.
+
+i The marks of 10 students in an exam are as follows (out of 100): 65, 70, 75, 80, 85,90,
+95, 100, 105, 110. Find the 25th, 50th, and 75th percentiles.
+
+blood glucose levels (in mg/dL) of 9 patients are: 80, 85, 90, 95, 100, 105,
+0. Calculate the 40th and 90th percentiles.
+
+in days) for 8 patients after a specific treatment are: 7, 9, 6, 10,8
+
+iadiaaba eetion:
+============================================================
+PAGE 382 of 785
+============================================================
+_—
+
+arch Methodology & Biostatistics 357
+ample 2: Average Hospital Stay
+
+a study of 50 patients, the average hospital stay was found to be 7 days with a standard
+deviation of3 days. Calculate the SE.
+
+ees 6.4)
+N50 TOT
+
+Interpretation: The standard error of 0.42 days suggests that the sample mean of hospital
+
+stay is a good estimate of the population mean. The smaller the SE, the closer the sample
+
+meanis to the true population mean.
+
+Comparing Variance and Standard Error
+
+. Variance helps to understand how spread out individual data points are from the
+mean. It's most useful when one wants to assess consistency within the dataset.
+
++ Standard Error helps in understanding reliablity of the sample mean when
+estimating the population mean. It's most useful tool when one wants to generalize
+the findings from a sample to a larger population.
+
+ing variance, sense of the overall spread is got, and by using standard error, can
+tand how close the sample mean is to the population mean. Both are essential tools in
+ta, especially in medical research, where variability and accuracy of results can
+‘impact patient outcomes and treatment effectiveness.
+‘ogether, these measures of variability—range, quartile deviation, percentiles, mean
+on, standard deviation, variance, and standard error—give us a complete
+ding of how data points spread and vary in a dataset. They are essential tools for
+interpreting data and making informed decisions in research.
+ariz lity fret Bex Be H Sex Figoih ee aT Herts I cA @, wit ae Sfita seat 2 f
+
+fig wep—qat @ ttt Mean 8 feoer fra ett &1 atta Variability % ara ecagcl ee,
+case are nee ef att rattan aA gent oft Serra % at Fre
+nee rae ere ag, At aaa as I Tae ie TH aha sie aH aa 8, as
+sit aor ge arate at 2c! Interquartile Range (IQR) Set We % HEI 50%
++ Outliers I 11a FA B re @! Percentiles Set Ae Hl 100 sae ATTY
+Pave Ber fg a are Hater Fe fret @ Mean Deviation tm €ta AT
+eae bar fig a shea @ attra gO at aT a iret @, Sap Standard
+a gra aT, aif ve hee frrera & at wt ear a aa al
+son wen east iene me #, tae gain & fs fret Sere W ofa
+
+ara Bra &, fara Ber ah eit a eras Far aT eT sai Standard
+Sar anfres Hel Bat 2, waft A Standard deviation 4e Hebd Sate fH HH
+============================================================
+PAGE 383 of 785
+============================================================
+356
+3. Step 3: Divide by n-l
+4. Final Variance = 10.86 points”
+Interpretation: The variance of 10.86 shows that the students' scores are ia
+consistent, but there is still some spread around the mean.
+Variance shows the spread within the data itself, but sometimes we need to know
+accurately a sample represents the larger population. Standard error helps us measure d
+‘much our sample meanis likely to differ from the true population mean.
+
+Fundamentals of.
+Uti
+
+ati,
+
+Error (SE) measures how accurately a sample mean estimate th
+For example, when calculating the standard error of blood Pressuy
+| researchers can determine how close the sample mean is to
+1g the reliability of the results.
+conducting a Clinical trial to test the effectiveness of a ng,
+ple of 50 patients has shown an average reduction in blox
+close this sample average is to the true avery
+> who could take the medication, the standin
+e reliability of the sample's mean asa
+
+ents after administering * net
+ctions is 12 mmH:
+============================================================
+PAGE 384 of 785
+============================================================
+PROBABILITY
+
+1
+'
+'
+a
+‘
+'
+‘
+'
+'
+'
+1
+'
+1
+'
+'
+'
+1
+'
+'
+1
+1
+
+concepts of probability, including sample space,
+tules (addition, multiplication, conditional). :
+
+1 probability concepts to real-world medical. scenarios, such as
+ent outcomes, side effects, and diagnostic probabilities.
+
+owledge of Laws of probability and its use in real-world medical
+
+imp rtance of probability in statistic
+
+al analysis and decision-
+care and nedical resear h. oe .
+
+Introduction
+
+Probability is the branch of mathematics that Provides a framework for quantifyin g
+Uncertainty. In biostatistics, probability is critical for understanding the likelihood of various
+utcomes, such as the effectiveness of a treatment, the occurrence of side effects, or the
+bility of disease recurrence. It allows researchers and clinicians to evaluate risks, guide
+decisions, and design clinical trials with measurable outcomes. It provides a
+approach to quantify uncertainty, which is critical in making informed medical
+iding treatment plans, and interpreting clinical trial outcomes.
+
+ability of an event, P(E), is the ratio of favorable outcomes to the total
+, assuming each outcome is equally likely,
+
+Number of favorable outcomes
+Total number of possible outcomes
+
+P(E) =
+============================================================
+PAGE 385 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 386 of 785
+============================================================
+Methodology & Biostatistics 359
+
+6, Variance
+j apt The cholesterol levels (in mg/dL) of 6 patients are: 200, 210, 215, 220, 230, 240.
+; _ Calculate the variance,
+
+| The heart rates (in beats per minute) of 5 patients are: 70, 75, 80, 85, 90. Find the
+variance of this dataset.
+
+dard Error
+
+1, The systolic blood pressure levels (in mmHg) of 15 patients are recorded, and the
+standard deviation is 12 mmHg. Calculate the standard error of the sample mean.
+
+2. Aweight loss program reports the following weights lost (in kg) by 10 participants:
+
+3, 5,4, 6, 5,4, 7, 5, 6, 8. Ifthe standard deviation is 1.5 kg, calculate the standard error
+ofthe mean.
+============================================================
+PAGE 387 of 785
+============================================================
+Probability, Probability Distributions, Sampling Techniques, and Sample Size Determinay
+ation
+
+364
+
+Example 1: The probability of rolling a 6 on a fair die is 1/6, since all six faces are equally
+
+likely. )
+ari or &e, where each possibility has an equal
+
+Example 2: The fame of a drug being 43%,
+
+chance of occurring.
+Empirical Probability (or Experimental Probability)
+Empirical probability is derived from actual experiments or historical data,
+
+Example 1: In a clinical trial where a drug cured 70 out of 100 patients, the empirical
+probability of the drug's effectiveness is 70/100=0.7.
+
+Example 2: After observing 100 patients, if 60 are diagnosed with aids, epic the empirical
+probability of the next patient having araepict is 60/100=0.6.
+
+. Subjective Probability
+Subjective probability is based on personal judgment or expert opinion, often without
+
+supporting data.
+Example 1: A physician might estimate that a patient has a 7 0% chance of recovery based on
+
+clinical experience.
+Example 2: An Ayurveda practitioner might estimate that a person with specific symptoms
+(e.g., dryness and anxiety) has a 70% chance of having a dominant atacis_ based on clinical
+
+experience.
+Bayesian Probability
+Bayesian probability incorporates prior knowledge or beliefs into the probability
+
+calculation and updates these beliefs as new evidence is gathered. This is especially relevat!
+inclinical research where prior studies can inform current trials.
+
+Suppose from prior cases that 40% of people with certain digestive complaints have!
+ag imbalance. After observing a new patient with similar complaints and additions!
+evidence like weight gain and reduced digestion, Bayesian probability would help us updat
+the likelihood that this patient also has a#eels imbalance.
+
+Batters after cebeing frame ae arenfta ake 2 afte aura dente often at eT AT
+Mates selfs sneer areata sett at Ser B se eth €1 oatkets vattw eaters A"
+omens aia ®, safes arate sitter 4 ara ar qu eet A sitet 81 fake
+lie AROMAT er reheTH Hea, Fos wa atk Prats at alana gerrel H weras aie A
+
+1. Equally Likely Events
+y likely if all events in the sample space have the same probabil
+Rolling a die where each outcome (1 to 6) has an equal chance 0
+============================================================
+PAGE 388 of 785
+============================================================
+arch Methodology & Biostatistics 363
+R shasskin texture or hair density,
+
+su
+
+great ;
+Aneventis any subset of outcomes from an experiment
+
+< i " Cc f ‘ f
+ample 1: The event "drug effectiveness" might include outcomes such as full recovery,
+4 arial recovery, Or no Tecovery.
+
+example 2; Assessing hair density as part of identifying the dominant dosha (4#fa).
+Outcome
+___ Anoutcomeis the result of a single trial.
+Example 1;Apatient fully recovers after receiving treatment.
+Example 2: The presence of dense hair in a person due to#es dominance.
+Sample Space
+The sample space is the set of all possible outcomes of an experiment.
+Example 1: In a study of disease progression, the sample space might consist of {Recovery,
+NoRecovery, Death}.
+
+Example 2: The sample space for body constitution (W#fa) includes ata, Fra, +e,
+
+Asample point is an individual outcome within the sample space.
+
+nple 1: Full recovery is a specific sample point within a clinical trial's sample space.
+
+: Marking the presence of a specific characteristic, such as dryness of skin (a
+
+ic ofaaes), when assessing a patient's constitution.
+
+1 at eectaett Hf experiment, random experiment, trial, event, outcome, an
+
+> mftiel S1 Experiment 4 Sispar 2 Sit ae eee aorat st A a adi 8, Ba as
+ar afer) Random experiment ae @ fared ators yatguthya Ael eld, cifeha
+
+fea I Ge SA &, Ba feet cat gereral a tacitya| Trial feet wat I
+
+| Safe outcome 3a Veer aI Fens eta @, aa fe tft ar Wo ake eae STI
+
+aanfera after ah Ae Ie 2, ot fet sega F afed et Ged 8, BAH ae
+
+ABT, AI AAI Sample point +e fafte ufo @ sit sample space & ts
+
+obability is based on logical reasoning, assuming equally likely
+============================================================
+PAGE 389 of 785
+============================================================
+Probability, Probability Distributions, Sampling Techniques, and Sample Size Determination
+
+The probability of an event ranges from 0 to 1, where 0 indicates an impossible event
+ty. Probabilities can also be expressed as percentages by multiplying
+
+362
+
+and 1 represents certain
+
+ility by 100. 4
+er a em artes a me ar ner ta &, oft arebeRtetReae Faia ng
+afte Siti ar eaicns eH seeA RL ga rar GRRoTe at Spt Meher TTT TTT my
+3 uftenfia Been arar 2, St 0S 1 am Star BI Peace 4, Fe STAR a SeTaRTtcraT SR GTg ay
+AMSAT HI AHEM HLT @ |
+
+Example 1: Coin Toss et |
+Aclassic example is the probability of obtaining heads in a fair coin toss. Since the possible
+
+outcomes are either heads or tails, the probability is:
+P(Head) === 0.5
+This indicates that there is a 50% chance of obtaining heads in one toss of the coin.
+
+Example 2: Clinical Scenario
+Consider a clinical trial in which 10 patients are given anew drug, and 3 of them recover. The
+
+probability that a patient will recover based on this trial is:
+
+P(Recovery aa =0.3
+
+Thus, there is a 30% chance that the drug will lead to recovery.
+
+Experiment
+
+Anexperiment is any procedure that leads to one of several possible outcomes.
+Example 1: Testing a new vaccine in a population to observe its effectiveness.
+Example 2: Identifying the causes for a disease, such as imbalance in am, fia, #F!
+Random Experiment
+
+A random experiment is an experiment where the outcomes are not predictable bu!
+follow a known probability distribution.
+Example 1 ‘Administering a drug and observing whether it causes side effects.
+Example 2: Assessing the type of body constitution (ak spfa), where the possible outcome
+are one of seven types: aes, feast, a, aafteasy, ficcaes, SaaS, aor |
+
+Atrial is a single execution of an experiment.
+Example 1: Administering one dose of a drug to a patient.
+
+Example 2: Checking various parameters to assess the constitution (s#f%) of an individual
+============================================================
+PAGE 390 of 785
+============================================================
+p Methodology & Biostatistics 367
+
+iterative Hypothesis (H,): Assumes a significant effect or difference.
+choose the Significance Level («):
+Common choices are 0.05 or 0.01, representing a 5% or 1% risk of making a Type I error
+false positive).
+select the Appropriate Test:
+Depending on the data, statistical tests such as the t-test, chi-square test, or ANOVA are used.
+Calculate the Test Statistic and p-value:
+p-value is the probability of obtaining the observed data assuming the null hypothesis is
+low p-value (p<) suggests the null hypothesis should be rejected.
+e¢ jonthe p-value, decide whether to reject or fail to reject the null hypothesis.
+
+Haftercoa ate ze Heats seen 8 fh Ba me Ser shea ae aH He
+
+Ger wea &, fred aftacer arg Hi fake ister aot fee Perch V1 paca Hl TT HR
+A SERS Ge HA ae, ermal ae fivta eta é fH ys awe aredicn fea
+
+ent recovering from Disease A is 0.6 and from Disease B is 0.4, and
+nt, what is the probability that a patient recovers from both
+
+ering from both diseases is 0,24 or 24%,
+0 side effects is 0,2. What is the probability that a patient will
+
+=0,8
+side effects is 0.8 or 80%,

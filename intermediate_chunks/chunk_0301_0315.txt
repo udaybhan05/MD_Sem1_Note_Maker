@@ -1,0 +1,724 @@
+# CHUNK 21/53 — Pages 301 to 315
+
+============================================================
+PAGE 301 of 785
+============================================================
+276 Research Communic,
+
+The Impact Factor is calculated and published annually by Clarivate Ana} A
+through its Journal Citation Reports (JCR). The metric helps researchers, institutions
+funding bodies gauge the prestige of journals and decide where to publish. >and
+
+Limitations of the Impact Factor:
+
+- Field Variability: Impact factors vary significantly across different disciplines. Fo
+example, journals in fields like medicine or life sciences often have higher impay
+factors than those in the humanities or social sciences, making direct comparisg,
+between fields difficult.
+
+Focus on Citation Count: The Impact Factor does not account for the quality op
+
+citations or the content of the cited articles. A high number of citations does no
+
+necessarily equate to high-quality research, as it can be inflated by self-citations g
+
+citation networks.
+
+- Bias Toward Recent Articles: The two-year citation window may not adequately
+capture the long-term influence of research, particularly in fields where articles
+accumulate citations more slowly over time.
+
++ Journal-Level Metric: The Impact Factor reflects the overall citation performance
+ofa journal, but it does not account for the individual merit of specific articles. High-
+quality papers can be published in low-impact journals and vice versa.
+
+3 N A . : sos dis ticlt
+tion Index is a metric that tracks the number of times an individual “7
+ial has been cited by other academic works. It serves as an important ee
+and impact of a particular piece of research or a researcher W'
+
+and Their Calculation:
+============================================================
+PAGE 302 of 785
+============================================================
+Methodology & Biostatistics
+The Impact Factor is calcul ;
+F searal Citation np onan eae pasar id Cane —
+“abodies gauge the prestige ofjournal : etric helps researchers, institutions, and
+funding ° J Sand decide where to publish.
+calculation of Impact Factor:
+
+ees otal number of citable articles published in the previous two years
+
+_, Numerator: The number of times articles published in a journal during the previous
+
+— two years have been cited by other research articles during the current year (year X).
+
++ Denominator: The total number of "citable" articles published by the journal in
+those two previous years. Citable articles include original research articles and
+review papers but exclude items like editorials and news pieces.
+
+pxample Calculation:
+Let's break down an example to understand the calculation:
+= Ajournal published 100 articles in 2019 and 2020 (50 in each year).
+
++ In 2021, these 100 articles received a total of 200 citations from other research
+
+publications.
+Thus, the Impact Factor for 2021 is:
+
+200 citations
+100 citable articles
+
+This means that, on average, each article published in this journal in 2019 and 2020 was cited
+2times in 2021.
+Citable Articles:
+
++ Citable Articles: These are typically peer-reviewed research articles and review
+papers that contribute to the journal's scholarly output. Articles such as editorials,
+letters, news items, corrections, and conference abstracts are generally excluded
+from the count of citable articles, as they are not considered part of the journal's core
+
+275
+
+uence on Submissions: A higher Impact Factor generally attracts more
+ript submissions from researchers.
+
+tional Decisions: Universities and research institutions may use the impact
+sametric for evaluating the research output of their staff.
+
+Considerations: Funding agencies may use the impact factor as one
+for evaluating the significance of the research outcomes published by
+
+ommunity: A high-impact journal is considered
+
+1 the Scientific Cc
+h journals often enhances the standing of authors in
+
+p publishing in suc
+Ids.
+============================================================
+PAGE 303 of 785
+============================================================
+280 Research Communica
+2. Registration Group Element q
+0 This section identifies the geographical region, country, or language ato
+associated with the book. For instance: D
+* Qor1: English-speaking regions (USA, UK, Canada, Australia, etc.)
+* 2:French-speaking regions i
+* 3:German-speaking countries
+e 4;Japan
+o The length of this part of the ISBN can vary, depending on the size Of the
+geographic area or language group.
+3. Registrant Element
+o This part identifies the publisher or the specific imprint responsible fo, the
+publication. Each publisher is assigned a unique code. Larger publishers May
+have shorter registrant codes, while smaller publishers have longer Codes,
+This allows for flexibility in the number of publications that a publisher May
+produce.
+4. Publication Element
+o The publication element identifies the specific title or edition of the book. |
+differentiates between various editions or formats (e.g., hardcover
+paperback, e-book) of the same title, ensuring that every version can be
+uniquely tracked.
+o Forexample, the same book published in different languages or formats wil
+have different publication elements.
+5. Check Digit
+o The final digit of the ISBN is the check digit, which is used to validate the
+accuracy of the ISBN. It is calculated using a modulus-10 algorithm and
+ensures that any transcription errors can be detected.
+Example of ISBN:
+Consider the following example of an ISBN:
+__* ISBN: 978-3-16-148410-0
+how it breaks down:
+fix indicating that this is a book.
+
++h identifies the specific publisher. —
+element, which is unique to this particular title, dito" "
+============================================================
+PAGE 304 of 785
+============================================================
+4 sarch MethodolOBy & Biostatistics
+a “ (international Standard Book Number)
+9 ‘ee
+
+_ pook) can be accurately cataloged and distinguished fiom
+libraries, and databases,
+
+rotment in India:
+
++ In India, the Raja Rammohun Roy National Agency for ISBN under the Department
+of Higher Education, Ministry of Education, is responsible for issuing ISBNs.
+
++ RajaRammohun Roy National Agency for ISBN
+ae _ Department of Higher Education, Ministry of Education
+_ RoomNo. 13, 4th Floor, Jeevan Deep Building, Parliament Street,
+
+ NewDelhi- 110001, India. Website: isbn.gov.in
+and Importance of ISBN:
+ISBN facilitates the efficient Management, ordering, cataloging, and sale of
+wide. By providing a unique identifier, the ISBN allows different entities, such
+retailers, libraries, and distributors, to track and manage books accurately
+sion. Every unique edition of a book, whether it's a revised version, different
+as paperback vs. hardcover), or translated edition, will have its own distinct
+
+7
+
+Cataloging: Libraries use ISBNs to manage their catalogs, making it easier
+
+m to track books and locate the correct edition for their users.
+
+ers and Distributors: ISBNs simplify the logistics of stocking, selling, and
+books. Booksellers can easily distinguish between different versions of the
+
+{ s: For publishers, the ISBN is critical for keeping track of their catalog and
+that each new edition or format of a book can be clearly distinguished in the
+
+tional Use: The ISBN system is recognized globally, facilitating cross-
+of books and ensuring consistency in identifying books worldwide.
+
+1 ae of five specific parts, each serving a unique function in
+
+book's characteristics. Although the ISBN originally used 10 digits, since
+
+ve been 13 digits long.
+
+a a begins with either 978 or 979. This prefix is part of the
+
+and indicates that the product is a
+Article Number (EAN) system and inc hat am
+the a of publication. It is reserved for publications within the
+============================================================
+PAGE 305 of 785
+============================================================
+Research Communica
+19
+
+o Usage: The journal citation index is often related to the journal's fe
+Factor, but it is calculated across all articles and for varying timeframe
+
+beyond just two years.
+
+ications of Citation Indices:
+cae Databases: Citation indices are calculated and tracked by Vato
+
+databases that gather information on academic citations. The most common an
+widely used citation databases include:
+
+o Web of Science (Clarivate Analytics)
+
+o Google Scholar
+
+o Scopus (Elsevier)
+
+o PubMed Central
+
+- H-index and Its Usefulness: The H-index is widely adopted for evaluating
+individual researchers because it accounts for both the quantity of their publications
+and the citations each paper receives, balancing productivity with influence. Some
+the common uses include:
+
+o Evaluating Academic Impact: The H-index is used by institutions to asseg
+the impact of a researcher's work in academic promotions and tenur
+decisions.
+
+o Grant Applications: Funding bodies use the H-index to assess the influenc:
+of researchers and gauge the likely impact of their proposed projects.
+
+o Job Applications: It is used in hiring processes to measure the reseatth
+output of prospective faculty or researchers.
+
+_ © Limitations of the H-index:
+
+0 Skewed by Field: Citation practices vary widely between disciplines. Fu
+example, researchers in life sciences or medicine tend to accumulate mot
+citations compared to those in humanities or social sciences.
+
+o Age of Researcher: The H-index may be biased against early-cat*
+
+Tesearchers who have fewer publications and citations but whose work ™!
+be of high quality,
+
+o Co-Authorship: The H-index doesn’
+
+So it might overestimate the
+| : “c(0
+dices, ee for articles, authors, or journals, serve as critical metic
+Hatin ee teademic tesearch. While tools like the H-index P?
+nto an individual’
+
+278
+
+‘account for the number of co-aute®
+contributions of authors who work in !#
+
+Ras a] th?
+» * Contribution to their field, citation counts can’ o :
+
+Journals. However, citation indices shoul? |
+
+. ‘ao act
+MS, especially when comparins
+============================================================
+PAGE 306 of 785
+============================================================
+ology & Biostatistics OO
+’ mn ple Calculation: For
+culate the check digit: the ISSN 1234-567}
+, 1x8+
+
+fs i 4 arabe *4+6x34
+Digi Re: g 11=10(noremaij TX2=8+14418
+eck digit is: 11-10=1, h nder), +20+20+18
+‘ é shence the last ai: +14=110
+
+SSN: ast digit in th
+
+eISSNis 1.
+ey launch a n
+j Bp ew serial. Thi
+aries: Libraries catalog their S identity and is used jen
+for specific serials efficient] Collections based on ISSN
+a . fas Academia: ee insti 8, allowing users to
+9 their ISSNs, making it eas; stituti
+2 g it easie
+SN is a vital tool i r to find and ;
+: nthe publishino; access specific et
+
+ce ecrial Biiciions 2 industry, facilitating Le Rene
+
+different versions of a publ Y providing a standardized fe management
+cataloging anda 4 publication can be easily distingui ee
+
+a ccessibility Pir libiies descatchieg pl ot for
+> eneral public.
+
+defined as the unethical practice of using someone else's work, ideas, or
+
+operty without proper acknowledgment or permission.
+
+ve copying text, images, or ideas from another source and presenting
+giarism is viewed as a serious violation of academic integrity and
+hts, and it undermines the principles of honesty, trust, and respect
+
+unity.
+============================================================
+PAGE 307 of 785
+============================================================
+282 Research Communicais
+National Institute of Science Communication and Information Reg Ure
+(NISCAIR), 8
+Dr. K.S. Krishnan Marg,Pusa Campus,New Delhi - 110012, India.
+Website: issnindia.niscair.res.in
+Purpose and Importance of ISSN:
+- Library Cataloging: Libraries u
+search and retrieval of specific titles.
+. Research Reference: Researchers can quickly reference and cite periodicals Usin
+their ISSN, ensuring clarity and consistency in scholarly communication. 8
+Publishing Management: Publishers benefit from ISSNs as they provide J
+
+standardized method for identifying serials, facilitating their distribution and
+
+marketing efforts.
+Structure of the ISSN:
+An ISSN consists of 8 digits, divided into two groups of four digits, usually separated bya
+hyphen.
+Example:
+
+ISSN 1234-5678
+- First Four Digits: These digits identify the specific publication. They are unique to
+
+the serial and are assigned based on the registration of the publication.
+- Last Four Digits: The last digit is a check digit, calculated using a modulus-||
+algorithm to ensure the accuracy of the ISSN. The check digit can be a number from)
+to 9 or the letter"X', which represents the value 10.
+Details:
+
+- Serial Publications: Unlike ISBNs, which are assigned to standalone publications
+(like books), ISSNs are specifically for serials that are published in a continuous
+manner over time. This includes periodicals such as monthly magazines, quarter'y
+journals, and weekly newspapers. :
+
+_ Online ys. Print Versions: It's essential to note that a serial may have differeal
+_ISSNs for its print and online versions. For example, a journal might have an ISSN
+print format and a separate ISSN for its digital format. This distinction helpst0
+which format of the serial is being referenced.
+
+of Check Digit:
+lated using a specific mathematical process:
+ach of the first seven digits (from left to right): 8, 7, 6.5.4.5.
+
+y its corresponding weight.
+iultiplications.
+emainder.
+ae check digit. If the check digit 's |
+
+se ISSNs to catalog serials, enabling efficiens
+
+0, its
+
+—
+============================================================
+PAGE 308 of 785
+============================================================
+rr etl @ ly
+
+& Biostatistics
+
+ei Multiply each digit alternately by 1 or3 (starting from the left).
+
+_ ‘sum the products.
+
+Find the remainder when this sum is divided by 10.
+
+~ Subtract this remainder from 10. If the result is 10, the check digitis 0,
+aple Calculation: For the ISBN: 978-3-16-148410-0
+
+Multiply the digits:
+gx 1=9
+a
+
+281
+
+the results:
+
+148+9+1+18+1+12+8+12+1+0=100
+
+remainder when 100 is divided by 10 is 0, so the check digit is 0.
+
+SBN is an essential tool in the global publishing industry, enabling accurate and
+tification, cataloging, and management of books. It ensures that every book and
+dition or format can be uniquely distinguished and traced, facilitating commerce
+on worldwide
+
+ternational Standard Serial Number (ISSN) is an 8-digit unique identifier
+ed to serial publications, including magazines, academic journals,
+s, and other periodicals.
+
+to distinguish one serial from another and ensures that each serial
+n can be easily identified and cataloged,
+
+Science Library (NSL) at the Indian National Centre for ISSN, located
+al Institute of Science Communication and Information Resources
+nder the Council of Scientific and Industrial Research (CSIR), is
+assigning ISSNs in India,
+
+Centre for ISSN
+============================================================
+PAGE 309 of 785
+============================================================
+Research Com i
+ae 4 1 : C; ‘
+rucial in scholarly writing because it gives credit to the oy; “Hoy
+rify information, and enables the academj, Sa
+fideas and research findings.
+
+286
+* Proper citation is ¢
+authors, allows readers to vet!
+community to trace the evolution 0
+
+Importance of Citation: ee f :
+; tions Of previous resea; ;
+~ Credit: Citations acknowledge the contribu F Tchers, Rivin
+
+it for their ideas and findings.
+them credit for llow readers to verify the acura,
+
+* Verification: Properly cited sources a a
+reliability of the information presented in the paper.
++ Academic Integrity: Citations uphold the integrity of academic work by Preventn
+
+plagiarism and promoting transparency inresearch practices.
+
+Types of Citation Styles: Details are given in the chapter
+Publication Skills”
+
+“Scientific Writing an
+S al
+
+Definition:
+
+Acknowledgments are a section in academic papers, theses, or dissertations Where
+authors express gratitude to individuals, institutions, or organizations that contributed i,
+their research but are not listed as co-authors.
+
+Purpose of Acknowledgment:
+¢ Recognition: It recognizes the contributions of those who assisted in the researc
+
+process, whether through funding, intellectual guidance, or technical support.
+¢ Transparency: Including acknowledgments enhances transparency about tir
+influences and support that shaped the research.
+Common Acknowledgments:
+¢ Funding Agencies: Acknowledging financial support from grants, scholarships. 0!
+fellowships.
++ Advisors and Mentors: Thanking academic advisors, mentors, or colleagues
+provided guidance and support throughout the research process.
+Institutions: Recognizing institutions that provided resources, access to dl.“
+5 sary for conducting the research.
+g study Participants or collaborators who contributed © th
+
+th
+
+e
+
+‘ 4 tidy
+to replicate an experiment o" stut
+
+‘ ajentill’
+It is a cornerstone of scien!
+
+are reliable and °°! i
+============================================================
+PAGE 310 of 785
+============================================================
+Methodology & Biostatistics 285
+ae for Detection:
+several plagiarism detection tools have been developed to help identify instances of
+plagiarism in academic writing.Some of the most popular tools include:
+
+. Turnitin: Widely used by educational institutions, Turnitin checks submitted work
+against a large database of student papers, articles, and web content. It provides a
+similarity score and highlights matched text, allowing users to review the sources of
+potential plagiarism.
+
+. iThenticate: Primarily used by researchers and publishers, iThenticate checks
+manuscripts against an extensive database of published works to ensure originality
+before submission to journals.
+
+- Grammarly: While primarily a writing assistant, Grammarly offers a plagiarism
+detection feature that compares the text against online sources and academic papers.
+
+Consequences of Plagiarism:
+The repercussions of plagiarism can be severe, both academically and professionally. Some
+potential consequences include:
+_. Academic Penalties: Institutions often have strict policies against plagiarism.
+_ Consequences can include failing grades on assignments, courses, or even expulsion
+___ from the institution for severe violations. Some universities require students to go
+_ through an academic integrity board to address plagiarism allegations.
+Retraction of Papers: In the academic publishing world, if a published work is
+_ found to contain plagiarized content, it may be retracted from the journal. This can
+severely damage the author's reputation and hinder future publication opportunities.
+Damage to Reputation: Plagiarism can lead to a loss of credibility and trust.
+thors found guilty of plagiarism may face backlash from peers, institutions, and
+e public, impacting their future career prospects.
+Legal Repercussions: In some cases, plagiarism can lead to legal consequences,
+ially if copyrighted material is used without permission. This could result in
+its or demands for financial compensation from the original authors or
+
+ICID
+m is a serious ethical violation that can have significant academic and
+| consequences, By understanding the different types of plagiarism and utilizing
+letection, researchers and students can uphold the integrity of their w ork, ensure
+on, and contribute to a trustworthy academic environment, Education and
+in preventing plagiarism and fostering a culture of respect for intellectual
+
+ferences to the sources that authors use in their research papers or
+============================================================
+PAGE 311 of 785
+============================================================
+a |
+
+284 Research Communes:
+ig
+
+Definition
+
+Copying text word-for-word from a source without quotation m,
+or citation.
+
+Reusing one's own previous work (such as papers or projects)
+without citation, treating it as new work.
+
+Type _
+
+Direct Plagiarism
+
+Self-Plagiarism
+
+Tks
+
+Mosaic Paraphrasing or mixing text from multiple sources without Proper |
+Plagiarism citation, often retaining the structure or phrasing of the Original
+sources. |
+Unintentionally failing to cite sources correctly or misquoting, ~|
+Plagiarism often due to lack of understanding or oversight. i
+Patchwork
+
+Combining various phrases or ideas from different sources.
+without proper citation to create a new piece of writing, often Without
+original thought.
+
+Plagiarism
+
+Complete
+Plagiarism
+
+Submitting someone else's entire work as one's own, whether it js ,
+paper, project, or assignment.
+
+Source-Based
+Plagiarism
+
+Failing to acknowledge the original source of specific data, ideas, o;
+text while using them to support one's work, even if paraphrased or
+summarized.
+
+Hiring someone else to write a paper or project and submitting it under
+one's name without acknowledgment of the actual author.
+
+Working with others to produce a piece of work and then submitting it
+as one's own without acknowledging the contribution of others
+involved. ©
+
+ishing the same research findings in multiple journals or pape's
+disclosure, misleading readers about the novelty of the
+
+into another language without
+nal work,
+
+,
+============================================================
+PAGE 312 of 785
+============================================================
+brication and Falsification: ais
+© Fabrication: Inventing data.
+
+_O Falsification: Manipulating data.
+7 ~ Avoidance:
+
+O Maintain transparency,
+O Reportall data accurately,
+
+O Use appropriate statistical] methods.
+Other Ethical Considerations:
+
+e Conflict of Interest:
+
+O Disclose any financial or personal interests,
+e Duplicate Publication:
+
+O Donotpublish the same content in multiple venues.
+e Peer Review:
+O Respect confidentiality.
+© Provide unbiased, constructive feedback.
+The Need and Importance of Scientific Publication
+1. Communication:
+
+© Advancing Knowledge: Scientific writing enables researchers to share their
+findings and ideas with the broader community, fostering collaboration and the
+advancement of science.
+
+| Building on Existing Work: By disseminating results, scientists allow others to
+build upon their research, leading to new discoveries and innovations.
+
+°
+°
+
+ent Documentation: It serves as an official record of research
+, methodologies, and outcomes.
+
+and Replication: Detailed documentation allows others to verify
+a icate studies, which is essential for validating findings.
+
+Writing forces researchers to critically assess their work,
+os or weaknesses in their methodology orreasoning.
+
+work for publication involves scrutiny by
+============================================================
+PAGE 313 of 785
+============================================================
+practices during any publication.
+
+Adherence to ethical s ards in pu ishing is crucial for maintaining scientific integrity
+and trust.
+
+Plagiarism:
+¢ Definition: Presenting others' work as own without proper acknowledgment.
+© Avoidance:
+© Use plagiarism detection software.
+© Citeall sources accurately.
+
+O Paraphrase correctly and provide references.
+Authorship:
+
+© Criteria:
+_ © Significant contribution to conception, design, execution, or interpretatio".
+i on in drafting or revising the manuscript.
+============================================================
+PAGE 314 of 785
+============================================================
+Research Methodology & Biostatistics 287
+
+. Trust: Reproducible research builds trust within the scientific community, allowing
+others to rely on published results and findings for further research.
+
+5 Advancement of Knowledge: When studies can be reproduced, it contributes to the
+body of scientific knowledge, allowing for validation, refinement, or rejection of
+theories.
+
+Challenges to Reproducibility:
+
+- Incomplete Reporting: Often, research papers do not provide complete details of
+the methodology, making it difficult for others to replicate the study.
+
+- Statistical Manipulations: The selective reporting of data or statistical
+manipulations can lead to findings that are not replicable.
+
+«Variability: Differences in conditions, sample sizes, and methodologies can affect
+the reproducibility ofresults.
+
+Definition:
+Accountability in research refers to the responsibility of researchers to conduct their
+work ethically and transparently. This includes maintaining the integrity of the research
+process and ensuring that findings are communicated accurately.
+Key Aspects of Accountability:
+- Documentation: Researchers must keep accurate records of their data,
+methodologies, and results to facilitate transparency and replicability.
+- Data Availability: Making data available for peer review and replication ensures
+that others can verify the results and contribute to the research dialogue.
+- Addressing Errors: Researchers must be proactive in addressing any errors,
+inaccuracies, or ethical violations in their published work. This includes retracting
+
+papers or issuing corrections when necessary.
+
+Impact of Accountability:
+
++ Scientific Integrity: Accountability fosters a culture of integrity and ethical
+behavior in research, contributing to the credibility of scientific findings.
+
+F bility can enhance public trust in scientific
+
+Public Trust: Demonstrating accountabilit) lie tr i
+research, which is critical for informed decision-making, especially in health, policy,
+aes 2
+
+essential practices that underpin academic
+
+and foster collaboration within the research community. Reproducibility
+tability are fundamental principles that ensure research findings are
+‘bute to the collective advancement of knowledge. Together,
+
+on! . . 7 “4: *
+SS torce the quality and credibility of scientific work, facilitating
+
+disciplines.
+
+on and acknowledgment are
+
+9090 —
+============================================================
+PAGE 315 of 785
+============================================================
+Module 2: Probability, Probability Distributions, Sampling
+Techniques, and Sample Size Determination
+
+361-389
+
+390-414
+
+Module 3: Tests of Significance and Parametric Statistical Tests
+
+i Testing of Hypothesis
+
+Parametric Tests

@@ -1,0 +1,558 @@
+# CHUNK 16/53 — Pages 226 to 240
+
+============================================================
+PAGE 226 of 785
+============================================================
+R esearch Methodology & Biostatistics
+
+203
+
+Digital Catalogue
+
+Physical Catalogue Types:
+
+Advantages
+
+Uses computer systems to store and organize manuscript
+
+data, overcoming the limitations of physical catalogues.
+
+Disadvantages
+
+Many entries per copy,
+cost-effective.
+
+Can be sold, multiple
+volumes for categories.
+
+Portable, allows insertion of
+new entries.
+
+Difficult to update, damage-prone
+due to constant use.
+
+Time-consuming to prepare,
+becomes outdated quickly.
+
+Vulnerable to mishandling, space
+wasted when information is
+incomplete.
+
+| information per card.
+
+d in various formats.
+
+ires less manpower.
+
+Easy to update, detailed Requires large space, difficult to
+
+maintain with increased
+manuscripts.
+
+f physical damage, global access, easy to update, can
+
+age, accessible on small devices like mobile
+
+Description
+============================================================
+PAGE 227 of 785
+============================================================
+OE 7
+
+202 Research Types Pa
+
+Floods and other disasters can cause irreparable damage ia
+Natural Disasters manuscripts.
+
+| Wars and invasions have historically led to the destructio,
+Human Factors of manuscripts.
+
+Methods of Preservation:
+
+. : oa
+Preservation Method i Description
+Ensuring proper light and air circulation. Avoid direc,
+
+Storage Room Control sunlight.
+
+Use of natural repellents like neem, sandalwood, ang
+
+es turmeric to protect manuscripts.
+
+Using chemicals like thymol, ethylene oxide, and
+paradichlorobenzene to prevent biological damage.
+
+Chemical Preservation
+
+Digitization of manuscripts for global access,
+protection from physical damage, and long-term
+storage.
+
+Digital Preservation
+
+d books
+
+d registers, printe
+============================================================
+PAGE 228 of 785
+============================================================
+Methodology & Biostatistics 201
+
+Visiting the location to inspect the manuscript and confirm
+its availability.
+
+_ Site Visitation
+
+tv. Cross-Checking|
+
+Verifying the authenticity and content of the manuscript
+Manuscript
+
+before collection.
+
+y, Collection from
+
+Following standard procedures for obtaining manuscripts,
+Donor (SOP)
+
+maintaining proper documentation.
+
+Recognizing and rewarding the manuscript donor to
+
+encourage further donations.
+
+Using modern scanning technology to digitize manuscripts,
+especially when physical copies are not available for
+collection.
+
+rvation refers to the process of maintaining or restoring access to
+ipts, ensuring they are protected from decay or damage.
+
+ervation involves repairing or treating manuscripts to slow their deterioration
+ore them to a usable state.
+leeds:
+targa Sega, aq, farsa
+Wert 4 aided Us aela Ger |
+4 from oil, water & loose binding. Also not to handover to any person
+importance .
+
+Impact
+
+High temperature, humidity, and exposure to sunlight can
+damage manuscripts,
+
+ockroaches, termites, and bookworms, along
+ntribute to manuscript deterioration.
+============================================================
+PAGE 229 of 785
+============================================================
+a |
+
+206 : Research Types |
+
+Digitization is the process of converting manuscripts into digital format for PIeservatio,
+
+ease of access, and sharing.
+
+Benefits of Digitization:
+
+Advantage Description
+
+| da
+Prevents Physical Manuscripts are no longer handled frequently, reducing
+Damage wear and tear.
+
+Global Accessibility Digital copies can be accessed by scholars worldwide,
+
+Digital files can be shared with institutions and
+researchers across the globe.
+
+Easy Sharing
+
+Digitized manuscripts ensure that the information is
+
+Long-term Storage A
+. . preserved for future generations.
+
+Digitization Tools:
+
+Hardware Software
+
+E System, Overhead Windows/Microsoft, Google Drive, Image
+
+ge Devices Compressing Tools
+
+Hen she aT F ea ar @, fect wogfesttat & carat ah yeas 8 OF
+============================================================
+PAGE 230 of 785
+============================================================
+esearch Methodology & Biostatistics
+
+fairey a
+
+Seri e & Place Reviser/Translator/Reviser of
+commentary
+
+s
+
+Library Acc. No.
+
+Publication Details
+
+hee Publisher
+============================================================
+PAGE 231 of 785
+============================================================
+eval Research Types Pay
+Brief Cataloguing Fields:
+
+ree [tee
+SS eek
+
+Descriptive Cataloguing Fields:
+Descriptive Catalogue
+
+As the name suggests, this type of cataloguing gives elaborative description of the
+manuscript.
+
+This consists of three subparts: (a) Physical Description, (b) Catalogue
+Description, and (c) Publication.
+
+Physical Description |
+
+No. of Folios
+
+17. | Missing Folios
+
+No. of Syllables (aksaras)
+
+No. of lines in a page
+
+| No. of letters in a line
+============================================================
+PAGE 232 of 785
+============================================================
+Research Methodology & Biostatistics 209
+
+Data mining techniques help literary researchers analyze vast volumes of textual
+data, identify patterns, search for concepts, and establish connections between different
+pieces of literature. These techniques can be applied for various purposes, such as
+identifying emerging themes, tracing the development of particular ideas, or even
+determining authorship.
+
+mining involves extracting meaningful information from unstructured textual
+It enables researchers to identify patterns, trends, and relationshipsin large
+of text.
+
+ication: In literary research, text mining can be used to find recurring themes,
+ct shifts in vocabulary or style, and analyze how certain concepts evolve over
+a Various texts.
+
+Processing (NLP)
+
+human language.
+: NLP can be used to:
+============================================================
+PAGE 233 of 785
+============================================================
+208 Research Types Part 3
+2. Criticism (Textual Criticism):
+© Definition: A scholarly method used to evaluate and analyze the variation,
+
+found during collation. Textual criticism determines the causes of these
+discrepancies and seeks to establish which readings are closer to the origina],
+
+© Purpose: It helps in making informed decisions about the authenticity of
+various readings and identifying potential errors introduced over time.
+
+3. Emendation:
+
+© Definition: The process of correcting errors or restoring corrupted text
+within a manuscript. Editors use context, knowledge of language, and
+comparisons with other texts to suggest what the original wording might
+have been.
+
+© Purpose: Emendation ensures that sections of the text, which may have been
+damaged or altered, are brought closer to their original meaning and form.
+
+4. Recension:
+
+© Definition: Recension is the process of compiling a final, coherent version of
+the text after collation, criticism, and emendation. It involves synthesizing
+the results of these steps to create a reliable version of the manuscript.
+
+© Purpose: The goal of recension is to produce a standardized edition of the
+_ text that faithfully reflects the original while resolving variations.
+
+is Criticus:
+nition: A set of annotations and notes included in a critical edition of a
+ns.
+he apparatus criticus provides transparency regarding ‘he
+
+allows readers to see the rationale behind the changes
+nt versions of the text that were considered.
+
+; with collation, where various versions @°
+criticism is then applied to evaluate these
+iable, Next, editors make necess2!
+ext has been analyzed and correcte4.
+y, an apparatus criticus is included
+the decisions and corrections ™ ade
+============================================================
+PAGE 234 of 785
+============================================================
+Methodology & Biostatistics a
+i iranseription of texts. In ancient times, when Ayurveda texts were copied by hand,
+
+jes could arise due to human error, such as misinterpretation, omission, or
+ent of words. These errors often occurred because many scribes lacked ein
+Jedge of. ‘Ayurveda or the specific terminology used. Over time, these mistakes became
+added in later copies of the texts, leading to variations and discrepancies in different
+ipts. Literary research, through comparative analysis of various versions of these
+; to identify and correct these errors to restore the original content and ensure the
++y of classical Ayurveda knowledge.
+
+e several types of scribal errors, commonly found in ancient manuscripts:
+
+ission: The scribe accidentally skips a word, phrase, or line, often due to similar
+| patterns or distractions.
+
+ddition: Extra words or phrases are unintentionally inserted, either by copying
+ginal notes or through overcorrection.
+
+sposition: Words or letters are reversed or written out of order, distorting the
+
+ar spelling or pronunciation.
+graphy: The scribe repeats a letter, word, or phrase unnecessarily, usually
+similar sections are nearby.
+
+an alter the interpretation of important texts, and literary research aims to
+ugh careful comparison and critical analysis.
+
+manuscripts, especially ancient or historical texts, is a critical process
+ting and preserving the most accurate version of the original text. Over
+‘suffer from transcription errors, damage, or deliberate alterations,
+s necessary. Editors follow a systematic approach, utilizing specific
+remains as close as possible to its authentic form.
+
+Editing
+
+ion: The process of comparing different versions or copies of a
+pt to identify te tual variations and discrepancies.
+
+on helps determine which version of the text is likely to be
+e differences between manuscripts. This is the
+er editorial decisions can be made.
+============================================================
+PAGE 235 of 785
+============================================================
+ae Research Types Pan
+An example of internal evidence in an Ayurveda manuscript might be the recy,,;
+
+mention of specific herbs in treatments for similar conditions across different Sectig
+hinting at their central role in the author's therapeutic philosophy. Similarly, variations oe
+description of a disease, such as different classifications or symptoms, could ae :
+evolving medical understanding or adaptations to local conditions. “ae
+
+An example of internal evidence in an Ayurveda manuscript might be the ree
+mention of specific herbs in treatments for similar conditions across different Sections
+hinting at their central role in the author's therapeutic philosophy. Similarly, Variations in the
+description of a disease, such as different classifications or symptoms, could indi
+evolving medical understanding or adaptations to local conditions.
+
+Urrin
+
+Cate
+
+2. External Evidence Search
+
+External evidence in the context of Ayurveda texts involves examining factors
+outside the text itself, such as the historical period in which the manuscript was written, the
+author's background, and the prevailing medical, philosophical, or cultural influences of th
+time. Understanding the biographical details of an author, such as whether they were ,
+practicing physician or a scholar at a royal court, can offer key insights into the influences
+that shaped their work.
+
+For example, if a particular manuscript was composed during a time of significant
+medical debate or innovation, such as the period of compilation of the Samhita classical
+Ayurveda texts, external evidence might explain why certain treatments or concepts were
+emphasized. Similarly, by looking at historical records of invasions or trade routes,
+researchers might understand how certain foreign medicinal practices or ingredients were
+integrated into Ayurveda.
+
+Tn another instance, letters, commentaries, or correspondences by contemporaly
+lars or disciples can provide insight into how a particular Ayurveda text w was receiv ed,
+
+External Evidence
+
+Historical records showing the
+_| introduction of foreign herbs
+through trade routes.
+============================================================
+PAGE 236 of 785
+============================================================
+h Methodology & Biostatistics 211
+. libraries to find relevant works by searching for particular terms or combinations of
+terms.
+7, Citation Tracking
+
++ It involves following citations in scholarly works to trace the development of ideas
+and the interconnections between different texts,
+
+- Application: This method helps identify foundational works and how they have
+influenced subsequent research. It also reveals how new concepts emerge from
+existing literature.
+
+3, Database Searching (External)
+
++ Application: Researchers use specialized databases like Google Scholar, or Project
+MUSE to access literary works, critical analyses, and research articles. Advanced
+search features like Boolean operators (AND, OR, NOT) help narrow or expand
+
+_ searchresults.
+
+4, Conceptual Exploration (Internal)
+_« Application: By analyzing the body of existing literature, researchers can search for
+
+new concepts that might not be explicitly stated. This includes identifying implicit
+ideas through close reading, thematic mapping, or deep textual analysis.
+
+ig for Internal and External Evidence in Ayurveda Texts
+
+dence Search
+
+e of Ayurveda manuscripts, internal evidence refers to the clues and
+nd within the text itself. By closely analyzing the structure, language, usage
+descriptions of treatments, and recurring philosophical or medical
+chers can deduce the author's intent, their understanding of health and
+orldview that informed their writings. 3
+mguage and terminology are crucial in Ayurveda texts, as the precise
+like dosha, prakriti, or agni offers insight into how the author
+and treatment. Patterns in the descriptions of therapies or herbal
+-egional variations in practice or innovations in medical theory.
+ation of chapters or sections of a manuscript could provide insight
+
+ruc transmitted, reflecting shifts in priorities over time,
+============================================================
+PAGE 237 of 785
+============================================================
+210 Research Typeg Pans
+© Create keyword summaries from large datasets for efficient searching
+
+3. Topic Modeling
+* Topic modeling is a statistical method that helps uncover the hidden thematj
+
+structures within a collection of texts.
++ Application: In literary research, this technique can help:
+© Discover underlying themes across multiple works or within a single Conus
+
+© Track the popularity of certain topics over time (€.g., how the Concept of
+"dosha" is treated across centuries of literature).
+
+Table: Topic Modeling Example
+
+Identified - Identified Identified
+
+Work Topic 1 Topic 2 Topic 3
+ae Medicine Lifestyle Pancakarma
+nae ihans Symptoms Therapeutics
+
+4. Authorship Attribution
+¢ This involves using computational methods (stylometry, lexical analysis) to
+determine the authorship ofa work based on linguistic patterns.
+- Application: Useful for attributing anonymous or disputed texts to particular
+authors.
+5. Pattern Recognition and Sentiment Analysis
+
++ Itinvolves identifying recurring ideas, themes, or linguistic patterns in texts. It hel
+to recognize stylistic features or common elements across different authors of
+periods.
+
+¢ Sentiment Analysis: A subset of text mining used to determine the sentimet!
+(positive, negative, neutral) conveyed in a text. This is particularly useful whe!
+analyzing public or reader reactions to a work or understanding the emotion
+undertones in a body of literature.
+
+Searching Methods for New Literature and Concepts
+1. Keyword Search
+
+It involves searching for literature using specific keywords or phrases ("
+elevant to the research topic.
+
+ication: Researchers can use search engines, academic databases, of dig
+tl!
+
+at aft
+============================================================
+PAGE 238 of 785
+============================================================
+essential in research as they are used to collect, analyze, and interpret data
+bly. The role of these tools i is to streamline data collection, maintain
+
+Surveys and questionnaires are used to gather data directly from
+covering their opinions, behaviors, or demographic
+============================================================
+PAGE 239 of 785
+============================================================
+214 Research Types Part3
+
+faedou acd 81 ureters are serene (NLP) aoa sraereorsit Ht ears eH, fersat A sreaTsi a,
+frdant sea ait ares aart Premed F cere 2, sass eft sister picat A fas fava ag
+Ja aA Hi eg wach 21 Sach & farsa J deeper or Prafee fepe ST HAT VI aes gy
+agin Sin, afte Serta aia Saft Patra seit eneca ot ats sie fara & ferwre ar ara 3
+
+aera Betz
+For detailed understanding of Literary Research and particularly Manuscriptology, yo,
+can read the author's independent work with the title “Handbook of Manuscriptology”
+
+- +20 Doe-
+============================================================
+PAGE 240 of 785
+============================================================
+213
+
+Cultural influences like the
+prominence of certain Vedic rituals
+or philosophies during the time of
+writing.
+
+Structural changes between different
+sections of the manuscript, such as
+new disease classifications.
+
+1g the Development ofa Body of Ayurveda Knowledge
+
+_ By combining both internal and external evidence, researchers can trace how
+specific concepts within Ayurveda, such as tridosha theory or pancha karma treatments,
+| over time. This process involves examining how key ideas were formulated,
+2d, and adapted by different authors and across different periods.
+
+‘or example, the concept of agni can be traced from its early mentions in the
+é amhita to later elaborations in works like the Ashtangahridaya, where the
+
+ing and treatment of agni imbalances became more detailed. By examining
+al evidence, such as how agni is described, alongside external evidence
+al or regional medical practices), one can observe how these concepts were
+
+oe
+
+Key Foundational Texts: Begin by locating the major Ayurveda
+that laid the foundation for particular concepts, such as Carakasamhita,
+
+ations and Commentaries: Examine how these foundational texts have
+ed, commented on, and built upon in later works. Commentaries by
+‘akrapanidatta or later regional adaptations offer valuable insights.
+
+tion and Interpretation: Identify how certain concepts were
+d, or newly interpreted over time. For instance, the evolution of
+in Sushrutasamhita could be compared with later surgical
+atexts from different regions.
+
+helps in understanding the progression of Ayurveda knowledge
+into how socio-political, environmental, and cultural changes
+
+d application of medical principles in ancient India.
+
+at at fast a fardor ae, tet warn,
+ee
+, Becta i acer, Sit STATISTI & fants HT

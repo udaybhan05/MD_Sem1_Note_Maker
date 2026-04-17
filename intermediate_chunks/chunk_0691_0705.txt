@@ -1,0 +1,719 @@
+# CHUNK 47/53 — Pages 691 to 705
+
+============================================================
+PAGE 691 of 785
+============================================================
+jostatistics ee i 667
+Research Methodology sy Bieets d Insurance Claims: Databases store and Manage bill
+- Medical Billing a” ? ent processing details, stream; "8
+information, insurance claims, and paym he nS the
+information,
+
+i i healthcare facilities.
+ee es agement for Medical Supplies: Databases track the
+nventory
+
+ical lies, equipment, and medications, ensuring that stocks are re
+ated acer and thatinventory is accurately maintained.
+whe
+
+Usage of
+
+Advantages of Database Software in Medical Practice
+
+Data Centralization: All patient data, medical records, and admini stratiy
+information are centralized, making it easier for healthcare providers to access ang
+manage critical information.
+
+Data Security: Database software is equipped with strong encryption and Access
+control, ensuring that sensitive patient information is protected against breaches
+Data Integrity and Accuracy: By enforcing rules and constraints, databases eng, ire
+that the data remains accurate, consistent, and reliable, which is essential in Medical
+records management.
+
+Scalability: As medical facilities grow, databases can handle increasing volumes of
+data without performance degradation, making them ideal for long-term patient datz
+storage and medical research.
+
+Automation: Routine tasks such as generating reports, updating patient records, and
+sending reminders for appointments can be automated, reducing manual work.
+
+Challenges in Using Database Software in Medical Practice
+
+Implementation Costs: Setting up a database system, especially for large healthcare
+organizations, can be expensive due to the infrastructure and licensing requirements.
+Data Migration: Transitioning from paper-based records or older systems to a
+digital database can be time-consuming and may require specialized expertise.
+Training Required: Medical professionals and administrative staff may need to
+undergo training to use database software effectively, particularly for querying and
+maintaining records.
+
+Maintenance: Databases require regular updates and maintenance to ensure they
+remain secure and functional, This includes managing backup schedules, applyitg
+software patches, and updating hardware,
+
+Best Practices for Using Database Software in Medical Practice
+
+Ensuring Data Security
+
+Regular Backups
+
+Keeping Software Updated
+Providing Staff Training
+
+Data Consistency and Validation
+
+re Trends in Database Software for Medical Use
+
+Cloud-Based Databases
+============================================================
+PAGE 692 of 785
+============================================================
+Ad a
+vancements in the field of research in AYUSH and Safety Aspects
+
+Feature
+
+aa Description
+User Access Control ics access to sensitive medical data, ensuring only
+orized users can view or modify the database.
+
+Automatically updates records, such as medical histories, based
+[on new patient data inputs.
+
+li
+
+Automated Data
+Updates
+
+=
+Data Security Ensures that sensitive medical information is encrypted and
+protected from unauthorized access.
+
+Handles increasing amounts of data, making it suitable for
+expanding medical practices or research databases.
+
+Ensures accuracy and consistency of data throughout the
+database, preventing duplicate or conflicting records.
+
+Data Integrity
+
+ms
+
+Common Database Software Used in Medical Field
+
+[ Software a Description |
+
+A widely-used open-source relational database management
+MySQL || system (RDBMS), commonly used in medical research and
+patient records.
+
+An efficient database platform commonly used by hospitals for ||
+
+Microsoft SQL Server |, anaging patient records and administrative data.
+Known for its high scalability and security, Oracle is used in ||
+Oracle Database larger healthcare institutions for managing extensive datasets. _||
+
+A simpler database management system that is often used in
+smaller clinics or for non-complex databases.
+
+Microsoft Access
+
+Use Cases of Database Software in Medical Practice
+
+. Electronic Health Records (EHRs); Database software is used to store, organize,
+and retrieve patient records, including medical history, prescriptions, allergies, and
+lab results. EHRs help healthcare providers access complete patient information
+quickly.
+
+. Medical Research Databases: Databases are used to collect and analyze data from
+clinical trials, patient studies, and research projects, They allow researchers to track
+patient outcomes, hee i wena Teports.
+
+. Appointment Schedu ng CH ase software helps manage i
+Prnciienens) ensuring that patient schedules and medical Eanesl Sia ere
+efficiently coordinated. a ,
+============================================================
+PAGE 693 of 785
+============================================================
+Research Methodology & Biostatistics : ve 671
+E-mail (Electronic Mail) is a method of exchanging digital messages over the
+
+internet between users. It is one of the earliest forms of internet communication ‘ang
+continues to be widely used for both personal and professional communication.
+
+Opearing Method : ; ;
+E-mail operates by transmitting messages between users' devices via mail servers, It
+
+involves sending a message from the sender's e-mail client (like Gmail or Outlook) to a mail
+server, which then routes the message to the recipient's server and inbox.
+Key Features of E-mail
++ Sender and Receiver: Each message requires a sender's and recipient's e-mail
+address.
++ Subject Line: A brief description of the e-mail's content.
++ Body: The main content of the e-mail, which can include text, images, or
+attachments.
+- Attachments: Files such as documents, images, or PDFs can be attached to an e-
+mail.
+- CC/BCC: These options allow copies of the message to be sent to additional
+recipients (CC), or secretly (BCC).
+E-mail Service Providers
+Popular e-mail service providers like Gmail and Yahoo Mail offer comprehensive solutions
+for personal and professional use. Both services provide secure communication, large
+storage capacities, and various features that support productivity.
+- Gmail: Offers 15 GB of free storage, spam filtering, two-factor authentication, and
+integration with Google services like Drive and Calendar.
+- Yahoo Mail: Provides 1 TB of storage, customizable interface themes, and powerful
+search capabilities for large inboxes.
+Applications of E-mail
+- Personal Communication: E-mail is frequently used for keeping in touch with
+family and friends.
+- Professional Use: E-mail is essential for workplace communication, business
+correspondence, and document sharing.
++ Marketing: E-mail marketing allows businesses to send promotional messages to
+large numbers of customers.
+============================================================
+PAGE 694 of 785
+============================================================
+670 Advancem i i i
+
+A : . , ements in the field of research in AYUSH and Safety Aspects
+epide! tudi ae
+
+making epidemiological studies and clinical trials more feasible.
+
+; a ee itine one Online Surveys: Internet-based surveys can gather patient
+eedback and clinical trial data quickly.
+
+Electronic Health Records (EHRs): EHR systems integrated with internet
+
+technologies store patient data securely, allowing for research into disease trends,
+treatment outcomes, and public health.
+
+4, Data Analysis and Biostatistics Tools
+
+The internet provides access to advanced statistical software and cloud computing platforms
+that aid in complex data analysis for medical research.
+
+Cloud-based Statistical Tools: Platforms like RStudio Cloud and JASP offer
+researchers the ability to run biostatistical analyses without local software
+installation.
+
+Machine Learning & Big Data Analytics: The integration of machine learning
+
+tools, such as Python and TensorFlow, with online databases enables predictive
+modeling and pattern recognition in medical research.
+5. Teleconferencing and E-Learning
+
+The intemet enables medical professionals to stay updated with the latest research and
+methodologies through webinars, virtual conferences, and online training.
+6. Clinical Trial Recruitment and Monitoring
+
+The internet plays a key role in clinical trial management, from recruitment of p:
+
+real-time monitoring of trial outcomes.
+
+7. Challenges of Using the Internet in Medical Research
+
+While the internet offers numerous benefits, there are challenges in its application for
+edical research and biostatistics, particularly concerning data privacy and accuracy.
+
+articipants to
+
+[Challenge | Mitigation Strategies |
+| Data Security 1 of encrypted databases, secure networks, and access |
+control.
+
+| Data Accuracy E Relying on peer-reviewed sources and validated datasets.
+
+The internet is an indispensable tool in medical research and biostatistics, offering
+applications that streamline data collection, analysis, collaboration, and education. As
+technology continues to evolve, its role in healthcare research will expand, providing
+innovative solutions to improve patient care and medical discoveries.
+============================================================
+PAGE 695 of 785
+============================================================
+Research Methodology & Biostatistics 669
+Key Features of the Internet
+
+* Global Connectivity
+
+* Information Sharing
+
++ Communication
+
++ Multimedia Access
+
++ Services and Applications
+
+Applications of the Internet
+
+The internet plays a crucial role in numerous sectors, including healthcare, education,
+business, and entertainment. Some of its key applications are:
+
+1. Communication and Collaboration
+
++ Email: One ofthe earliest and most commonly used forms of online coramun ication,
+
+* Instant Messaging and Video Conferencing: Platforms like Zoom, Microsoft
+Teams, and WhatsApp allow real-time conversations and virtual meetings, which are
+especially valuable for remote collaboration.
+
+2. Access to Information and Research
++ Search Engines: Tools like Google and Bing help users find information on any
+topic by indexing vast amounts of web content.
++ Online Databases and Digital Libraries: Researchers and professionals use
+platforms like PubMed, JSTOR, and Google Scholar to access academic papers,
+research articles, and other scholarly resources.
+3. Education and E-Learning
+Internet and Its Applications in Medical Research and Biostatistics
+
+The internet has transformed the field of medical research and biostatistics by
+providing a platform for easy access to information, data sharing, collaboration, and
+advanced statistical analysis. This section provides an overview of its key applications and
+benefits for medical professionals.
+1. Access to Medical Literature
+The internet offers medical professionals and researchers immediate access to vast databases
+of peer-reviewed journals, articles, and studies.
+
+* Key Resources:PubMed, Google Scholar, Cochrane Library
+
+2. Collaboration and Data Sharing
+The internet enables global collaboration among healthcare researchers, providing 4
+platform for sharing research data and insights in real time.
+
+* Cloud-based platforms: Researchers can use cloud services like Google Drive or
+Dropbox to share data and collaborate on documents,
+
+* Collaborative Tools: Platforms like Google Docs and Microsoft Teams allow
+simultaneous editing and real-time communication among teams.
+
+3. Data Collection and Patient Registries
+Internet-based patient registries and online surveys enable the collection of large datasets,
+
+4
+============================================================
+PAGE 696 of 785
+============================================================
+Advancements in the fi
+ield of research in AYUSH and Safety Aspects
+monly Used Shortcuts in Word and Excel
+
+Copy selected text or data
+
+v_| Paste copied text or data
+
+| Cut selected text or data
+Z | Undo the last action
+
+| Save the current document or file
+
+| Open the print dialog box
+============================================================
+PAGE 697 of 785
+============================================================
+ae |
+
+Research Methodology & Biostatistics : ; .
+information, ensuring that healthcare providers make informed decisions baseg a
+‘ “Con
+
+the most current knowledge.
+Benefits of Web Browsing for Biostatistics and Medical Research
++ Immediate Access: Web browsers provide instant access to critical resources ang
+tools, saving time and effort in the research process.
+Enhanced Collaboration: Through shared platforms and real-time editing tte
+web browsing facilitates collaboration on global research projects, te dia
+
+geographical barriers.
+Advanced Search Features: Web browsers offer tools like advanced search Options
+
+and filtering systems, helping researchers find precise information, datasets or
+
+studies relevant to their work.
++ Interactive Tools and E-learning: Researchers can access online tutorials, courses
+
+and webinars on advanced biostatistical methods, improving their skills whije
+staying updated on current trends.
+Security Considerations in Web Browsing
+While web browsing offers numerous benefits, it's important to be cautious regarding
+security and privacy, especially in fields like healthcare. Sensitive patient data and research
+information must be protected through secure browsing practices, such as:
+- Using secure websites (HTTPS encryption)
+- Avoiding untrusted websites that may contain malware
+- Utilizing VPNs (Virtual Private Networks) when accessing sensitive information
+Thus, Web browsing is a powerful tool that enhances the ability of medical
+professionals to conduct research and biostatistical analyses. Its role in providing access to
+vast resources, improving collaboration, and enabling real-time data analysis makes it
+indispensable in modern healthcare and research. ;
+Fafercar aa F ceatetsit & Pato sit seer ch fee word processing 3TH, FA Microsoft
+Word ik Google Docs, Heid FEAT 1 A StH Tht Reais, Be oa sik fifsea Ba cares
+al ade sik qerafeud aie a dan He A Gees eld S! Sq text editing, templates, 3X spell
+check Saft gfaent cenasi wl Tara Hl Brisa sect 1 Sat THR, Excel 3X Google Sheets a
+spreadsheets faftrcar atiemgt & weer, aa aftoret 3 fagetgr afte fafaacer sagt at ase #
+Age Ufa Bd 1 MySQL 3ik Microsoft SQL Server 4a database software 33 dar %
+fafticar fated ar wea aa &, fred qerrsit af after gromfta afte alata vga ahaa a @
+Excel a R 1 34M a graphs ar fram aon gle Ser sy ew wT a veGa BE A aera HATE
+Internet fafescen a1qaUM4 sik biostatistics % AF medical databases 1 Vea, AEA ak zat
+farce 4 aecaqet afer frat 21 Gmail sit Yahoo 4a email platforms aea use
+SATA Ara HH aH BET ara ea | Web browsing we vat, Biers sre ai TET
+Th Ua Hr eT z, it Pefeacer seqeiera a Saas site areas ga BY aGTAT SAT a
+============================================================
+PAGE 698 of 785
+============================================================
+- a
+
+672 ;
+Advancements in the field of research in AYUSH and Safety Aspects
+
+Web browsin
+Chrome, Mozilla ic oe a ee pot wate i hae wap browsers (€.8 Par.
+vjeb. Web browsers allow users to BOY and Tetrieve information from the Worl ide
+pased applications through ea; websites, access online content, and uilize Wee
+
+poth personal and professional sure eae thy (abe 8 a ice Z
+
+General Importance of Web Hivwaing aa a
+
+Web browsing plays a crucial role in modern information retrieval, communication,
+and learning. By simply typing keywords into search engines like Google, users can access
+wasnt nources On any subject, from scientific research to statistical methods. The ease and
+speed with which web browsers connect individuals to global knowledge have made them
+indispensable tools for professionals in healthcare, education, and beyond.
+
+- Access to Knowledge: With billions of web pages indexed, web browsing provides
+access to virtually unlimited information, including academic journals, blogs, news,
+and educational resources.
+
+. Convenience and Speed: Browsers allow for rapid information retrieval, offering
+
+_ results in a matter of seconds, significantly speeding up research and analysis
+__ processes.
+
+. Interactivity: Modern browsers support multimedia elements such as videos,
+animations, and interactive platforms, enabling a richer learning and research
+experience.
+
+Applications of Web Browsing in Medical Research and Biostatistics
+1. Access to Medical Databases Web browsers serve as gateways to specialized
+
+databases such as PubMed, Cochrane Library, and Google Scholar, which house
+
+millions of peer-reviewed research articles, clinical studies, and reviews. Medical
+professionals use these resources for conducting literature reviews, finding
+evidence-based research, and analyzing clinical outcomes.
+
+2. Biostatistical Tools and Online Software With web browsers, researchers can
+access cloud-based platforms for biostatistics, which allow them to perform
+statistical analysis without ins ig software locally. These platforms offer tools for
+conducting hypothesis tests, Te analysis, and other statistical operations
+essential for medical research. i
+
+3. Collaborative Research Mod
+teams spread across differen
+Google Does, and Microso:
+real-time on documents, datas
+and data sharing among rese
+
+4. Weed to Wiese on i cal professionals rely on
+web browsing toc
+we'Sings, Websites like WHO, CDC, andspecializ yc.
+
+browsing enables the use of tools like
+multiple users to work together in
+============================================================
+PAGE 699 of 785
+============================================================
+ic steps involved in the data mining process.
+rmatics applies to both modern medicine and Ayuryeq,
+ibe d, DHARA, and the AY USH Research Portal,
+
+analysis in making predictions, identifying pattems,
+s bridges traditional knowledge with
+
+Introduction
+
+Bioinformatics is an interdisciplinary field that combines computer science,
+statistics, mathematics, and biology to analyze large datasets. It enables researchers i
+extract patterns and insights, advancing both contemporary medicine and — _
+today's research, bioinformatics is indispensable for handling massive datasets —
+genomic sequences, protein structures, and clinical trial data. This provides researcher ; snd
+powerful tools to gain deeper insights into biological processes, disease mechanisms,
+potential therapies.
+
+ie: ‘cg holds
+In the context of traditional medicine, particularly Ayurveda, bioinformats’ ”
+
+ize
+immense potential. Ayurveda, the ancient Indian system of medicine, offers ne a
+treatment based on an individual's Prakriti, The integration of bioinformatics with ie
+allows researchers to analyze genetic and molecular data to better understand the entific
+principles of Ayurveda treatments, Additionally, it provides a platform to S* 1
+
+r? ona arch
+validate traditional knowledge, making Ayurveda more accessible to modern res¢
+healthcare systems,
+============================================================
+PAGE 700 of 785
+============================================================
+on Fil ; Advancements j
+- e Extensions for ents in the field of research in AYUSH and Safety Aspects
+
+Processing File al
+
+: oes Description
+= — Ocument (current version)
+—— ae Text Libre Office Writer, Open Office
+——— = rmat Various word processors
+aa | Plain text file Notepad, WordPad, and others
+=| eeeable Document Format (non-editable) || Adobe Acrobat, Microsoft Word
+
+[ Associated Software
+
+Microsoft Word
+
+Microsoft Word
+
+_ Description
+============================================================
+PAGE 701 of 785
+============================================================
+Research Methodolo
+
+Ctrl + Shift + +
+
+gy & Biostatistics
+Function
+
+Insert a new row or column
+
+Delete: the selected row or column
+
+Edit the active cell's content
+Toggle between showing formulas and values
+
+Common Excel Formulae for Researchers
+
+Researchers often use Excel for data analysis, statistical computations, and organizin
+
+large datasets. Below are some essential Excel formulas tailored for researchers. :
+
+(Sere | Fanetion || Example
+Adds up values in the specified
+
+range, useful for aggregating data
+
+such as total observations or =SUM(A2:A 100)
+measurements
+
+| Calculates the average, helping ||
+| =AVERAGE(r | pea =
+GE(r ange) determine mean values in data 4 [ ~AVERAGE(B2:B1 00)
+same ie 4l|"@aiculates the median, a critical MEDIAN(C
+[ = 2:C100)
+
+| Measure in statistical analysis
+=STDEV.P(D2:D100)
+
+| =SUM(range)
+
+| Calculates the population
+: standard | deviation, useful for
+determining data dispersion
+
+Calculates the sample standard
+deviation, applicable when
+analyzing sample data
+
+'=STDEV.S(D2:D100)
+
+=COUNT(F2:F100)
+
+=COUNTA(G2:G100)
+
+=FREQUENCY (J2:!10%
+{0, 50, 100})
+============================================================
+PAGE 702 of 785
+============================================================
+[
+
+680 Advancements in the field of research in AYUSH and Safety Aspects
+this practice by identifying genetic markers associated with different Prakriti types. This can
+help researchers develop personalized Ayurveda treatment plans based on a person 's genetic
+profile, lifestyle, and environmental factors.
+
+in Biology and Ayuryeda
+
+Computational Rolein Contemporary Biology
+
+In modern biology, computers are indispensable for processing and analyzing large
+datasets. From genomic sequencing to protein structure modeling, computers enable
+researchers to work with vast amounts of data quickly and efficiently.
+
+Data Mining in Contemporary Research
+
+Data mining is a critical technique used in bioinformatics to uncover hidden patterns
+in large datasets. It involves extracting useful information from vast amounts of raw data,
+which can be especially helpful in medical research. Data mining can identify trends,
+correlations, and relationships between different variables, leading to new discoveries. For
+example, it can be used to analyze patient data from clinical trials, uncovering new insights
+into disease progression or treatment efficacy.
+pplications in Ayurveda
+Ayurveda has a rich body of knowledge documented over thousands of years in texts
+e the Carakasamhita and Sushrutasamhita. Compiling and reviewing this information
+‘for esearch purposes can be a daunting task. However, data mining techniques can help
+extract relevant information from these texts in a fraction of the time it would take to do so
+manually.
+
+Platforms like e-samhita, and the Traditional Knowledge Digital Library
+(TKDL) have digitized a vast amount of Ayurveda knowledge, making it accessible to
+researchers and practitioners. By using data mining, researchers can quickly search for
+specific information, suchas the properties ofa particular herb or the treatment protocol fora
+specific disease.
+
+Use of Data Mining in Ayurveda
+
+Data mining can also be used to study the relationships between different Prakriti
+types and lifestyle diseases. For example, large datasets of patient records can be mined to
+uncover patterns linking specific Prakriti types with conditions like diabetes, hypertension,
+or cardiovascular diseases.
+
+archerenieae sort Par, Biter, afm site safes a stgare a ta Set a
+favaaut gar 2, fred aeghre fafercar ok sryag H Heceryel srerfserat wre eet 81 ae sft,
+Wasiftrea sit cafkara Patera seh srfeer wise asi Hl AAS A aera 2, sel Ser rshin sik
+Tata chin Set aatics oat er 1 orraae A, Tren gHICAfeaA sia Ser ail weple wewre ar ferger TT
+BU anata aa Br Aare STITH MATA LAT 8 AE MATE Uae Perfecen wl sry ftes cael
+============================================================
+PAGE 703 of 785
+============================================================
+Research Methodology & Biostatistics 679
+4. Personalized Medicine eae ;
+Personalized medicine aims to tailor treatments to individual patients based on their
+
+genetic, environmental, and lifestyle factors. Bioinformatics is essential for personalize
+medicine because it helps analyze genetic data to determine how a person might respond toa
+particular treatment. For example, pharmacogenomics studies show how Senetic variations
+affect an individual's response to drugs, allowing for more effective and personalize
+
+treatments.
+
+In Ayurveda, bioinformatics has begun to unlock the molecular basis of ancient
+medical practices by applying the same computational tools. By integrating bioinformatics
+with Ayurveda, researchers can analyze genetic and molecular data to better understand hoy
+Ayurveda treatments work, validating traditional knowledge and potentially uncovering
+new therapeutic approaches.
+1. Data Analysis in Ayurveda
+
+A key principle in Ayurveda is the concept of Prakriti, the unique constitutional
+makeup of an individual, which has significant implications for personalized treatment.
+Recent studies suggest a correlation between Prakriti and an individual's genetic makeup.
+Using bioinformatics, researchers can analyze genetic data to understand how Prakriti types
+influence susceptibility to diseases, responses to treatments, and overall health outcomes.
+
+2. Proteomics and Ayurveda Formulations
+
+Ayurveda uses numerous herbs and plant-based formulations in treating various
+ailments. Each herb contains multiple bioactive compounds that interact with the body at the
+molecular level. Bioinformatics can analyze these interactions, helping researchers identity
+the therapeutic targets of Ayurveda herbs. This can lead to the scientific validation of
+Ayurveda formulations, improving their integration into modern medicine and potentially
+discovering new uses for traditional remedies.
+
+3. Systems Biology and Ayurveda
+
+Ayurveda is a holistic system of medicine that views the body as a whol’
+emphasizing balance between the mind, body, and environment. In this sense, Ayurveda
+aligns with the principles of systems biology, Bioinformatics tools can help model the effee's
+of Ayurveda polyherbal formulations on the entire biological system, revealing how multiple
+drugs interact to restore balance and promote health, These models can help reseatche"
+optimize Ayurveda treatments for modern applications, ensuring their efficacy and safety:
+
+4. Personalized Medicine in Ayurveda
+
+i Ayurveda his long practiced a form of personalized medicine, with treatments
+tailored to an individual's Prakriti. Bioinformatics can provide a modem scientific bas! for
+============================================================
+PAGE 704 of 785
+============================================================
+Advancements in the field of research in AYUSH and Safety Aspec ‘
+ng and machine learning, researchers can analyze the vas
+ploring relationships between Prakriti types and diseases,
+
+y using tools like data mini
+
+jowledge base of Ayurveda, ex
+
+even develop new person
+
+§ te alized therapeutic approaches based on Ayurveda. This
+integration of bioinformatics with Ayurveda opens new avenues for research, bridging the
+d modern science,
+
+gap between ancient Wisdom an
+
+by aligning sequences, detecting mutati
+
+ons, identifying genetic variations, and
+understanding how these Variations relate to diseases or traits.
+
+2. Proteomics and Drug Discovery
+
+Proteomics is the large-scale study of proteins, which are essential molecules
+tesponsible for most cellular functions. In bioinformatics, Studying these proteins helps
+scientists understand diseases and develop new drugs. Bioinformatics tools help researchers
+analyze protein sequences, structures, and interactions. This information is crucial in drug
+discovery, as proteins are often the targets for drugs. By understanding how proteins interact
+with different compounds, researchers can develop new medications or optimize existing
+ones for better efficacy and fewer side effects,
+
+3.Systems Biology
+
+i is an i isciplinary field that studies the interactions between
+Systems biology is an interdisciplinary :
+Various can Bs biological system, such as genes, oe le oe
+Bioinformatics plays a crucial role in a ii ce Y be i oh Si ee bode! tse
+i i ffects of changes 1 |
+Ee itions eds pee ch, particularly useful in understanding pesinies diseases like
+aa tie ee and proteins are involved in disease progression,
+» Where multiple
+============================================================
+PAGE 705 of 785
+============================================================
+Research Methodology & Biostatistics 683
+Pubmed:
+
+PubMed is a free search engine accessing primarily the MEDLINE database of
+references and abstracts on life sciences and biomedical topics. The United States Nationa]
+Library of Medicine (NLM) at the National Institutes of | lealth maintain the database as part
+of the Entrez system of information retrieval. It was established in the early 1990s and has
+since become the world's largest bibliographic database of biomedical literature, Containing
+more than 32 million citations and abstracts of articles, books, and conference papers in the
+fields of medicine, nursing, dentistry, veterinary medicine, health care systems, ang
+preclinical sciences.
+
+PubMed is freely accessible to the public, making it an indispensable tool fo,
+researchers, scientists, clinicians, and students in the health and medical fields. The database
+is updated daily, ensuring that users have access to the latest research and information
+PubMed articles come from a wide range of sources, including scholarly journals, books.
+and other published works.
+
+NIH) National Library of Medicine
+
+v for Bi logy Infon
+
+PublMed”
+
+Advanced
+
+ee comprises more than 37 niillion citations for biomedical literature from MEDLINE, life science journals, and online books.
+s may include links to full text content from Central and publisher web sites.
+
+Figure No, 3: Pubmed user interface
+
+One of the most useful features of PubMed is its sophisticated search engine, which enables
+users to search for articles based on a variety of criteria, including author, keyword, and
+publication date (figure 4), The search results can be further refined based on a number of
+factors, such as the type of publication or the publication's impact factor. Additionally,
+PubMed provides links to full-text articles when available, making it possible to access the
+complete text ofan article in a matter of seconds.

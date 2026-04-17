@@ -1,0 +1,919 @@
+# CHUNK 10/30 — Pages 136 to 150
+
+============================================================
+PAGE 136 of 447
+============================================================
+1 of Research Met
+
+Scand rear
+TS Class numbe —
+19.Cost 2 Paryay
+20, Sourcerplace of manuscript 3, Vaidhy
+21, Status (purchase/donation) amare
+22. Any other remarks 5, Advic
+Manuseits can be arranged by tte, author or subjectWiSe Adescriptive Y Repo
+
+be prepared by libraries. 1 Ashi
+Descriptive eatalogue contains two sections yr
+1 First section gives general information about manuscript such as author, cond B iisd
+‘manuscript like complete on incomplete. ‘4, Nad
+2 Second section gives content summary of manuscripts First two lines of -
+last few lines of content (sutras) are given for better comparison of two or many man
+the same type Data
+Catalogue of Catalogues- Data
+‘German orientalist Theodor Aufrecht prepared and preserved various catalogues fron, : Data
+various organization alphabetically with names of author & titles that is called catal ship between
+Jogues, which has 3 volumes published in 1891, 1896 and 1903. The:
+CCRAS also prepared & published huge catalogues about Sanskrit Ayurvedic man- fe tinoee ca
+scrips. rise to an ap
+: miningisa
+FRLHT, Bengaluru prepared a multilevel searchable database for manuscripts seach Scaoaies
+and wrotea book about all the nformatnion on manuscripts, eerie
+Importance of Cataloging- 2
+With the help of catalogues or index one can i
+of search all available manuscripts with tet order to fin
+place and status for critical editing of particular texts ais Ge
+Reffering these catalogues gi i om
+pare ig logues gives us ready informantion in and out of India about man Tr
+é ‘Patterns ar
+ganizations for Preservati i : he
+peeinenenty ation & Cataloguing of Manuscripts: etieruc
+National Mission for Manuscripts (NMM) :
+2. National Archives of India (NAI) i
+aires
+sigs ‘National Trust for Art and Culture Heritage (INTACH) 1
+
+i 4. Institute of Asian studies- Chennai specializes i P
+
+| 5. NOUR feet specializesin Tamil manuscript bs ;
+
+ion for Revitalizatic ra as
+‘on of Local Health Tradition (FRLHT) bso
+
+Scanned with CamScanner
+============================================================
+PAGE 137 of 447
+============================================================
+Catalog,
+
+Ue ca,
+
+: Con
+"dition op
+
+content an
+Nuscriptsee
+
+OBUeS from
+Ue of cata.
+
+dic many.
+
+Its search
+
+vith their
+t manu-
+
+pts-
+
+2 Paryaya pada manjari
+3. Vaidhya samhita saarnava
+4, Amarakosha
+
+5. Advice on family plannin;
+
+in Old Tamil Medical Manuscript ete
+
+Un-published Manuscripts. :
+
+1. Ashvinikumar sambita- Chikitsasara
+
+2 Ayurvedagama
+
+3, Madhavachikitsa - Madhava
+
+4, Nadi shastra sanghraha
+
+5, Rasavatara ete
+
+Data Mining Techniques-
+
+Data Mining-
+
+Data mining is an analytical process which finds useful patterns and systematic relation-
+stipbetween variables from large amount of data
+
+‘The development of information technology has generated a large amount of databases
+and huge data in various areas. The research in databases and information technology has given
+fsetoan approach to store and manipulate this precious data for further decision making, Data
+mining isa process of extraction of useful information and patterns from huge data. Itis also called
+asknowledge discovery process, knowledge mining from data, knowledge extraction or data/
+
+pattem analysis.
+Data mining isa logical process that is used to search through large amount of datain
+corderto find useful information.
+
+Goal
+“The goal of the technique is to find patterns that were previously unknown, Once these
+
+pattems are found they can further be used to make certain decisions for development ofbuisnesses.
+And the ultimate goal is to extract information from dataset and transform it into an understand-
+
+able structure for further use.
+Steps-
+Three steps involved in data mining are as-
+1. Exploration
+2.Pattem identification
+
+3. Deployment
+
+Scanned with CamScanner
+============================================================
+PAGE 138 of 447
+============================================================
+134 Basics of Research Methodol
+
+jas cleaned and transformed into anoth
+
+e first step d indepet
+ae “Teaapbaties .- Once the data is explored, 4 Prediction
+
+ion, Identify and choose the pat
+riables, the second step isto form pattern identifica fy a
+make the best predictions
+
+‘Types o
+
+$3. Deployment- Patten are deployed for desired outcome ee
+
+ining Techniques- . 2. Multiv
+
+es Pet ar toes usc or knowegs dover from databa Eaxicotn
+
+: peas 4, Association rule =
+
+‘ iis 6. Sequential patterns _ ae
+
+ee 8. Combinations estaie desigr
+7.Decision ree
+
+“Here a
+
+9, Long term (memory) processing ,
+
+1. Classification- Classification is the most commonly applied data mining technig Types
+which empolysa set ofpre-classifed examples to develop a model that can classify the pop. sits
+tion of records at large rs 2. Mult
+
+This approach frequently applies decision tree or neural network based classification :
+algorithms. This approach frequently applies learning and classifying, irc
+‘Types of classification models- Be ia hes
+1. Classification by Decision tree induction i
+2. Bayesian classification canbe used to
+3. Neural networks humans or con
+4. Support vector machines (SVM) ‘Type:
+5. Classification based on Associations Back
+2. Clustering- Clustering can be sid as identification of similar classes of objects 6.Seq
+using clustering techniques we can further identify dense and Sparse regions in object space an} ‘method for id«
+can discover overall distribution pattem and coreations among data attributes. 7. Des
+Types of Clustering Methods- Support the us
+1. Partioning methods “With
+2. Hierarchical agglomerative (decisive) methods ized or predi
+3. Density based methods
+3 8.Co
+4. Grid based methods Sification
+5. Model based methods
+
+Scanned with CamScanner
+============================================================
+PAGE 139 of 447
+============================================================
+sry Research
+
+"ig 5 Prediction- Regres
++ tering 73: Prediction- Regression analysis cans =
+Patterns garbutesalready known and response (dependent) ayy independent variables ar
+
+ying past events we can make a prediction about i sing Pye
+‘Types of Regression Methods.
+
+1 Linear regression
+
+2. Multivariate Linear Regression
+
+3, Neolinear Ri
+
+ion
+4, Multivariate Neolinear Regression
+A-AssociationRule- Association and correlations usually to find frequentitem set find
+
+ingsamong large data sets, This type of finding helps buisnesse:
+
+‘Here a simple correlation between two or more items are made o identify patterns
+
+‘Types of Association Rule-
+
+1, Multilevel Association rule
+
+2. Multidemensional Assocation Rule
+
+3. Quant
+
+5, Neural Networks- Neural networksisa set of connected input it
+
+; ; output units and each
+connection has a weight present with it pee
+
+Neural networks have a remarkable ability to derive meaning from complicated data and
+can beused to extract patterns and detect the trends that are too complex to be noticed by either
+humans or computer techniques.
+
+Types of neural networks-
+
+Back propagation
+ects. BY 6. Sequential patterns- Often used over long term data. Sequential patterns area usefil
+‘method for identifying trends or regular occurences of similar events
+
+7. Decision Tree- The decision tree can beused either as a part of selection criteria or to
+Support the use and selection of specific data within the overall structure
+“With in the decision tree we start with a simple question that has two or more answers,
+Each answer leads to further question to help classify or identify the data so that it ean be catego-
+Tized or prediction can be made based on each answer. Itis commonly used in medicine.
+8. Combinations- In practice itis very dificult to use these techriquesexchsively, Clas
+Scation and clisering are used in combinations. often we use decision tree to help build and
+identify classification that we can track fora longer period to identify sequences and patems
+
+ie
+
+8 technique
+the popula,
+
+\SSification
+
+ive Association rule
+
+pace and
+
+Scanned with CamScanner
+============================================================
+PAGE 140 of 447
+============================================================
+fsa based On the pr
+
+jwering: we 2. Multivariate Linear Reyre
+«atl design, cross marketing and customer shopping bate gn a si
+amonly applied data min “Her a simple correlation b Pere Leave al
+
+Neural networks have a remarkable abi
+canbe used to extract pattems and
+humans or computer techniques,
+
+detect the trends that aretoo complex tobe noticed by either
+
+Types of neural networks-
+Back propagation
+
+6, Sequential patterns- Often used over longterm data, Sequential
+arse regions in object spacean’ _ method for identifying trends orregul
+data attributes.
+
+of similar classes of objects By
+
+pattems area useful
+lar occurences of similar events
+
+1. Decision Tree-The decision tee can beused ther as apart of selection rier oro
+Support theuse and selection of spf data within the overal strut
+
+“With in the decision tree we start with a simple question that has two or ‘more answers, |
+Eschanswerleadsto further question ohep casi orden the data so that ca
+
+pe cateyo-
+"ized or prediction can be made based on each answer. Its commo
+
+& Combinations- In practice its very dificult to use these techniques exclusively Cla
+sification and clusering are used in combinations, often we use decision tree to hep build and
+‘identity classification that we can track fora longer period .o identify sequences and patterns
+
+Scanned with CamScanner
+============================================================
+PAGE 141 of 447
+============================================================
+Statistic ss
+hy Methodology and Medica a
+
+136 Basies of Rese
+
+etary Resea
+
+peereharetreetey s¢ and instances of 1" n\ on
+
+Principles of litera
+Data Mining Software-
+
+* Ca
+ng data, They catewori
+7 analytical too for fnalzin om
+Data mining softwareis one a tiie ios
+snarize data with many differen dimension angles. DM + cs
+mative :
+
+Mfectes Ko
+
+Jeaming and databases area
+
+fa Mining isa comprehensive
+
+play animportant role ir
+
+(viii) Orange Methods of |
+
+Data Mining Application- Inthe primary «
+
+1 Data mining used to find patterns and connections that is otherwise difficult to find ‘After that the ancient A
+
+‘Hence it finds application in many organizations tises) and this method
+
+Barrio. ine Previous literature. Th
+
+1 ‘Sutrap
+
++ Banks + Insurance companies ete 2. Bhash
+
+Many ofthese organizations are combining data mining with statistics, pattern recoe Sr Anek:
+
+and other importat tools. 4 Yosik
+
+2. This technologyis popular with many buisnesses because it allows them to learn mort Be Pa:
+
+about their customers and make smart marketing decisions, 6 Amy
+
+3. Data mining aplication can greatly benefit all parties involved in healthcare industry © 7. ‘Wati
+
+* Data mining can help health insurers detect fraud and abuse, agement decisions i Nat
+
+* Physicians identity effective treatments and best practices lt
+. ie de
+
+Patients recieve better and more afordable healthcae services. u set
+
+Scanned with CamScanner
+============================================================
+PAGE 142 of 447
+============================================================
+ertary Research:
+
+t 1
++ Classification © Compl a
+
+Theliterature of Ayurveda pre
+
+ye avatarana (revelaton) of Ayurvedi
+
+acharya since th
+faharishi Atr
+
+sed knowledge through verbal communication with
+
+Awriveshatantra, This was renovated by Acharya Charaka by remolding son
+
+unnecessary part from it with his own judgement. Charak ded
+
+sto this tantra, Then comes the Dhrudhabala who did pratisamskara
+
+ndding the missing chapters, With tme commentrators again
+
+Need o'
+Ayurveda is an‘
+ssmany ofthe manuscripts of Ayurveda are partially available and many are unpubl
+published literature of Ayurveda is neither classified nor categorized. So iteray researc
+sn important role in advancement of knowledge in Ayurveda
+ching methods for new literatuy
+
+cient science with voluminous literature, But itisnow partial
+
+)
+
+ted by verbal com
+
+‘was propos
+
+Inthe primary era of Ayurveda, knowled
+Afterthat the ancient Acharya started to compile the knowledge and formulated the tan
+tises) and this method was adopted by other acharya to do samskara and pratisamskar
+adopted the some exposition methods which are as
+
+previous literature, They
+1, Sutrapranayana - Explanation
+Bhashyapranayana - Detailed explanation
+
+ecognition 3. Anekartha shabda- Words with with multiplle meanings
+4 Yogika-rudha - Grammatical as well astraditional way
+eam more § _Padasha /vakyasha - Word to word / sentence to sentence meanin
+6 Anvya-Positive finding
+ustry. ¢8 7. Watireka - Negative findin
+8
+3 9. Tarqa-Logical correlation
+10. Tantra yukti- Tools for elaboration of treatise
+M1. Selfassessment and experiment
+
+Scanned with CamScanner
+============================================================
+PAGE 143 of 447
+============================================================
+Jes of Research Methodology and Mi
+
+sition methc
+veda available through out the India
+
+on to find out the new concep
+
+By using these expo
+unpublished manuscripts of AY
+fe various researches goin
+
+hesare as
+
+There
+manuscripts Some of sich literary reear!
+Prakriti and Genomics (Ayurgeniomics)
+
+; and Research methodolgy for
+
+Ayurveda
+
+Methods for Searching Internal and External Evidences About
+Authors- pe
+
+1. lnternal Evidences- Internal evdences are those which are found in author's ow
+bookew information about author, his place, peroid, tradition etc. This information may help
+confimation of author's biodata
+
+For example, Madanpal Nighantu was written by Madanpal on Magha shukla shasht
+
+samavar ofsanwat 1431, which meansin 1374 A.D.
+
+2. External Evidences- External evidences are those which are mentioned by another
+‘contemporary author n his own book. For example, Dhrudhabala rewrote 41 chapters whic
+were missing in Charaka sambita, So peroid of Dhrudhabala can be decided by external ex
+dences.as-
+
+* The peroid of Charaka -200 B.C
+
+* _Theperoid of Vagbhata who wrote Ashtanga Samgraha and contain the quotationsof
+Dhrudhabala - 400-600 A.D.
+
++ Vagbhata was also the physician of Sahasanka king (500-600 A.D.)
+
+So Dhrudhabala’s peroid can be decided as-
+
+After Charaka
+
+Before Vagbhata
+
+Therfore the kala of Dhrudbala was between 200 B.C -400 A.D.
+
+eo %
+
+Drug-
+
+Annatural or synthet
+
+rstructures, and isused in
+Gfaiscomfortis called adr.
+
+Dravya : Accor
+According to Chai
+The one which po
+called dravya.
+‘The dravya perfor
+state of coherence.
+According to Bhi
+‘The substance w
+Vipaka and Prabhava is
+Acharya Yadayji
+above five-
+i. Dravya (Dr
+‘State of coherence is cal
+
+iii. Guna (Phy
+dravya, but remain inac
+
+WW. Virya (Pote
+
+perform pharma
+
+¥. Vipaka (Me
+
+taste on expos
+
+vi. Prabhava,
+™ithits properties
+
+Scanned with CamScanner
+============================================================
+PAGE 144 of 447
+============================================================
+-
+Basics of Research Methodology and Medical Statistics for Ayurvedic Schy, ©
+
+Ry using these exposition methods new literature can be searched as there are van)
+
+unpublished manuseniptsof Ayurveda available through out the India
+s researches koing on to find out the new concepts from the ance,
+
+There are vat
+manuscripts Someot such literary t
++ Prakriti and Genomics (Avungenomics)
+
+Panchavyavya vakya and Research methodolgy for Ayurveda
+
+© Vita dosha and Catacolamines
+Concept of Panchabhuta agni and correlation with metabolism and dig
+
+Dhanwagni and Endocrinology:
+
+Concept of ama and immunological disorders
+
+Raktavaha srotasa and Reticuloendothelial system
+
+Concept of ojasa and immunity.
+
+Asthi sarata and Bone Mineral Density
+
+. Panchamahabhuta and cell structure ete.
+Methods for Searching Internal and External Evidences Aboy
+
+rarches are as
+
+Authors-
+
+1, Internal Evidences- Intemal evdences are those which are found in author's ov,
+book eg information about author, his place, peroid, tradition etc. This information may helpig
+confimation of author's biodata
+
+For example, Madanpal Nighantu was written by Madanpal on Magha shukla shashtt;
+samavar of sanwat 1431, which means in 1374 A.D,
+2. External Evidences- External evidences are those which are mentioned by another
+
+contemporary author in his own book. For example, Dhrudhabala rewrote 41 chapters which
+were missing in Charaka samhita, So peroid of Dhrudhabala can be decided by external evi-
+
+dences as-
++ Theperoid of Charaka - 200 B.C
+The peroid of Vagbhata who wrote Ashtanga Samgraha and contain the quotations of
+
+.
+Dhrudhabala - 400-600 A.D.
+gbhata was also the physician of Sahasanka king (500-600 A.D.)
+
+So Dhrudhabala’s peroid can be decided as-
+
+. After Charaka
+
+. Before Vagbhata
+Therfore the kala of Dhrudbala was between 200 B.C -400 A.D.
+
+Scanned with CamScanner
+============================================================
+PAGE 145 of 447
+============================================================
+tin
+
+i
+
+Drug Research
+
+Drug-
+
+Anatural or synthetic substance:
+orstructures, and is used in the diagn
+of discomfort is called a drug,
+
+Dravya : Accordi
+
+hich when taken into a living body affects its functioning
+mitigation, treatment or prevention ofa disease or relief
+
+1g to Ayurveda-
+According to Charaka-
+‘The one which possess guna (properties) and karma (action) ina state of coherenceis
+called dravya.
+
+‘The dravya performs certain action in the body by virtue of its properties which exist in a
+state of coherence.
+
+According to Bhavamishra-
+
+The substance which possess ‘Rasadi’ five characteristics such as Rasa, Guna, Virya,
+Vipaka and Prabhavais called Dravya.
+
+Acharya Yadavji Trikamji mentioned Sapta dravya by adding Dravya and Karma to the
+above five-
+
+i, Dravya (Drug)- The one which possess guna (properties) and karma (action) ina
+state of coherence is called dravya.
+
+ii, Rasa (Taste)- Itisa property percieved through the taste buds
+Guna (Physical property)- Itisa property which is having inherent reaction with
+dravya, but remain inactive.
+
+iv. Virya (Potency)- Un-metabolized pharmacologically active ingredient of the drug
+which perform pharmacological action.
+
+v. Vipaka (Metabolic proprerty)- Itis the property which is responsible for change in
+original taste on exposure to enzymesin gastrointestinal tract.
+
+vi. Prabhava (Non-specific action)- It is an action of a drug whichis not in accordance
+with its properties.
+
+TT
+
+Scanned with CamScanner
+============================================================
+PAGE 146 of 447
+============================================================
+=
+
+140 Basics of Research Methodology and Medical Stat
+
+ies for Ayurvedic Scholars
+
+vii. Karma (Pharmacological action): It is the pharmacological activity ofa drug in
+accordance with its rasa, guna, virya & vipaka
+
+Allthe dravya in the universe are *Panchabhautika’ and on the basis ofa predominance of
+a‘mahabuta’ dravaya are classitied as apy: iva, parthiva ete:
+
+All the dravya can be used as “drug” but the term ‘dru
+in specific conditions when used fora d
+
+* or bhaishaja’ is onl
+nite purpose and witha logical thinking
+
+applicable
+
+Thus two essential conditions for drug or bhaishaja are-
+@ —_ Purposiveness SURES
+(@) —_ Rationality 33
+Drug Sources-
+‘The main three sources of drugs from which they are originated are- |
+1. Plant origin St
+2. Animal origin SF
+3. Earth origin sa
+(aay: fafa sited onpifizg nian) a. A, 1/38
+(1) Plant origin/ Herbal stfzaz=a—
+
+‘The drugs which are derived from the plants are called *Audbhida drugs’ e.g. Arjuna
+bark, Ashwagandha mool, Amla fruit, Guduchi stem, Tulsi patra ete.
+
+These are subdivided into 4 types-
+
+(1) Vanaspati 478i Trees having fruits but no apparent flowers e.g. banyan tree
+(wet arenfa:) |
+
+(2) Vaanaspatya arrea— Trees having both flowers and fruits e.g. mango tree (@AET:
+
+yer: sf)
+(3) Virudha/ feu:— Shrubs and herbs or weak plants e.g. sariva, guduci (sar: feu:
+
+Sim:)
+‘These are subdivided into-
+i Lata- Climbers e.g. Vidari
+i Gulma- Shrubse.g. Atibala etc.
+
+(4) Oshadhi / sftae2- Mostly annual plants, perish after fruiting and ripening -e.g. godhuma
+(wheat), Rice, Pulses etc. (3itwa1: SeTTFHFAT:)
+
+Charaka has quoted following plant parts-
+
+Scanned with CamScanner
+============================================================
+PAGE 147 of 447
+============================================================
+prug Research iat
+
+Roots, bark, heartwood, leaves, stem, resins, juice, alkali (4%) latex, fruits, flowers, ash,
+
+oil, thom, tender leaves, lealbuds, tubers, Rhizomes, sprouts ete
+eo ge: Paferad seh sprites cafe (a, 4. 1/34)
+
+yerernan Prafaare eH weer: |
+
+are: afte ret ad re fem ans: wenn ap: sear wert AH: (A. A. 1/73)
+(1) Animal products/ariazz—
+
+According to Sushruta, all the creatures which are able to walk or crawl are considered
+«Jangama, Jangama dravya are defined as those which are derived from animals © & meat,
+as Jang
+
+milk, urine etc.
+‘These are of 4 types-
+(1) Jarayuja/SeY— Originated from placenta ( placental birth) e.g. human being,
+cow, goat, sheep, lion ete
+(2) Andaja/ 3sa1- Originated from eggs e.g. Aves (birds). fishes, reptiles etc
+(3) Swedaja/qs1- Originated from sweat e.g. flies, mosquitos, body louse ete.
+(4) Audbhija/ sit Originated from waste, mud or heat of earth e.g. frog, earth worm
+
+etc.
+Charaka has mentioned following animal products-
+
+Honey, milk & its products, bile, muscle fat, bone marrow, blood, flesh, feces, urine, skin,
+semen, bone, ligament, hom, nail hoof, hairs, bile concretion etc
+
+Rah ike: fact ger assay |
+faa aitifeereragyeT
+arya: pasa dart Te (aA. 1/18-31)
+
+(IID) Mineral and metal products/Mfia- Those drugs which are obtained from earth
+are called Parthiva dravya —mffaz2r- e.g, mineral and metal products
+
+Following are the drugs obtained from the earth-
+
+* Gold,
+
+* Five Loha (Silver, copper, iron, lead, tin)
+
+* Silica, calcites, realgar, orpiment, gems, salt, galena etc.
+a: Rrerat nud cravi ifn |
+sititaei shea il (a. A, 1/70)
+
+Scanned with CamScanner
+============================================================
+PAGE 148 of 447
+============================================================
+ics of Research Methodology and Medical Statistics for
+
+142
+Methods of Drug Identification-
+1, Need of drug identification-
+The unknown drug is the cause of death and the known is like nectar (134, 1/125)
+According to charaka, ita dnig is not identified properly by their name, form, properties
+and action, and improperly administered even ifknown- both conditions are fruitless or may
+
+ns
+Sted wafitard areata: |
+fear wort ggrraaidtewet i (=. q, 1/126)
+Inthis respect Charaka has emphasized that the best physician should know proper iden.
+tification of plants, administration of these plants according to exact place and time keeping in
+
+view the individual constitution
+‘Chakrapani says that some unknown drugs kill by destroying consciousness (brain func.
+
+tions) lke poison, some by injuring vital organs (heart, lungs, kidney, liver) like weapon, some by
+ing toxic reactions like fire and some kill instantly like Thunderbolt.
+Therefore identification of drugs is very important, The drugs should be studied in terms
+oftname, morphology, properties and therapeutic use, which is called as Namarupagyana
+
+cause complica:
+
+(ARETE)
+Classical Method of Drug Identification-
+
+There are broadly three methods of drug identification in Ayurveda-
+(1) Namarupagyanam (76737)
+(2) Panchbhautika pariksha (Tavifw ge)
+(3) Bheshaja Avasthantar pariksha (Sua sTaearan Fla)
+Chakrapani emphasized on two methods of drug identification
+(1) Pharmacognosy of drug (Macroscopic examination)
+(wa: eaerar Fas gener geafer)
+(2) Pharmacology of drug (Chemical analysis) dtva: = Sra saimrfrwa far) (*.3, 26/27)
+(1) Namarupagyanam (aPRRaATAA)—
+
+“Namarupadyana’ isa distinct branch of Dravyaguna vigyana which may be interpreted in
+
+many ways as- .
+i. that by which names and forms are known,
+ii, that which imparts knowledge of forms of substances on the basis of their names
+ili, that which deals with proper correlation of names and forms to identify the drug prop-
+
+erly.
+
+Scanned with CamScanner
+============================================================
+PAGE 149 of 447
+============================================================
+prug Research 143
+
+*Nama’ means the basic name of a dravya or its synonym while as “Rupa’ specifies
+morphology (akriti) as well as properties and actions (guna-dharma) The branch of dravya guna
+which deals with the study of ‘naam’ and ‘rupa’ together of dravyais calledas *Namarupagyana’
+or Pharmacognosy’ which deals with identification of drugs are in terms of name, morphology,
+
+properties and actions.
+Example:
+Basic name Alternative names
+| (Basonym) (Synonym)
+4 Amlaki Dhatri
+2 Guduchi Amrita, Mandali, Rasayani etc.
+3, Haritaki Pathya, Abhaya, Chetaki
+4, Eranda Dirghagandha, Panchangula .
+5, Aragvadha svarnaga, Rajavriksha, Dirgaphala
+6 ‘Vatsanaba Visha
+7, Maricha Krishna
+8. Pippali 4 Krishnaa,
+9. Shunthi Nagara, Agnietc.
+
+Taking the example of Guduchi-
+Guduchi is the basonym while as its synonyms shows diffrent charecteristics ie, morphol-
+
+ogy (bhesaja swarupa) and pharmacology (bhesaja prayoga) by which Guduchi can be identi-
+
+fied-
+
+*  Amrutvalari, Kundali, Tantrika, Mandali- These suggest that guduci is a rope like
+perineal climber ascending on the host ina circular way,
+
+. Kandodhbhava, chinna, chinnarudha- suggest thatit is generated from stem and from:
+whereit cuts, it regenerates.
+
+. Chakralakshanika- suggest transverse section of stem shows circular structure.
+
+. Chandrahasa- suggests its semilunar seeds (moon seeds) which is characteristic of
+menispermiacea family.
+
++  Madhupami- Suggests vicid juicy honey like leaves.
+
+. Rasayani, Jeevanti, Vayastha, Soma- suggest that it gives strength, health, longivity.
+
+*  Jwaranashini- suggest itis very effectiveinjwara.
+
+Many synonyms indicate the original source of dravya while as some indicate the place of
+their trade. e.g.
+
+Scanned with CamScanner
+============================================================
+PAGE 150 of 447
+============================================================
+144
+
+Basics of Research Methodology and Medical Statistics for Ayurvedic Scholy,,
+
+Kasmiraka- Kumkum
+Madri - Ativisha
+
+‘Malayja - Chandana ete
+
+Thus ‘namarupagyana’ playsan important role in identification of drugs
+
+(2) Panchbhautika pariksha (wavitfisatien) }
+
+Allthe dravya in the universe are *Panchabhautika’ i.¢, five basic elements- akasha, vay,
+
+gni, jala, prithvi.and on the basis ofa predominance ofa *mahabuta’ dravaya are classified ay
+
+akashiya, vayvi. agniya.apya and parthiva
+
+‘The permutation and combination of these mahabhutaand their quantity in a given Matter
+
+determines its property. Each mahabhuta has a specific feature and on the basis ofthese features
+dravya can be identified by the sense organs (Dyana indriya)-
+
+i. ‘Shabda’ can be percieved by ears (Karana indriya). For example various drug sound
+
+(we)can be percieved as-
+
+Kata kata sound for Parthiva dravya
+Tata Tata sound for Tejas dravya
+
+Khala khala sound for Apya dravya. (Su.su 40/3)
+
+ik ‘Sparsha’ can be percieved through skin (sparsh indriya). For example- |
+‘Mrudu guna is predominant in Jala & Akasha Mahabhuta
+
+Ruksha gunain vayu
+Shita and pichila guna injala
+
+Ushna, Tikshna, Ruksha guna in Agni mahjabhuta
+
+iii, “Rupa’ and can be percieved through eyes (Chakshu indriya). For example Varma,
+
+‘Sthola, Sandra, Drava, Sthira-properties can be examined by eyes.
+
+eg.
+
+checked. With the help of taste predominant rasa can be identified.
+
+.
+
+.
+
+.
+
+* Manjishta is red and shilajeeta is black in color
+° Milk is liquid and diamond is solid
++ Gheeis snigdha and yava is ruksha etc.
+iv, ‘Rasa’ can be percieved through tongue/taste. Six rasa present in the drugs can be
+
+MadhuraRasa 0 ==-=- Prithvi & Jala eg. Guda
+Amla Rasa Prithvi and Agni e.g. Lemon
+Lavan Rasa Jalaand Agni e.g.Rock salt
+Katu Rasa Vayu and Agni e.g. Pepper
+Tikta Rasa VayuandAkasha e.g. Neem
+Kashaya Rasa Vayu and Prithvi eg, Haritaki
+
+v. ‘Gandha’ can be percieved through nose (Grana indriya).
+
+SS
+
+Scanned with CamScanner

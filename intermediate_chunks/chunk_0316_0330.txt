@@ -1,0 +1,597 @@
+# CHUNK 22/53 — Pages 316 to 330
+
+============================================================
+PAGE 316 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 317 of 785
+============================================================
+|
+Research ¢, m
+290 Mig
+
+4. Persuasion: _written reports can persuade fundin
+
+ing Decisions: Wel igni Odi
+: beret snd the scientific community of tne omice Ofthereseary
+
+5. Advocacy for Change: Clear communication 7 —"
+
+clinical practices ortechnological eve'U ph ' wars
+serra eran ser ered # we A ETT aK SRL a
+SAAT, BA THB Slat HI IVS FT, she cars AGS! ATIC FT IR a ey,
+. an ad distil a 81 FET (fabrication I falsis,
+
+atrrerrapat eh ess AMY AME SET TATA ;
+sth seh Peeser hare, HR eTCAFT at YRS TAB TT eT
+
+Poli,
+
+ation
+
+10 Qer
+============================================================
+PAGE 318 of 785
+============================================================
+. 295
+Set Methodology & Biostatistics
+
+cope of Medical Statistic
+The application of medical statistics is broad, including areas like epidemiology, clinical
+
+_ research, forensic medicine, and public health. Some of the critical areas covered
+include:
+
++ Epidemiology: Monitoring disease incidence, prevalence, and identifying risk
+factors.
+
++ Public Health: Data-driven policy formulation for improving healthcare outcomes at
+apopulation level.
+¢ Forensic Medicine: Application of statistical methods to understand injury patterns,
+causes of death, and other legal medical investigations.
++ Clinical Research: Supporting randomized control trials (RCTs), cohort studies, and
+case-control studies for assessing treatment efficacy.
+The scope of biostatistics extends to evaluating the effectiveness of medical interventions,
+
+resource allocation, healthcare system performance, and population health trends through
+the analysis of large datasets.
+
+Importance of Medical Statistics
+1. Designing and Conducting Studies:
+
+Biostatistics aids in designing scientific studies, ensuring that the results are reliable and
+generalizable. It assists in determining sample size, establishing randomization procedures,
+and selecting the appropriate statistical tests to increase the power and validity ofa study.
+
+2. Analyzing and Interpreting Data:
+
+It provides methodologies for analyzing complex datasets, identifying patterns, and
+drawing significant inferences. Advanced statistical techniques such as multivariate
+analysis, logistic regression, and survival analysis allow for deeper understanding of the
+
+alus ting Treatment Efficacy:
+il statistics enables the comparison of treatment outcomes across different groups,
+er interventions lead to statistically and clinically significant improvements
+
+5 Disease Patterns: —o
+cal studies rely on biostatistical methods to track disease progression, risk
+1 preventive measures. Disease surveillance systems apply statistical
+ture outbreaks and guidepublic health strategies.
+
+sential for optimizing resource allocation within healthcare
+is graphic and patient data, biostatistics helps identify areas of
+$
+
+ategic planning for better service delivery.
+============================================================
+PAGE 319 of 785
+============================================================
+~ Concepts, Relevance and
+General Applications
+2 of Biostatistics in Ayurveda
+
+istic reasoning in
+
+Introduction
+Medical Statistics is a specialized branch of statistics that finds crucial application
+
+in medical research and clinical practice. It encompasses the systematic coll
+presentation, analysis, and interpretation of data related to medicine, public healt
+clinical research. Biostatistics plays a pivotal role in assessing relationships between h
+conditions and various medical interventions, helping researchers draw valid conclusion
+
+about health outcomes.
+
+ection
+ectic
+
+$
+
+th
+2.
+
+tion of numerical data.
+
+tics represents numerical statements of facts within any domai2®
+
+ig interrelationships among these facts.
+
+encompasses measurements and estimates of natura
+i! ‘systematically to reveal their inherent relationships.
+
+branch of applied mathematics that deals with da‘ det
+
+ments, critical for hypothesis testing and v: alidation
+
+| or sole
+
+all
+‘collection, summarization, presen!at™
+r test! 0
+research. It supports hypothes's -
+
+sfficacy. It is crucial for ev ridence-Y*
+
+set
+============================================================
+PAGE 320 of 785
+============================================================
+ee Learning Outcome:
+
+the basics of statistics in the biomedical field, including
+ollection, classification, and descriptive statistics.
+============================================================
+PAGE 321 of 785
+============================================================
+a
+
+298 Fundamentals of Statg
+tig
+
+3. Applied Mathematics in Ayurveda
+
+Ayurveda's understanding of applied mathematics is evident through the igs
+structuring of verses and the interpretation of combinations in treatment Strategies a
+example, the concept of addition, subtraction, multiplication, and division in mathem, “or
+logic is analogous to the way Ayurveda practitioners determine treatment outcom, “al
+the combination of multiple variables, such as dosha, dushya, desha, & so on.
+
+based oy
+Reference from Carakasamhita:
+sees Ae soit faegeryred at at aferef a fd anf (7-4.26/1
+
+Here, aritsf (comprising "++2rsf") can be interpreted using mathematical Princ
+the combination of two negatives results in a positive outcome (analo
+
+(- X - = +) in algebra). This reflects the structured mathematical reasoni
+Ayurveda and modern applied statistics.
+
+4. Probability in Ayurveda
+
+)
+
+iDley
+ZOUS to the Tle
+ng found in both
+
+The concept of probability is inherently present in Ayurveda diagnosis, as Seen in the
+use of terms like sa: (usually) in classical texts. This acknowledges the uncertainty ang
+variability in medical practice, which aligns with the probabilistic models in Modem
+biostatistics. Probability theory is essential in statistical inference, where conclusions about
+
+populations are drawn from sample data—an approach that can be retroactively applied fy
+the classical Ayurveda methods.
+
+Reference from Carakasamhita:
+vellel Be: ae: ate Terisufeqeuttr St pg wreatsReraka tens wecftra: | (4.21/14)
+
+In this verse, the term 31: signifies the likelihood of certain diseases affecting individuals
+
+with particular conditions, demonstrating early use of probabilistic reasoning, akin 0
+modem statistical analysis in medical practice.
+
+Applications of Biostatistics in Ayurveda _
+
+* Sample Size Calculation in Ayurveda Clinical Trials:
+
+Determining the appropriate sample size for studies on Ayurveda treatments ®
+crucial to ensure statistical validity. Biostatisticians calculate the sample size need
+based on effect size, power, and significance levels, enabling researchers to make
+scientifically defensible claims about the effectiveness of Ayurveda treatments.
+
+* Designing Controlled Trials:
+
+Clinical trials evaluating Ayurveda therapies can benefit from statistical methods”
+design randomized controlled trials (RCTs), This includes selecting app'°
+control groups and randomization procedures to minimize bias.
+============================================================
+PAGE 322 of 785
+============================================================
+h Methodology & Biostatistics 29
+this verse, diseases ate Classified based on numerical groupings, a clear reflection sf
+gystematic, ye thinking embedded in Ayurveda literature,
+
+. Three diseases having one variant each.
+
+. Three diseases having twenty variants each,
+
+. Eightdiseases having two variants each,
+
++ Tendiseases having four variants each,
+
++ Twelve diseases having five variants each,
+
++ Fourdiseases having cight variants each,
+
++ Two diseases having six variants each.
+
++ Three diseases having seven variants variants each.
+
+2, Numerical Representation in Ayurveda
+
+Ayurveda has long employed numerical classifications for diseases and treatments
+which align with the quantitative techniques used in modern biostatistics to organize and
+interpret data. The method of categorizing diseases numerically based on their variants,
+symptoms, or treatment outcomes reflects the structured thinking behind early medical
+statistics in Ayurveda.
+Reference from Carakasamhita:
+
+FET Cagle... (44.26/32)
+
+The concept of numericals is considered under the attribute "sankhya" (numbers) in
+classical Ayurveda, emphasizing the importance of counting, categorizing, and quantifying
+health-related data for clinical decisions. This aligns directly with the modern use of
+biostatistics for data collection, classification, and interpretation.
+
+Example of Classification in Chandas:
+c or shloka in classical texts follows a precise scientific pattern known as
+Jor instance, the Anushtubh Chandas prescribes that each line (pada) contains 8
+============================================================
+PAGE 323 of 785
+============================================================
+296 Fundamentals of Stat
+
+While medical statistics forms the backbone of modern healthcare research, its releyay
+in traditional systems like Ayurveda is only beginning to be explored. Ayurveda, > With
+deep historical roots, can significantly benefit from biostatistical tools to Validate :
+treatments and practices scientifically.
+
+Afar Siege ates 1 ww fasta area @, ait farfercen ager, Fer Re shy
+dea F arate aecapel 81 ae Ser ar oaafeera aie, Teale, facto AK AST HA, SH ape
+arenfta fia aa atk Reuter aera at Awae gars A GerercH Vt 2 Biostatistics rns,
+faafiaet grace sit teu viferet a was ree freer Prerar 2, free Wit & Fed a aH, ae,
+surashictar ar Sep HE hk aaert & afer seer H aera Pret 1 Advanced statistigg
+techniques} mea a siucpat cares ature site Ferfencer eae He AS Freand Pree aes
+agg Sah orate fatten wonferai F st gap Her Fe CEI 2, Get biostatistical metho,
+sida Soar ughtal at dante ae Ter a Gendt B1 ga THK, Aisa eieheere apahs
+ORG Sal fafa Tora Hr Uh Fecal STE a |
+
+The systematic classification, numerical representation, and logical deductions within
+Ayurveda texts mirror modern statistical methods used in evidence-based medicine. Her
+are key historical references illustrating the relevance of biostatistics in Ayurveda:
+
+1. Quantitative Methods in Ayurveda Research
+
+In classical Ayurveda texts, diseases are categorized systematicallybased on symptom
+Sis, , and treatments, resembling early forms of biostatistical categorization. The:
+$ can now be quantitatively explored through modern statistical methods"
+efficacy and relevance in contemporary settings.
+
+ya Adhyaya of Carakasamhita, diseases are classified into v2"
+uch as diseases with 20, 10, or 5 variants each. This categorizallt
+atistical grouping techniques. These classifications “ ” Me
+istical methods to assess patterns in disease preval oe
+. This is an early example of organizing medical @
+============================================================
+PAGE 324 of 785
+============================================================
+per h
+
+| earch Methodology & Biostatistics 301
+i Overreliance on Relative Risk
+
+| presenting relative risk without providing the absolute risk can be misleading. While
+tive risk compares the risk in two groups, it does not convey the actual likelihood of an
+ee t occurring. Reporting absolute risk reduction alongside relative risk offers a more
+
+en! : . . bees: (gy ¢
+-atanced interpretation of the data, particularly in clinical decision-making.
+
+g, Publication Bias
+
+Publication bias occurs when studies with positive or statistically si gnificant results are
+more likely to be published than those with negative or inconclusive findings. This results in
+a skewed representation of the evidence in the literature, leading to an overestimation of
+treatment efficacy or safety. Journals and researchers should make efforts to publish all valid
+studies, regardless of their outcomes.
+
+9, Misinterpretation of Correlation as Causation
+
+Correlation between two variables does not imply causation. However, researchers
+sometimes draw causal conclusions based on correlational data without sufficient evidence
+ofa direct cause-effect relationship. This is particularly problematic in observational studies
+where confounding factors may influence the observed relationships.
+
+10. Improper Control Group Selection
+
+Using poorly matched or inappropriate control groups can bias the results of a study. A
+well-designed control group is essential for isolating the effect of the treatment from other
+variables. In clinical trials, control groups should be matched in terms of baseline
+characteristics and should receive a placebo or standard of care where applicable.
+
+11. Inappropriate Subgroup Analysis
+
+Conducting multiple subgroup analyses without proper statistical adjustment increases
+the risk of false-positive findings. When multiple comparisons are made, the likelihood of
+finding a statistically significant result by chance increases. Proper correction methods, such
+as Bonferroni correction, should be applied to minimize the risk of Type I errors in sub group
+analysis.
+
+12. Underreporting of Adverse Events
+
+The selective reporting of adverse events skews the perceived safety profile of a
+treatment. Incomplete reporting of side effects, particularly serious adverse events,
+undermines the reliability of clinical trials and compromises patient safety. Full disclosure of
+both the benefits and risks of interventions is essential for informed decision-making in
+clinical practice. P
+13. Use of Composite Endpoints
+
+Composite endpoints, which combine multiple outcomes into a single measure, are
+Sometimes used to increase the number of events in a study and enhance statistical power.
+
+! ae. .
+============================================================
+PAGE 325 of 785
+============================================================
+a |
+
+300 Fundamentals of Stats,
+1. P-Hacking 2
+P-hacking refers to the practice of manipulating data or performing multiple Statis
+analyses until a statistically significant result is obtained (typically, p < 0.05). This Pra
+inflates the likelihood of Type I errors, resulting in false-positive findings. P-h,
+compromises the integrity of research and leads to the publication of results that a
+reproducible.
+2. Selective Data Reporting
+Selective data reporting, often known as "cherry-picking," occurs when Tesearcher,
+highlight specific results that support their hypotheses while omitting data that contac
+them. This introduces bias into the study, misleading readers and distorting the true effec, of
+the intervention or treatment.
+3. Misleading Use of Averages
+The use of means without considering data distribution can be misleading, particularly i
+cases where data are skewed or contain outliers. Presenting only mean values withoy
+accounting for variability can obscure the true clinical significance of the data. Media,
+values and measures of variability, such as standard deviations or interquartile ranges,
+should also be reported to offer a more complete picture.
+4, Failure to Adjust for Confounding Variables
+Confounding occurs when an external variable influences both the independent and
+dependent variables, leading to biased results. Failure to adjust for confounders in statistical
+analyses can result in the erroneous attribution of causality. Proper use of multivariate
+models and stratification techniques are necessary to mitigate the effects of confounding
+variables.
+
+tical
+Ctigg
+Cking
+re Not
+
+5. Overemphasis on Statistical Significance
+
+Statistical significance, typically represented by p-values, is often mistaken for clinic
+significance. While a result may be statistically significant, it may not necessarily be
+clinically meaningful if the effect size is small. Researchers should report effect siz¢s and
+confidence intervals to provide a clearer understanding of the clinical relevance of the#
+findings.
+
+6. Insufficient Sample Size
+
+Small sample sizes reduce the power of a study, increasing the likelihood of Type!
+errors (false negatives). Studies with inadequate sample sizes may fail to detect true effee
+leading to inconclusive or inaccurate results. Power analysis should be conducted po!
+ial initiation to ensure that the sample size is sufficient to detect clinically mea™!"?
+effects. reat
+============================================================
+PAGE 326 of 785
+============================================================
+h Methodology & Biostatistics
+- Evaluating Outcomes of Ayurveda Treatments: ee
+ing biostatisti 4
+B cals Be con an methods such as Survival analysis, regression models, and
+} Besson ae a can quantify the effectiveness of Ayurveda
+Outcomes, enabling evid = i i
+iaip oder healthcare Spas g ence-based integration of Ayurveda
+
+Data Representation and Interpretation:
+
+; * hi om See pen involves large datasets with multiple variables (e.g., patient
+* F, _ treatments), Biostatistical methods such as multivariate analysis
+an ™mponent analysis can help in understanding complex elationshi
+
+between these variables, 8 complex relationships
+
+efefrere SUSE wena a Aan a | yenfira a & fra we Hee! see Ke
+Farge erat Sth or afloat a acter paises en st wis arc rales Ht a
+1 Sk RET Tat wifi Tiere wa st oak 8, fa aa af
+Taferat @ favettia fren on aera 81 snadg @ avi & ceeners afin afk atte
+eae 4 Ser ator & tien #1 nites afk aerorar at staercond sh sarge
+Riferee cette @ ae art , ait gaa sean awh weravfiea hk saa a
+Fam 81 seleefeeenal fattat a sare, angie sd sont st ashe
+SX Tha @ SM Me-snenfta fafa % ara arses fest wea BI sa
+lcs START Bt gfe ehhh, afeen Shae eae wt saat ceria sik aga
+
+pplication of statistical methods to Ayurveda practice enhances
+earch, analyze treatment outcomes, and integrate Ayurveda
+By adopting biostatistical methods, Ayurveda can further
+
+evidence-based med ;
+Misuse of Statistics it
+
+The misuse o
+Conclusions, ultimately
+_ Patient safety. Below are key
+- long with their implications
+============================================================
+PAGE 327 of 785
+============================================================
+304
+Types of Data Collection
+
+Data collected firsthand by the
+researcher, often for a specific
+
+purpose.
+
+Fundamentals of Stati
+ley
+
+Example
+
+Data from patient interviews
+clinical trials, or direct
+observations,
+
+Data collected by someone else,
+which the researcher uses for a
+different study.
+
+Hospital records, government
+publications, medical Tesearch
+journals.
+
+Example of Primary Data in Healthcare:
+
+In a study testing the effectiveness of a new medication for PX, researchers collec;
+data on each patient's BMI before and after the treatment. The data is gathered throug
+patient visits, where their BMI is measured and recorded.
+
+Example of Secondary Data in Healthcare:
+
+A researcher examining trends in wiz treatment Outcomes may use previous)
+published data from government health agencies or hospital databases to understand the
+survival rates of patients treated with different therapies.
+
+After understanding the types of data, it is essential to explore the various metho
+used for collecting this information in research contexts.
+
+STOTT, Uh FS CA Hl WATT Hr yee BA ara STE Ff gitereat wait & STH ®
+AUS SVMS ek Here &, ras es Ser sreaarer Hyer Rate S se fears Te
+Methods of Data Collection
+
+There are various methods used
+
+5 es of
+to collect data, each suited to different YP
+research and contexts,
+
+Surveys and questionnaires are among the most common tools used Soe.
+collection in a variety of fields, including healthcare, business, social sciences, ee if
+and market research, They are particularly useful for gathering large volumes of info”
+in a structured and systematic manner,
+
+gal
+s 10 5'
+These versatile methods allow researchers
+both qualitative and quantitative datafrom a large and diverse group of respondents:
+============================================================
+PAGE 328 of 785
+============================================================
+presentation, including
+harts histograms, and
+
+for appropriate
+
+Introduction
+
+new drug on diabetic patients.
+vels medication history, and
+scted, the researcher should
+analyze the relationships
+it the drug's efficacy. Each
+, and interpretation—is
+
+In this chapter, we will explore each 0
+erate examples. :
+
+s ing real-life medical
+
+Data collection is the systematic gi
+Purpose, forming the foundation upon whic
+based.
+
+specific research
+interpretation are
+============================================================
+PAGE 329 of 785
+============================================================
+ae. |
+
+302 a Fundamentals of Stati
+
+However, if the individual components of the composite endpoint differ jn cli hi:
+importance or are not similarly affected by the intervention, the overall results m
+misleading. Researchers must justify the use of composite endpoints and report regy
+
+individual components to avoid overestimation of the treatment effect.
+
+14. Regression to the Mean
+
+Regression to the mean occurs when extreme observations naturally move towarq th
+average upon repeated measurement. This can be mistaken as a treatment effect whey E
+reality, it is a statistical artifact. Studies should be designed to differentiate between fe
+treatment effects and natural fluctuations in the data.
+
+15. Survivorship Bias
+
+Dical
+AY be
+Its for
+
+Survivorship bias arises when only successful or favorable cases are considered, whil.
+failed or excluded cases are ignored. This skews the results by overrepresenting positiys
+outcomes and underrepresenting failures. Comprehensive reporting that includes all cases
+including those that did not complete the study, is necessary to avoid this form of bias.
+Conclusion
+
+The misuse of statistics in medical research can lead to significant errors in
+interpretation, policy, and clinical practice. By adhering to proper statistical methodologies,
+researchers can minimize bias, enhance the validity of their findings, and contribute to
+more accurate and trustworthy body of medical knowledge. Ethical practices, including fl
+transparency in data reporting and analysis, are essential for maintaining the integrity of
+medical research.
+
+fafascer axqeierra 8 aif Patel aor geaettr mesa Pasar abr ebICOT a AeA 8, Aa
+paola, aif Paton afte tft gear st utara at Bebe Bl G-Bleor aa Ste 8 sea eile as TF Se?
+Sin aa Ewa ae Pe Um iferaia wa @ Face afore ae frreseT, fare mera HTT
+
+aaa £\ sears 3a fete dae wH ohorit St sae fren ore 2 St Seat st veer
+anda aa 8, sat ora Bex a aa sir ae eT eT | AEA itera ae orate Tee FES
+& aa aoren 3a ran & a Bar H reign =r srceoes feral wt, fore Prowse @t =?
+siacratcs aftrarra % fore wert H Pacrevaet ree sg @ aaron aftone eiier ee @t =" E
+aaifeerabies wacarter ive 3h eee, aes Heer we merge feo wT 7
+sou rece Al wr a ne ah se se wa wo a afte we TEAS
+cot Hh cre Ah er eve Sa eater Fee fae yo et are se
+gare Yate aa Bar ® ore weprereHey GROTH are sree aftres vernfera Bla @, ste Te
+SRA AAT Wah TATA fe BI email & ae fee ae a efSee fte  Te™
+Hi saz rc @ | ;
+
+9 ODeoe-
+============================================================
+PAGE 330 of 785
+============================================================
+307
+
+Dt Fs
+unless incentives are offered.
+
+ital might mail surveys to past patients, asking about their
+and their experience with the care they received.
+
+one-time surveys conducted at a specific point in time to capture a
+ot of the respondents’ opinions, behaviors, or conditions.
+
+Quick to administer and analyze.
+Ideal for measuring a particular issue at a single pointin time.
+
+_ Example: A hospital might conduct a cross-sectional survey to analyse
+_ patient satisfaction with newly implemented telemedicine services.

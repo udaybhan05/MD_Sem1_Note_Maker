@@ -1,0 +1,500 @@
+# CHUNK 1/53 — Pages 1 to 15
+
+============================================================
+PAGE 1 of 785
+============================================================
+E
+BEL Books Avalbleon : J 4 ie an Nae di
+
+amazon [ <fipkart .N 1a Je Dr. Nidhi Devidas Chickramane
+============================================================
+PAGE 2 of 785
+============================================================
+Research Methodology & Biostatistics:
+A Comprehensive Guide for Medical Scholars
+
+(Aligned with the Latest NCISM Syllabus for Post-Graduate Scholars and designed to
+support Doctoral Scholars, Researchers, Teachers, Practitioners, and Competitive Exam Aspirants)
+
+' Solved Numerical Illustrations, Previous Question Papers from Reputed Universities
+‘Wise Self-Assessment Questionnaires Covering Key Topics in Biostatistics]
+
+Authors:
+
+Dr. Nandeesh J.
+B.A.MS. (Gold Medalist, S.D.M. College of Ayurveda, Udupi)
+M.D.(Ay.), Doctoral Scholar (Specialization: Ayurveda Samhita & Siddhanta)
+National Institute of Ayurveda (DU), Jaipur
+
+Dr, Nidhi Devidas Chickramane
+B.A.MS., M.S.(Ay.) (S-D.M. College of Ayurveda, Udupi)
+Doctoral Scholar (Specialization: Prasutitantra-Streeroga)
+National Institute of Ayurveda (DU), J aipur
+
+Dr. Karunanidhi Sharma
+B.A.M.S., M.D.(Ay.)
+Doctoral Scholar (Specialization: Rasashastra & Bhaishajyakalpana)
+National Institute of Ayurveda (DU), Jaipur
+
+Ram Ayurved Sanskrit Book Prakashan Co. <i
+Jaipur
+============================================================
+PAGE 3 of 785
+============================================================
+Published by:
+
+Ram Ayurved Sanskrit Book Prakashan Co.
+Shop No. 872, Khunteto Ka Chouraha,
+
+Ist Cross Left, Kishanpole Bazar
+
+Jaipur-302001 (Raj.)
+
+Mob. No.: + 91-97725 16686, 9772987647
+
+E-mail : ramayurved3@gmail.com
+
+, j Disclaimer: Every effort has been made
+© Reserved with Author & Publisher to ensure accuracy and completeness,
+: However, the publisher and the author
+Rs. : 695.00 shall not be held liable for any
+unintentional errors or omissions. Any
+First Edition ; 2024 disputes arising shall be subject
+exclusively to the jurisdiction of Jaipur,
+ISBN : 978-93-94866-77-5 Rajasthan.
+Distributor :
+
+Ram Ayurved Sanskrit Book Prakashan
+Shop No. 872, Khunteto Ka Chouraha,
+
+Ist Cross Left, Kishanpole Bazar
+
+Jaipur-302001 (Raj.)
+
+Mob. No.: + 91-9772516686, 9772987647
+E-mail : ramayuryed3@gmail.com
+
+Branch Office :
+
+Jaipur Book Depot
+
+Shop No. 104-105, Ke Bich Ke Gali, Choura Rasta,
+Jaipur. Pin No.-302003
+
+Mob. No.- 7665177181, Landline No. 0141-2326170
+E-mail : jaipurbookdepot@gmail.com —
+
+Type Setting-
+
+Shree Graphics,
+
+Jaipur
+
+aa i lication,
+Important Notice: Reproduction, distribution, or transmission of any part or whole ones ae er
+including in any other binding or cover, whether by photocopying, digital ee Pea
+mechanical methods, is strictly prohibited, Any infringement will be subject to legal :
+============================================================
+PAGE 4 of 785
+============================================================
+Ul
+
+= SALUTATIONS |
+============================================================
+PAGE 5 of 785
+============================================================
+IV
+
+FOREWARD
+
+The need for Ayurveda is now being recognized globally.
+However, evidence-based research publications can significantly
+enhance its acceptance, rather than relying solely on clinical
+success stories. Despite the large number of Ayurveda practitioners,
+academicians, researchers, and institutions, research publications
+remain scarce. This gap may be attributed to a lack of knowledge in
+areas such as research methodology, data analysis, biostatistics, or :
+scientific writing. —
+
+In this context, the significance of a well-structured research methodology becomes
+even more crucial. This textbook serves as an essential guide for post-graduate students,
+doctoral scholars, and aspiring researchers in Ayurveda. It is designed to be a clear and
+comprehensive companion that meets the diverse needs of its readers. Within these pages,
+you will explore important topics like Manuscriptology and Biostatistics, supported by clear
+numerical examples that simplify complex concepts. The concise notes on practical syllabus
+essentials ensure you build a strong foundation for your research endeavors.
+
+Recognizing the growing importance of digital literacy in research, this textbook
+also covers the basics of computer usage. It highlights recent trends in AYUSH research,
+empowering scholars to navigate the evolving research landscape effectively. The inclusion
+of Hindi snippets further enhances accessibility, making difficult concepts easier to
+understand for a broader audience. To support preparation for competitive exams such as
+CCRAS and MO, the book includes previous question papers, offering invaluable practice
+and insights into exam formats. More than Just a resource, this textbook is a supportive guide,
+inspiring and empowering you throughout your research journey.
+
+Recognizing the existing gaps in research, UG and PG courses have incorporated
+research methodology as a subject, which is expected to address this issue in the future. In
+tesponse, Dr. Nandeesh J., Dr. Nidhi Devias Chickramane & Dr. Karunanidhi Sharma have
+
+taken up the crucial task of simplifying research methodology and biostatistics, making it
+
+more accessible through their book titled ‘“aainrat - Research Methodology &
+Biostatistics: A Comprehensive Guide for Medical Scholars’.
+
+Dr. Mamatha K. V.
+Principal
+Sri Dharmasthala Manjunatheshwara College of Ayurveda,
+
+Hospital and Research Centre, Kuthpady, Udupi
+Karnataka
+============================================================
+PAGE 6 of 785
+============================================================
+FOREWARD
+
+Ayurveda, the ancient science of life and the traditional system
+of medicine, has a profound and time-tested foundation in health and
+wellness. It is written based on innumerable observations and
+experiences. Classical literature is full of research questions,
+hypotheses and various theories. One can find many examples of
+observational and experimental research. Sambhasha mentioned in
+Charaka Samhita are the evidence of how theories came into
+existence.
+
+As we advance into an era where integrative medicine is becoming increasingly
+significant, understanding the research methodology of Ayurveda is essential for its
+integration into mainstream healthcare systems. Ayurveda describes the method of
+presentation of research findings in a very beautiful and scientific way. Pramana and Karya-
+Karana Vada offer timeless tools for inquiry, discovery and validation, ensuring that the
+ancient science of Ayurveda continues to evolve while remaining grounded in its rich
+
+E traditions. The concept of Pramana refers to the various tools and methodologies employed
+
+to ascertain valid knowledge. It plays a crucial role in ensuring that the principles of
+
+_ Ayurveda are derived through rigorous means of evidence and reasoning. Pratyaksha (direct
+
+perception), Anumana (inference), Aptopadesha (authoritative testimony), and Yukti
+
+(logical and experimental reasoning) act as the foundational pillars for validating knowledge
+and treatments within Ayurveda, enabling practitioners and researchers to draw accurate
+
+conclusions and establish therapeutic protocols with confidence. The modern approach to
+evidence-based medicine resonates with the ancient Pramana system, providing a strong
+
+_ framework for harmonizing both systems of healing. Likewise, the concept of Karya-Karana
+
+Vada (the doctrine of cause and effect) also serves as a fundamental principle in Ayurvedic
+
+_ tesearch and practice. The methodology of establishing a cause-effect relationship using
+_ Anvaya- vyatireka method and Panchavavyava yojna for proving our hypothesis is of much
+
+significance which are being used in modern research methodology. The methods are the
+same but the style of presentation is a bit different. By aligning modern research
+methodologies with this ancient theory, researchers can hunt through the intricacies of
+
+_ disease etiology and therapeutic interventions, ensuring a more comprehensive approach to
+healthcare.
+
+There is an infinite scope of research in Ayurveda. Modern research on biomarkers
+related to the doshas may enable a better understanding of how these entities affect bodily
+
+functions and how they correspond to modern medical concepts such as metabolic types,
+
+immune responses, or genetic predispositions. This can enhance the efficacy of treatments
+and lead to more individualized therapies. Exploring the Panchamahabhuta in relation to
+modern physics and biology can bridge Ayurveda with contemporary science. The research
+============================================================
+PAGE 7 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 8 of 785
+============================================================
+Vil
+
+FOREWARD
+
+: It isa pleasure to introduce “aeanfiatal Research Methodology |
+& Biostatistics: A Comprehensive Guide for Medical Scholars’. This
+book, meticulously crafted by Dr. Nandeesh, Dr. Nidhi, and Dr.
+Karunanidhi, stands as a valuable resource for postgraduate and
+doctoral scholars, as well as aspirants preparing for competitive exams
+like CCRAS and MO. It offers a holistic blend of traditional research
+concepts and modern biostatistical applications, tailored specifically
+for those in the field of AYUSH.
+
+The landscape of research in AYUSH systems is evolving rapidly, requiring a solid
+foundation in both classical and contemporary methodologies. This book achieves this by
+seamlessly integrating core aspects of research methodology, manuscriptology, and
+biostatistics. What truly sets this guide apart is its practical approach, illustrated through
+numerical examples and concise notes that align closely with the NCISM syllabus.
+Moreover, the inclusion of Hindi snippets serves as a bridge, making complex concepts more
+
+__ accessible and ensuring a deeper understanding.
+
+The book's focus on recent trends in AYUSH research, coupled with practical
+guidance on computer applications, enriches the reader's journey from the basics to
+| _ advanced topics. This makes it not only astudy guide but also a reference work that will serve
+scholars throughout their academic and research endeavors. Its detailed chapters, including
+
+_ those on drug research, safety aspects, and modern trends in drug discovery, underscore its
+relevance to current scientific advancements in the field of Ayurveda and integrative
+
+medicine.
+
+With the experience of working in the research field of Ayurveda, I can say that such
+EN comprehensive resources are crucial in shaping future researchers who can uphold the
+ae Integrity of traditional knowledge while embracing modern scientific rigor. This book, with
+
+its rich content and user-friendly presentation, is a testament to the authors' dedication and
+expertise. I am confident that «‘auftatat’’ will become an indispensable tool for scholars
+seeking to excel in their academic and research pursuits, contributing meaningfully to the
+growth and evolution of the AY USH sector.
+
+Dr. Rajiva Kumar Rai
+Head R&D - Healthcare
+Emami Ltd., Kolkata (W.B.)
+============================================================
+PAGE 9 of 785
+============================================================
+idhi Sharma, are
+sive experience in
+I data. Witha clear
+
+ied this book to be
+
+optional. This book
+
+testing, regression
+
+r data analysis. What
+om real-world medical
+- confidence to apply
+to meet the high
+
+Shikha Dadhich
+
+e of ‘Ayurveda (DU),
+Jaipur
+============================================================
+PAGE 10 of 785
+============================================================
+FOREWARD
+
+Ayurvedic research is evolving with a focus on modernization
+and evidence-based research. This book, written by Dr. Karunanidhi
+Sharma and co-authored by Dr. Nandeesh J. and Dr. Nidhi Devidas
+Chickramane, depicts comprehensive coverage of research
+methodology, including manuscriptology and biostatistics with
+numerical examples. It fulfills a long-felt need by lucidly providing a
+systematic approach for conducting Ayurvedic research.
+
+Dr. Prashant Shankar Hegde
+
+Ph.D. (IIT Madras)
+
+Head Discovery Sciences and Consumer Insights
+
+Consumer Evaluation Centre, Himalaya Global Research Centre, Dubai, UAE
+Ex-Head R&D, Paramount Cosmetics India Ltd., Bengaluru, Karnataka, India
+
+_ Ex-Head R&D, Transformative Learning Solutions (theAyurvedaexperience.com),
+Gurugram, Haryana, India
+
+Ex-Principal Scientist, L'Oréal India Pvt. Ltd., Bengaluru, India
+
+Ex-Research Scientist, ITC Ltd., Bengaluru, India
+============================================================
+PAGE 11 of 785
+============================================================
+PREFACE
+
+The field of Ayurveda has always been rich with ancient wisdom, but to truly harness
+trong foundation in research is essential. As practitioners
+and researchers, we have witnessed firsthand how effective research can bridge the gap
+between traditional knowledge and contemporary medical practices. Yet, the path to
+mastering research methodology and biostatistics in Ayurveda has often been scattered
+across various resources. It was this realization that inspired us to create a comprehensive
+guide that brings together these essential elements. With this vision, we present — dra4iqrar:
+Research Methodology & Biostatistics: A Comprehensive Guide for Medical Scholars.”
+
+This book is designed for postgraduate and doctoral students, researchers, and those
+preparing for competitive exams like CCRAS and various Central/State MO.
+
+We observed that a single, all-encompassing reference textbook covering research
+methodology, biostatistics, laboratory instruments, and computer basics from an Ayurveda
+perspective was lacking. Existing resources often miss practical examples and real-world
+scenarios essential for effective learning. This book bridges these gaps, offering clear
+explanations, practical examples from Ayurveda and medical research, and self-assessment
+exercises to reinforce the concepts.
+
+Section 1: Research Methodology introduces the fundamentals of research and its
+relevance to Ayurveda. It covers topics from classical research methods to advanced areas
+like-Paficavayavakya, clinical research, and intellectual property rights. Practical insights
+into scientific writing and safety in drug research are highlighted, maintaining a focus on
+both traditions and modern AYUSH practices.
+
+Section 2: Biostatistics explores the crucial role of statistics in Ayurveda and the medical
+field. It simplifies data analysis, central tendency, variability, probability, and hypothesis
+testing. Practical examples and step-by-step guides enable a clear understanding, while self-
+assessment numericals allow readers to test their knowledge.
+
+Section 3 provides practical guidance with concise notes, recent advances in AYUSH
+research, and computer basics relevant to research. It also covers journal writing and
+pieeatien, ensuring a well-rounded understanding of the research process.
+
+anna oo. i with resources like a glossary of key terms, visual flowcharts for
+stibias Gnhed sah. me Lid critical formulae. It also includes key Ayurveda
+
+? edge with modern practices.
+
+Section 5 offers Previous question papers to assist in exam preparation, helping students
+develop effective strategies for success.
+
+its potential in the modern world, as
+============================================================
+PAGE 12 of 785
+============================================================
+XI
+
+this book becomes a valuable companion for students and researchers,
+and depth in studying research methodology and biostatistics. Our aim is to
+\dy process not only accessible but enjoyable, bringing each concept to lif
+orld examples and practical applications. We believe this guide will inspire a
+
+we have made every effort to ensure accuracy and thoroughness, we humbly
+that minor errors may have slipped through. We welcome your valuable
+ons for improvement, which will be thoughtfully considered in future editions.
+2 free to share your feedback with us by connecting through www.ayurveda360.in
+ing to vaidyanandeesh@gmail.com. Your insights will help us continue refining this
+for upcoming scholars.
+express our heartfelt gratitude to everyone who directly or indirectly contributed
+book's creation. We are also deeply grateful to our book designing team Shree
+aipur and the publication cum Distribution team, Ram Ayuryed Sanskrit
+shan Co. Jaipur, under the tireless leadership of owner Mr. Rambabu
+who has devoted himself to bringing Ayurveda literature to students and the public.
+wavering commitment to preserving and promoting the ancient wisdom of Ayurveda
+cessible and many high-quality publications has been instrumental in making this
+{t is our sincere belief that this book will be a guiding light for all those pursuing
+Ayurveda, helping them achieve their academic and professional aspirations with
+
+: Dr. Nandeesh J.
+Dr. Nidhi Devidas Chickramane
+Dr. Karunanidhi Sharma
+============================================================
+PAGE 13 of 785
+============================================================
+XI
+M SYLLABUS WITH MARKS DISTRIBUTION
+
+NCIS.
+it-course code: AYPG-RLM LAQ
+-1 Research Basics Marks: (29) “s
+. search process and evidence-based medicine Yes | No
+
+(U-1) Overview of Re
+(U-2) Research methods in Ayurveda Medicine er Eee
+
+(U-3) Literature search and critical appraisal of literature Yes | Yes
+(U-4) Identification of research problem No
+(U-5) Research question and Hypothesis
+-2) Ethics and Regulatory Aspects in Research Marks: (10)
+-1) Basics of Ethics and Ethics Guidelines es Yes
+2 | (U-2) Institutional Ethics Committees Yes
+3 | (U-3) National Pharmacovigilance Program No
+(U-4) Scope and Importance of IPR and Patents No | No
+-3) Research Types- Part 1 marks: (20)
+(U-1) Different types of research
+(U-2) Qualitative Research
+(U-3) Descriptive study designs Yes
+(U-4) Observational study designs Yes
+-4) Research Types- Part 2 marks: (20)
+(U-1) Bias and ways to eliminate bias es
+(U-2) Randomized Controlled Trials
+(U-3) Non-Conventional study designs
+-5) Research Types- Part 3 marks: (20)
+
+1) Preclinical studies
+U-2) Drug research Yes
+U-3) Literary research Wes
+U-4) Development of tools Yes
+U-5) Assessment Tools oath ves
+
+z
+
+&
+
+FE
+
+|
+5
+ya
+°
+
+sla] fal
+
+re
+BEE ra
+
+2
+
+1
+2
+3
+
+eles
+| g
+° °
+@ |
+a |
+
+=
+
+s | 5
+na na
+
+a
+E
+°
+al
+a
+
+=>
+============================================================
+PAGE 14 of 785
+============================================================
+Xi
+i of Modul/Unit-course code: AYPG-RLM
+(M-6) Peas Communication marks: (10)
+
+i [erirsercpooiwing id vm [|
+[2 eA wisersion coneasenasreere (No | es | 0 |
+
+Lis ) Modul/Unit-course code: AYPG-BS — oe
+(Mel 1) Fundamentals of Statistics Marks: (10)
+ae (U-1) Fundamentals of Statistics
+
+(M-2) Probability, Probability Distributions, Sampling Techniques, and Sample Size
+Determinations Marks: (25)
+
+Se Ce
+_(M-3) Tests of significance and parametric statistical tests Marks: (25)
+
+(M-4) Non-parametric statistical tests Marks: (15)
+
+(U-1) Non-parametric methods
+
+{M-5) Disease frequency; Demography and Vital statistics Marks: (15)
+
+(M-6) Correlation and Regression Analysis marks: (10)
+a (U-1) Correlation and Regression Analysis No
+
+-ABQ- Analytical based questions.
+SAQ - Short answers questions.
+LAQ- Long answers questions.
+============================================================
+PAGE 15 of 785
+============================================================
+nica

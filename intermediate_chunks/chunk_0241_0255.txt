@@ -1,0 +1,672 @@
+# CHUNK 17/53 — Pages 241 to 255
+
+============================================================
+PAGE 241 of 785
+============================================================
+218 Research Types Pay 3
+o Process: Necessary changes are made to improve the tool's clarity, accurag
+and relevance. Adjustments are also made to ensure reliability and validity,
+
+o Example: Questions that were misunderstood by pilot participants may p,
+
+reworded, or irrelevant items may be removed to enhance focus.
+5. Field Testing
+
+o Definition: In field testing, the tool is tested on a larger sample to determing
+its performance under real-world conditions.
+
+o Process: This stage provides data on the tool's reliability, validity, ang
+usability across the broader target population. Data gathered at this stage can
+reveal how well the tool generalizes.
+
+o Example: The revised anxiety questionnaire might be administered to g
+larger group of students to assess how well it differentiates between different
+anxiety levels
+
+y Validation ensures that a research tool measures what it is intended to measure,
+producing accurate and reliable results. The main validation methods include:
+
+1. Content Validity
+
+o Definition: Content validity ensures that the tool covers all relevant aspects
+
+of the concept it is intended to measure.
+
+o Process: Experts in the subject matter review each item, assessing its
+relevance and completeness. Items may be modified or removed based on
+their feedback.
+
+Example: Mental health professionals might review an anxiety
+questionnaire for high school students to confirm that each item accurately
+s anxiety symptoms common in this age group.
+
+measure,
+
+factor analysis are used to check i!
+son with similar validated tools ™
+
+he
+ay
+
+it could be comps"
+fy with self-este™
+
+Vit
+============================================================
+PAGE 242 of 785
+============================================================
+wail
+
+peseareh
+
+Methodology & Biostatistics ONG!
+o Challenges: Proper data interpretation depends on the quality of data and the
+skill of the analyst, as incorrect analysis can lead to misleading results.
+
+Developing anew w research tool involves several stages, each of which ensures the tool is fit
+forits intended purpose:
+de Conceptualization
+
+o Definition: This is the stage where the purpose and scope of the tool are
+
+defined. The primary objective of the tool is identified, along with the target
+population.
+
+o Process: A detailed concept is created, specifying what the tool will measure
+
+and the types of data it will collect. Defining objectives helps ensure the tool
+remains focused and relevant.
+
+o Example: Ifa tool is being developed to measure anxiety in students, the
+exact aspects of anxiety (such as emotional, physical, or behavioral
+symptoms) would be clearly outlined.
+
+_ 2. Design and Development
+
+o Definition: During this stage, the structure and content of the tool are
+otek: developed, including item creation and formatting.
+
+Process: Researchers design the questions or measurements and decide on
+the tool's format (e.g., questionnaire, checklist). The language, layout, and
+scoring system are determined to ensure clarity.
+
+Example: For an anxiety questionnaire, a set of questions with Likert-scale
+responses may be created to assess various symptoms of anxiety in students.
+Testing
+
+Definition: Pilot testing involves testing the tool with a small sample
+representative of the target population to identify any potential issues.
+
+cess: Feedback is gathered from participants about the tool's clarity,
+ance, and ease of use. Any confusing items are revised based on this
+============================================================
+PAGE 243 of 785
+============================================================
+216
+
+Research Types Part 3
+
+2. Interview and Observation Tools
+
+0
+
+3. Psychometric and Diagnostic Tools
+
+0
+
+Purpose: Interviews and observations are used to collect detailed qualitatiy,
+data about participants! experiences, behaviors, or attitudes.
+
+Examples: Examples include audio recorders for capturing interviews
+structured interview guides, and checklists for observing specific behavior,
+Use: These tools are valuable in psychological and sociological studies
+where in-depth insights are required.
+Challenges: Consistency between interviewers or observers is crucial, ang
+subjectivity must be minimized to maintain objectivity.
+
+Purpose: Psychometric tools assess mental states, traits, or abilities, while
+diagnostic tools are used to detect specific conditions. )
+Examples: Common examples include depression rating scales, personality
+assessments, and diagnostic tests like the MMSE (Mini-Mental State
+Examination).
+
+Use: Such tools are critical in fields like psychology, psychiatry, and
+healthcare.
+
+Challenges: Ensuring that these tools are reliable across different
+demographics and cultures requires careful design and validation.
+
+4. Laboratory and Diagnostic Equipment
+
+0
+
+Purpose: Laboratory tools are used to analyze biological samples or measure
+physical parameters.
+
+Examples: Examples include blood pressure monitors, spectrophotometets
+for analyzing chemical compounds, and PCR machines for genetic material
+detection.
+
+Use: These tools are widely used in medical and biological research.
+
+Challenges: Equipment must be regularly calibrated, and trained person"!
+
+e required to ensure accurate and consistent measurements.
+============================================================
+PAGE 244 of 785
+============================================================
+jn Methodology & Biostatistics
+
+221
+O Test-Retest Reliability: The tool is administered at different times to
+
+the same subjects, and the results are compared to ensure stability
+over time.
+
+O Inter-Rater Reliability: Consistency between different raters is
+checked ifthe tool relies on subjective judgment.
+4, Accessibility and Practical Considerations
+
+o Explanation: Practical aspects, such as cost, administration time, and
+availability, should be assessed. Some tools may be free to use, while others
+may require licensing fees or specialized training.
+
+Example: In studies with limited resources, a low-cost tool or an open-
+access option may be preferred to reduce expenses.
+5, Examples of Widely Used Assessment Tools
+
+o PHQ-9 (Patient Health Questionnaire-9): Used for screening depression
+ina variety of settings, typically among adults.
+
+GAD-7 (Generalized Anxiety Disorder-7): Employed to assess levels of
+anxiety.
+
+MMSE (Mini-Mental State Examination): Often used for cognitive
+assessment, particularly in older adults.
+
+SF-36 (Short Form Health Survey): Measures quality of life across
+multiple health dimensions.
+cee, cern tere 4 deo ah fraatian ahizaa ae & fae
+ee cece et
+FAA oh fee SoA PaaU AIA F, Balch SATS SH aia STH OTT Set THA HAF wee
+Frieda sik Fethiep sono arate feta an fears vReatal an sree el a fae oe
+Sia #, 9a Baere a cafes Wer) VATE STANT, BA THAT Tiree sik Hiss Hal,
+pr Rereeroen are ere vette Fase ara &, Sra Ser fAgersor se Ta SPSS se R, SAI
+fie H oftafta wea 21 sae fama aT F sare, fesrga, wate Wat, Ga,
+miter Ba #1 fate aera F hee Aferfedl, checee Afefeal, sik srgeften stated
+Sara ® anf ae aftteerat feper ST ae fH sa Ales ATT ME Hed eI faerie
+
+Fae aft fara feren TAT arf! sarecnr & ferw, PHQ-9 saRTE Bl Sia & ferw Bik
+aa Sota Bh fea SATIS BH AY BAIT (EU STAB |
+============================================================
+PAGE 245 of 785
+============================================================
+ae |
+
+220 Research Types Part
+
+By following these detailed stages and validation methods, reliable and accur,
+research tools can be created. These tools enhance the quality of data collected in reseg,
+contributing to valid and meaningful findings across various fields.
+
+tg
+ch,
+
+The process of selecting an appropriate assessment tool is fundamental to ensuring that
+data collection is accurate, relevant, and valid. This process involves severa] ke
+considerations, each aimed at aligning the tool with the study's goals, target population, and
+specific data requirements.
+
+1. Definition of Study Objectives
+
+o Explanation: The objective of the study should be clearly defined at the
+outset. What is to be measured must be carefully considered, whether jj,
+mental health, physical health, behavior, or another variable.
+
+o Example: In a study focused on stress, it would be important to identify
+whether symptoms of anxiety or depression are to be assessed, Ay
+appropriate tool, such as a standardized anxiety or depression scale, shoulq
+then be selected based on this objective. y
+
+2. Consideration of the Target Population
+
+o Explanation: The characteristics of the target population should be
+considered to ensure that the tool is suitable. Different populations—such as
+children, adults, or culturally specific groups—may require tools that are
+adapted to their particular needs or language.
+
+o Example: A tool like the Patient Health Questionnaire-9 (PHQ-9), whichis
+used to assess mental health, is typically designed for adults. If adolescents or
+culturally diverse groups are involved, adaptations may be needed to ensure
+relevance and comprehensibility.
+
+3. Evaluation of Validity and Reliability
+
+© Validity: The tool's accuracy in measuring the intended construct should be
+confirmed through various types of validity testing:
+
+O Content Validity: This ensures that all aspects of the concept a
+
+represented in the tool. Experts are often consulted to verify
+relevance and coverage of the tool's content.
+
+J Criterion Validity: Here, the tool is compared to established
+
+_ standards or used to predict relevant outcomes, ensuring it aligns well
+with the construct.
+
+/3 The tool's consistency over time and across different sett!
+
+ied, Common methods include:
+
+ngs
+============================================================
+PAGE 246 of 785
+============================================================
+Methodology & Biostatistics
+
+ft a 219
+2, Criterion Validity
+| ei 0 Definition: Criterion validity checks if the tool correlates with or can predict
+_.____ relevant outcomes,
+
+o Types:
+f O Concurrent Validity: Assesses wh
+existing, validated measures,
+
+O Predictive Validity: Checks if
+related to the construct,
+
+. -o Example:
+
+ether the tool aligns with
+
+the tool can predict future outcomes
+
+An employee burnout scale would be tested for concurrent
+validity by comparing it with a known job stress scale and for predictive
+____ validity by assessing if high burnout scores predict turnover rates,
+
+Reliability Testing
+
+© Definition: Reliability testing ensures that the tool produces consistent and
+Stable results over time.
+o Types:
+
+O Test-Retest Reliability: Measures stability over time by
+
+administering the tool to the same participants twice and checking for
+consistency.
+
+O Inter-Rater Reliability: Ensures consistent scoring between
+different raters.
+
+oO Internal Consistency: Confirms that all items measure the same
+- construct, typically using Cronbach's alpha, which is a reliability
+coefficient and a measure of the internal consistency of tests and
+measures
+
+le: An anxiety questionnaire might be re-administered to the same
+two weeks after the first test to check for consistency in responses,
+
+ered from experts or participants, verifying
+propriate,
+
+‘anxiety questionnaire to confirm that, at
+symptoms of anxiety.
+============================================================
+PAGE 247 of 785
+============================================================
+Module -6
+
+Learning Outcome:
+
+Master communication skills for presenting research, including
+writing proposals, dissertations, and journal articles, and following
+ethical guidelines in publication.
+============================================================
+PAGE 248 of 785
+============================================================
+eteol & Biostatistics 223
+Me mae AMASTE (National Ayurveda Morbidity Codes & Standard Terminologies
+
+Electronic)
+ae Definition: NAMASTE is an initiative aimed at creating standardized
+terminologies and diagnostic codes for Ayurveda, supporting the
+documentation and research of traditional medicine.
+
+o Importance in Traditional and Integrative Medicine: By providing
+_ standardized codes, NAMASTE enables consistent documentation and
+research, bridging Ayurveda with modern healthcare systems.
+
+9 Example: Conditions like “Amlapitta” (acid-peptic disorder) are coded in
+
+NAMASTE, allowing Ayurveda practitioners to document it in line with
+_ international standards for electronic health records.
+
+ne selection of assessment tools involves careful evaluation to match the tool with
+objectives, target population, and practical considerations. Standard
+ogies, such as WHO, ICD-11, DSM-5, and NAMASTE, are applied to ensure
+y and clarity in both clinical and research contexts. By following these steps and
+dardized terms, accuracy and comparability in research and healthcare are
+============================================================
+PAGE 249 of 785
+============================================================
+222 ‘Research Types Patt 3
+
+Standard terminologies are essential to maintaining consistency and clarity in research an
+healthcare, as they provide universally recognized definitions and classifications. Some of
+the key standard terminologies include WHO, ICD-11, DSM-S, and NAMASTE.
+
+1. WHO (World Health Organization)
+
+o Definition: The World Health Organization is recognized globally for its ro),
+in setting health standards, guidelines, and international policies. Healtp,
+related protocols, such as disease prevention and management strategies, ar,
+developed by WHO and are used worldwide.
+
+o Application in Research and Healthcare: The WHO's standards are oftey
+adopted in research studies, health assessments, and treatment plans to
+ensure a global alignment in health practices.
+
+o Example: The International Classification of Diseases (ICD), created by
+WHO, is employed globally by healthcare providers and researchers to
+categorize and monitor diseases.
+
+2. ICD-11 (International Classification of Diseases, 11th Revision)
+
+o Definition: ICD-11 serves as the 11th edition of the WHO's classification
+system, encompassing all recognized diseases, conditions, and causes of
+death.
+
+o Purpose in Clinical Practice and Research: This classification system is
+utilized for consistent disease diagnosis, health record management, and
+_ international reporting.
+_o Example: ICD-11 provides codes like “8A60” for Major Depressive
+_ Disorder, which are used in patient records and research studies to ensut?
+consistent disease categorization.
+
+i iagnostic and Statistical Manual of Mental Disorders, Fifth Edition)
+
+ion: DSM-S, published by the American Psychiatric Associatio"
+ides standard criteria for diagnosing mental health conditions.
+
+| Health Assessment and Research: This manual is wide!)
+ensure consistent diagnostic practices and is oft”
+m uniformity in mental health definitions.
+
+Depressive Disorder in DSM-5 include
+jich ensure that diagnoses are made
+ve
+============================================================
+PAGE 250 of 785
+============================================================
+a
+
+search Methodology & Biostatistics 7
+Ne ead Objective: The central aim of the study (e.g., evaluating the efficacy of an
+Ayurveda formulation).
+
+Re!
+
+o Secondary Objectives: Additional goals that support the primary objective (e.g.,
+assessing the impact of treatment on secondary outcomes like quality of life).
+4. Hypotheses
+The hypotheses provide a testable statement that predicts the outcome of the research:
+o Null Hypothesis (Ho): There is no significant effect of the Ayurveda intervention
+compared to the control.
+O Alternative Hypothesis (H): The Ayurveda intervention has a significant effect on
+the outcomes being measured.
+5, Methodology
+The methodology is the most critical part of the synopsis, outlining in detail how the research
+will be conducted. It should include the following elements:
+a. Study Design
+Clearly describe the type of study, whether it's an observational study, randomized
+controlled trial (RCT), or another format. For clinical trials, specify the phases and any
+blinding or masking techniques used.
+b. Randomization Table
+A randomization table is essential when conducting randomized controlled trials. It
+ensures that participants are randomly assigned to different groups, such as a treatment
+group oracontrol group, which helps eliminate bias in the study.
+Example of a Randomization Table:
+
+| Participant 1D | Group Assigned (A/B) |
+aa il
+
+ion enhances the credibility of the results by ensuring that differences between
+due to the intervention rather than pre-existing factors.
+
+ple provides a preview of how the data will be presented after it is collected. It is
+rganizing data in tables that display variables such as outcomes, participant
+tatistical measures.
+
+Dummy Table for Pain Scores:
+============================================================
+PAGE 251 of 785
+============================================================
+226 Research Communicas
+O Institutional Approval: A synopsis is typically the first document Tevieweq ion
+academic supervisors and ethics committees. It must, therefore, succinctly co
+
+the research idea while highlighting its relevance and feasibility.
+
+O Funding and Support: Funding agencies often require a synopsis as part of of
+applications. A well-crafted synopsis demonstrates the researcher's competence uf
+the project's value.
+
+DVey
+
+O Guidance for Researchers: The synopsis acts as a blueprint, keeping the Tesearch
+focused on the primary objectives and planned methods throughout the study, ‘
+
+In Ayurveda research, where traditional knowledge intersects with modern scienc, j
+synopsis must balance the classical and contemporary approaches, justifying the researc} in
+both realms.
+
+3. Structure of a Synopsis
+
+A well-prepared synopsis is essential for providing a clear, concise, and structure
+overview of a research project. For Ayurveda researchers, it should reflect both traditiona|
+knowledge and modern scientific methodologies. The synopsis must outline the researc)
+objectives, methodology, timeline, and expected outcomes, and it should also include
+essential planning tools like randomization tables, dummy tables, Gantt charts, and
+budgets to ensure proper project management and transparency.
+1.Title
+
+The title should clearly reflect the specific focus of the research, including both Ayurvet:
+
+concepts and modern scientific terms. It should be concise and precise, indicating the nature
+of the study.
+
+2. Introduction
+
+The introduction sets the stage for the research and provides the rationale behind the study. !
+
+| Background: Present the Ayurveda understanding of the condition or treatmet
+_ citing classical texts (e.g., Carakasamhita, Sushrutasamhita), and also tv!"
+empora y scientific literature.
+
+: Identify the knowledge gap or unresolved issue in cut”
+============================================================
+PAGE 252 of 785
+============================================================
+to Synopsis Writing
+
+opsis is a condensed version of the research protocol, typically required as part
+subm issions for research projects, such as theses, dissertations, or proposals for
+cal or funding approvals. In the context of Ayurveda research, a well-written
+
+ily reflects the foundational Ayurveda principles but also integrates modern
+
+of the study's objectives, rationale, methodology, and expected
+: audience for the synopsis often includes institutional review boards,
+s, clarity and precision in presenting both Ayurveda and modern
+
+of a Synopsis
+e of a synopsis
+
+is to provide a clear and concise overview of the
+============================================================
+PAGE 253 of 785
+============================================================
+230
+
+Research Communica
+io
+10. References
+
+The reference section must include all sources cited in the synopsis, including Ayurye
+
+texts, modern clinical studies, and other relevant literature. A standardized citation sh
+(e.g., APA, Vancouver) should be followed. .
+
+Common Challenges in Synopsis Writing
+
+O Balancing Ayurveda and Modern Terminology: One of the key Challenges i
+ensuring that both classical Ayurveda concepts and modern scientific terms ate
+clearly and accurately presented. The synopsis should speak to both traditiong|
+scholars and modern scientists.
+
+O Clarity and Conciseness: Writing a synopsis requires distilling complex Tesearch
+ideas into a succinct format. Avoid jargon and ensure clarity in objectives and
+methods, ensuring that the study's significance is communicated effectively.
+
+QO Justification of Methodology: Given that Ayurveda often employs individualize,
+treatments, justifying a standardized intervention for a clinical trial can },
+challenging. The methodology must clearly explain how the intervention aligns with
+Ayurveda principles while meeting modern research standards.
+
+Key Differences between Research Protocol & Synopsis:
+
+Aspect Research Protocol Synopsis
+
+Length Comprehensive and detailed Concise and brief (usually a few
+(can be lengthy) | pages)
+Content Detailed plan covering all aspects || Summary of the key components |
+[ of the research of the research |
+
+_ Blueprint for conduction the Snapshot for review or approv'!
+research . purposes |
+iat
+
+Ethics committees, regulatory Academic supervisors, thes's |
+committees, review boards
+
+High-level overview, less detailed
+
+For initial submission "|
+approval J
+
+5
+============================================================
+PAGE 254 of 785
+============================================================
+h Methodology & Biostatistics
+A chart helps visualize the progress of the study and ensures that tasks are completed
+time:
+LE xpected Outcomes
+The expected outcomes should reflect both Ayurveda and scient
+section predicts what the study will likely show:
+
+oO Primary Outcome: Improvement in the primary condition being studied, measured
+by both Ayurveda parameters (¢.g., dosha balance) and modern clinical markers
+(e.g., reduction in pain scores).
+
+ial Secondary Outcomes: Additional improvements, such as enhanced quality of life
+reduced inflammation, or improved mobility,
+
+The expected outcomes provide insight into the potential clinical relevance and scientific
+contributions of the research.
+
+8. Budget
+The budget section outlines the estimated financial costs of the research. It must cover all
+necessary expenses, including personnel, materials, and other costs.
+
+Example ofa Budget Table:
+
+| Item Estimated Cost (INR)
+| Ayurveda Formulations 20,000
+
+L 50,000
+10,000
+
+229
+on
+
+ific perspectives. This
+
+| Statistical Software (SPSS) | 15,000
+
+eous [ 5,000
+
+1,00,000
+| a
+
+ear and detailed budget ensures that all aspects of the research are well-planned
+
+nsiderations
+ibes the ethical guid
+‘onsent: The proce
+ed, ensuring tha
+ry: Explain how participant d
+5; Mention approval from t
+atory bodies.
+
+elines that will be followed in the study:
+
+ess for obtaining informed consent from participants
+t they are fully aware of the study and their rights.
+
+ata will be protected to maintain privacy.
+
+he Institutional Ethics Committee (IEC)
+============================================================
+PAGE 255 of 785
+============================================================
+228 Research Communicati,
+‘ A Week 4 Score || Week
+Baseline Pain Score eek 8 Scor,
+Group N (mean + SD) ae (mean + SD) | (mean + SD)
+
+Treatment A Gio 1.2 4340.8 Ae 2.1406 |
+|
+Control B [50] 6.3 1.1 || 5.8+1.0 5.1409 |
+
+This helps the research team stay organized and ensures that the data is presenteq ina |
+
+consistent and interpretable manner.
+
+d. Sampling Method
+
+Detail the sampling method, including the sample size calculation and the criteria f,
+
+inclusion or exclusion of participants. In Ayurveda research, special attention should h,
+
+given to prakriti (constitution) and dosha imbalances when selecting participants.
+
+e. Outcome Measures i
+
+Define the primary and secondary outcomes. For Ayurveda research, it's important to
+
+balance traditional Ayurveda parameters (¢.g., dosha balance, symptom reduction) with
+
+modern clinical outcomes (e.g., pain scores, biomarkers).
+
+f. Statistical Analysis
+
+Outline the statistical tests that will be used to analyze the data. Common tests include t-tests, .
+
+ANOVA, and chi-square tests. Mention the software (e.g., SPSS, R) that will be used and the |
+
+significance level (e.g., p<0.05).
+
+6. Gantt Chart
+A Gantt chart is a project management tool that visually outlines the timeline of the
+
+research project. It shows when each phase of the research will start and end, helping to track |
+
+progress and ensure that the study remains on schedule.
+
+Example ofa Gantt Chart:
+
+Month 4||Month 5 Month 6

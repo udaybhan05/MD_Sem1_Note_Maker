@@ -1,0 +1,697 @@
+# CHUNK 28/53 — Pages 406 to 420
+
+============================================================
+PAGE 406 of 785
+============================================================
+Methodology & Biostatistics 381
+A point estimate is a crucial concept ; pith on
+
+a. ; pt in statistics, providing a single-value
+
+apport pee ition parameter based on sample data. However, eee doesn't
+
+wnt for the possible error or uncertainty, it is often accompanied by interval estimates for
+
+more comprehensive understanding of the population characteristics.
+
+{ Point Estimate Um wifersta ari @ St fereh arate sercicoar erften aor Bath ASAT A
+| ee, Sa fe TINT, BGT, aT Fata eresiles, ae ara aAfaPacren aT ale set afte el eH
+
+air Tel AAT, Fafou Fa Wa: Confidence Intervals % ara gated fren sae aife AGA Ht
+
+feral aA ate FHT See Sree Pape ST S|
+
+Res
+
+us analyze the concept of standard error with a simple, everyday example. Imagine
+sarcher estimating the average number of hours students at a large university spend
+ing each day. Instead of surveying every student, researcher takes multiple samples of
+and calculate the average study time for each group. For example, in one sample,
+age study time might be 4.5 hours, while in another, it could be 4.2 hours. These
+will vary slightly from sample to sample, but if the average is taken of all samples,
+ely be very close to the true population mean.
+
+th e key question is:
+
+ow precise is the sample mean in estimating the true population mean? This is
+c cept of standard error comes in. The standard error (SE) measures the
+which the sample mean estimates the population mean. The smaller the
+ser the sample mean is likely to be to the true population mean.
+
+a to a medical context. Imagine a clinical researcher
+to determine the average systolic blood pressure of patients in a
+ssible to measure every patient, the researcher takes multiple
+yal ‘ents each time and calculates the average systolic blood pressure
+ple, the average might be 130 mmHg, while in another sample, it
+
+earcher knows that the sample means will vary from sample to
+ow much precision these sample means have in estimating the
+vhere the standard error is useful. The standard error tells
+there is in the sample means and how close the sample
+e systolic blood pressure ofall patients.
+
+sre a doctor is estimating the average cholesterol
+«ring cholesterol levels of the entire population, the
+ating the average cholesterol level for each sample.
+be 195 mg/dL, while in another sample, it
+the doctor understand how precise these
+
+terol level for the entire population.
+
+1e clo
+s apply this ide
+============================================================
+PAGE 407 of 785
+============================================================
+Ss
+
+380 Probability, Probability Distributions, Sampling Techniques, and Sample Size Detemy
+Key Point Estimates: ; Nat
+¢ Sample Mean (x): Used as a point estimate of the population mean (u\mup ),
+* Sample Proportion (p ): Used as a point estimate of the population proportion (Ppp
+* Sample Variance (s’): Used as a point estimate of the population yay,
+62\sigma’202 ).
+
+Explanation:
+In statistical analysis, we often do not have access to the entire population data. Insteaq
+use sample data to draw conclusions about the population. A point estima
+straightforward method of doing this by calculating a specific value from the sampl
+serves as an approximation of the true population parameter.
+
+‘example: — Cee
+- Ifwe collecta sample of 100 students' test scores, we can compute the sample mean,
+_ This meanis the point estimate of the true mean test score of the entire populations;
+
+Aang (
+
+te is
+e, Which
+
+mate provides a single best guess for the population
+
+timate is unbiased, meaning that on average, it equalstte
+or instance, the sample mean is an unbiased estimator!
+
+it has the smallest possible variance among
+is expected to be close to the true value mor
+
+4 ; he
+ry lack information ale ft
+ice, point estimates - ot
+ervals), which provide
+============================================================
+PAGE 408 of 785
+============================================================
+hh Methodology & Biostatistics 385
+i . Ifa confidence interval is narrow, it means the estimate is precise. If it's wide, the
+estimate is less certain, and more data may be needed to improve precision.
+merical Example 2:
+is take a second example. Suppose a study aims to estimate the average cholesterol level
+population. The sample mean cholesterol level is 200 mg/dL with a standard deviation
+45 mg/dL from a sample of 64 patients. Calculate a 95% confidence interval for the
+pulation mean.
+
++ Step 1: Compute the standard error (SE): O__ 15 _1 975
+
+va sien ;
+
+Step2: Determine the Z-value for 95% confidence (Z=1.96).
+‘Step 3: Construct the confidence interval:
+
+= 200+(1.96x1.875)=200+3.675
+herefore, the 95% confidence interval is from 196.325 mg/dL to 203.675 mg/dL.
+we are 95% confident that the true average cholesterol level of the population
+96.325 mg/dL and 203.675 mg/dL.
+e of Confidence Interval
+intervals are a vital tool in statistical inference. They help researchers:
+
+ertainty in estimates.
+range of possible values for the population parameter, offering more
+ion thana single point estimate.
+ions witha defined level of confidence (e.g., 95% or 99%).
+confidence intervals guide researchers in understanding whether a
+tion has a meaningful effect. They help assess whether the results are
+
+Pressure Study
+s that the average systolic blood pressure ina population is 140 mmHg with
+of 15 mmHg. The doctor takes a sample of 50 patients and finds that the
+sure in the ee is 135 mmHg. We want to test whether this
+
+pothesis Testing
+lic blood pressure is 140 mmHg.
+
+i blood pressure is different from
+============================================================
+PAGE 409 of 785
+============================================================
+a |
+
+384 Probability, Probability Distributions, Sampling Techniques, and Sample Size Determing
+
+tion
+Definition of Confidence Interval
+
+A confidence interval (CI) is a range of values that is likely to contain the Population
+parameter (such as the mean) based on the sample data. It is often associated With a
+confidence level, such as 95%, which indicates that we are 95% confident that the true
+population parameter lies within the interval. The confidence interval Provides more
+information than just the point estimate (e.g., the sample mean), giving us a sense of how
+much uncertainty there is in our estimate.
+
+Formula for Confidence Interval
+
+Cl=X+Z,xSE
+
+R
+
+S)
+
+¢ Where:
+¢ Xisthe sample mean.
+
++ Z, isthe critical value from the Z-distribution for the desired confidence level (e.g., 1.96
+2
+
+for 95% confidence).
+
+* SEis the standard error, which measures the precision of the sample mean in estimating
+the population mean.
+
+Numerical Example 1:
+
+Scenario: The sample mean weight of 100 patients is 70 kg with a standard deviation of 8kg.
+Calculate a 95% confidence interval for the population mean.
+
+* Step 1: Compute the standard error (SE): SE a need 0.8
+n
+
+100
+* Step2: Determine the Z-value for 95% confidence (Z=1.96).
+* Step3: Construct the confidence interval:
+Cl = 70 + (1.96x0.8) = 70+1.568
+Therefore, the 95% confidence interval is from 68.432 to 71.568.
+This means we are 95% confident that the true average weight of the population lies betwee”
+68.432 kg and 71.568 kg,
+
+Interpreting Confidence Intervals
+A confidence interval provides a range within which the true population paramet®! "|
+
+likely to fall. In practice, it helps researchers and medical professionals assess the
+uncertainty associated with sample estimates and make informed decisions.
+
+For example, in medical studies:
+
+s
+* Ifthe confidence interval for a new drug's effect size does not include zero th
+Suggests that the drug has a statistically significant impact.
+============================================================
+PAGE 410 of 785
+============================================================
+b Methodology & Biostatistics 383
+
+Vn
+g=1.5Hours , n=S0
+
+oe) =15_» 0.21 hours
+50. 7.07
+
+becomes
+
+sulation, reducing variability in the sample means.
+Insight:
+
+Alarge sample size reduces standard error, resulting in more precise estimates.
+
+in Confidence Intervals and Hypothesis Testing
+
+tandard error plays a critical role in constructing confidence intervals and
+othesis tests. For example, when calculating a 95% confidence interval for
+mean, the standard error helps determine the range of values within which the
+ean is likely to fall.Similarly, in hypothesis testing, the standard error helps
+s whether the observed sample mean is significantly different from a known
+
+d population mean.
+
+e standard error is a critical concept for understanding the precision of
+‘ | estimating population parameters. Whether estimating blood pressure,
+or average study time, the standard error helps researchers gauge how
+. mean is to the true population mean. Asmaller standard error means more
+of the estimate, while a larger standard error suggests more
+
+ion. Understanding and applying the concept of standard error is
+4 y data analysis and high-stakes medical research.
+
+cag (Be attra) 3 Peo sy eater @, sit wow et population &
+ma hg fee a ae aT 8 FR FA-A sample HI STH
+============================================================
+PAGE 411 of 785
+============================================================
+a
+
+388 Probability, Probability Distributions, Sampling Techniques, and Sample Size Determ,
+©. The Poisson distribution is often used for count data, like the num
+patient visits to a hospital.
+¢ Implication: Researchers should be aware of these alternative distributig
+consider using them when the data do not meet the assumptions of normal
+ensures more accurate modeling and interpretation of results.
+
+Nation
+
+ber of
+
+NS g
+
+ty. This
+
+5. Small Sample Sizes:
+
+¢ Issues with Small Samples: The Central Limit Theorem (CLT) states that With large
+enough sample sizes, the sampling distribution of the mean will approach a normal
+distribution, even if the original data are not normal. However, small Sample sizes
+may not sufficiently approximate normality. In medical studies with smal] Patient
+populations, such as rare diseases, the CLT may not apply, and the data Might not
+resemble a normal distribution.
+
+¢ Implication: For small sample sizes, non-parametric tests, such as the Mann.
+Whitney U test or the Wilcoxon signed-rank test, which do not assume normality,
+may be more reliable for analyzing the data.
+
+Thus, Relying solely on the normal distribution in medical research can be limiting
+data do not meet the assumptions of normality. Recognizing when the data deviate from
+mal distribution and being open to alternative statistical methods, such as non-
+ests or other probability distributions, can lead to more accurate and meaningful
+This flexibility is crucial in fields like healthcare, where data complexity
+more nuanced approach to statistical analysis.
+
+ae eet Ser seem @, fretl areafees population tarfiex aa at aa
+Ma Ha at shafstaa cr street He Gena B1 saree 3 fr, 95%
+@ f ore ga wien a aE ER Sawa Te, a 95% dasa Fats
+1 fate sqderat a, aise gaa ye anal Hace ee 2 A
+ar 6 Gel fig sa a aftr arte ver He 8, se
+4, siete geae ofomit a feaadiaat a ee
+============================================================
+PAGE 412 of 785
+============================================================
+ws
+
+b Methodology & Biostatistics 387
+example could be income levels among patients in a healthcare study, where a small
+number of individuals carn significantly more than others, creating a right-skewed
+distribution.
+
+Rare Diseases and Extremes: In research dealing with rare diseases or extreme
+medical conditions, the data might exhibit extreme values rather than clustering
+around a central point, violating the assumptions of normality. For instance, the
+distribution of blood sugar levels in a diabetic population could show more extreme
+cases than the average, leading to a skewed or bimodal distribution.
+
+. Implication: Applying the normal distribution to these datasets could result in
+jnaccurate conclusions. Researchers might incorrectly estimate probabilities or
+make poor inferences if they fail to recognize that their data do not follow a normal
+distribution.
+
+2, Assumption of Symmetry:
+
+. Inherent Symmetry in Normal Distribution: The normal distribution assumes
+symmetry, meaning that data on either side of the mean are mirror images. However,
+medical data often lack this symmetry. For instance, in survival analysis (e.g., cancer
+
+studies), the time until death may not be symmetrically distributed. Most patients
+might survive for a few years, but some might live significantly longer, leading to
+
+-right-skewed distributions. This creates challenges when using tools based on the
+
+‘normal distribution, such as confidence intervals or hypothesis testing, which
+
+assume symmetrical data.
+
+Implication: When data are skewed, researchers should consider transformations or
+
+on-parametric methods, which do notrely on the assumption of normality.
+
+ce of utliers:
+
+‘Medical Data: Medical datasets often contain outliers, which are
+data points that significantly deviate from the rest of the data. For example,
+holesterol levels, an individual with extremely high cholesterol might
+The normal distribution is sensitive to outliers, meaning that these
+an distort the mean and standard deviation, leading to biased results.
+
+ch cases, it might be necessary to use robust statistical methods or
+t for outliers, as relying solely on the normal distribution
+
+Medical Research: When data do not fit a normal
+models may be more appropriate, For example:
+============================================================
+PAGE 413 of 785
+============================================================
+386 Probability, Probability Distributions, Sampling Techniques, and Sample Size Determinatin
+Step2: | Computethe Standard Error
+The standard error (SE) tells us how much the sample mean might vary from the
+
+population mean.
+
+Cras sas EO.)
+thetormulais: SE= a
+Where:
+
+* o=15mmHg (population standard deviation).
++ n=50(sample size).
+
+15
+SE=—~=2.12mmH
+e150 4
+
+_Step3: Calculate the Z-value (Detailed explanation is to be learnt in the chapter on
+Parametric& Non-Parametric Tests)
+
+SE
+
+tion in statistical analysis, especially in
+limitations. The normal distribution is 4
+cand bell-shaped, where most data points
+especially in the medical field, follow this
+siderations to keep in mind:
+
+texts, data may be skewed or have
+mple, skewed data is common
+patients recover within a short
+
+yr netrical distribution. Anothet
+============================================================
+PAGE 414 of 785
+============================================================
+ch Methodology & Biostatistics 391
+another case, consider a study on the concentration of active ingredients in medicinal
+used in Ayurveda. Testing every single plant in a region would be costly and time-
+ming, so researchers would select a sample of plants that they believe represents the
+ulation, ensuring that the results are reliable and informative. Through proper sampling
+iques, researchers can ensure that the findings reflect broader trends in plant
+tions.
+ition and Sample: Concepts and Definitions
+ts of population and sample are central to understanding sampling methods.
+ulation: The population in a research context refers to the entire set of
+dividuals, items, or phenomena that the researcher is interested in studying. In
+eda research, this could include a wide range of subjects depending on the
+question. For example:
+ents: A study on the efficacy of an Ayurveda treatment for diabetes may
+ider all diabetic patients as the population.
+nal plants: If the study aims to evaluate the properties of a particular
+inal plant, the population could be all plants of that species found in a
+gion.
+ion In research on different Ayurveda formulations, the population
+
+de all available formulations or variations of a specific preparation.
+le is a smaller, representative group selected from the population.
+this subset to accurately reflect the characteristics of the overall
+s allows researchers to draw conclusions about the population based
+data. For example:
+of a new Ayurveda remedy, instead of testing every patient
+condition, researchers might select a few hundred patients
+hospitals or clinics to represent the broader population.
+study, researchers might take a sample of 200 plants from a
+the potency of their medicinal compounds, using this sample
+izations about the entire forest's plant population.
+is ensuring that the sample is representative of the population,
+ity of characteristics found in the overall population,
+
+‘health status.
+
+advantages, especially in fields like Ayurveda, where
+impractical due to constraints such as time, cost, and
+ges, with examples to illustrate their importance:
+
+HF Ma:
+
+resources. Studying an entire population can be
+
+y
+============================================================
+PAGE 415 of 785
+============================================================
+SAMPLING &
+SAMPLE SIZE
+
+eee eee
+
+lity) sampling aaah and their specific applications
+pling methods such as simple random,
+
+le sizes based on different scenarios,
+and proportions, as well as estimating
+
+ce level, and margin of error in
+
+olves selecting a subset of individuals or items, known as a sample, from 4
+on to draw conclusions or make generalizations about the population. 0
+arch, for instance, studying the entire population of patients or plants is ofte”
+to constraints such as time, cost, and logistics. Therefore, sampling
+gather data from a manageable group that accurately reflects the entif®
+for valid genexalizations.
+a study aiming to assess the effectiveness of a new Ayurveda
+ment on reducing stress. While it would be ideal to study eve"Y
+in India, it would be extremely challenging due to the country’s |
+id, searchers can choose a representative sample of patien's |
+S, and age groups. The results derived from this sample
+============================================================
+PAGE 416 of 785
+============================================================
+thodology & Biostatistics 389
+ne average height of 16 randomly selected trees is found to be 25 meters, and the
+andard deviation is 3 meters. Calculate the standard error of the mean height of
+e trees.
+ry's quality control department samples 50 products and measures the
+ts. Ifthe sample mean weight is 150 grams and the sample standard deviation is
+, what is the standard error of the mean weight?
+inical trial, a sample of 64 patients is tested for a new drug's effectiveness. The
+tion in blood pressure is 12 mmHg, with a standard deviation of 4 mmHg.
+the standard error of the mean reduction in blood pressure.
+measures the cholesterol levels of 36 patients after a dietary intervention.
+ple mean cholesterol level is 190 mg/dL, and the standard deviation is 25
+is the standard error of the mean cholesterol level?
+her measures the heart rates of 49 participants after a physical
+The average heart rate is 85 beats per minute with a standard
+nute. Calculate the standard error of the mean heartrate.
+data on the lung capacity of 30 patients with respiratory
+lung capacity is 4.5 liters, and the standard deviation is
+
+50 patients receives a new medication
+m in blood sugar levels is 10 mg/dL,
+the standard error of the mean
+============================================================
+PAGE 417 of 785
+============================================================
+394
+
+Probability, Probability Distributions, Sampling Techniques, and g,
+
+Key Methods:
+
+4,
+5.
+
+1, Simple Random Sampling
+ok
+3
+
+Systematic Random Sampling
+
+. Stratified Random Sampling
+Cluster Sampling
+Multistage Sampling
+
+Simple Random Sampling
+
+.
+
+ample Sizg Det
+
+Systematic Sampling
+
+ron
+
+Stratified Sampling
+
+acio:
+| Probability
+Sampling
+
+| Methods
+Bacio:
+fas)
+
+Peto
+
+mm |
+
+1.Simple Random Sampling Phase 1
+
+- Phase 2 Phase 3
+In simple random sampling, every individual in the population has an equal °
+
+of being chosen. It is typically con
+other unbiased selection tools,
+homogeneous populations,
+General Example:
+
+Imagine a teacher who wants to sel F 30 for ad
+Pe ect S students from a class of 30 10
+competition. She writes each student's nam i i ina box!
+then draws 5 s. Ev € on a slip of paper, mixes them up
+
+cauleienaie, ery student has an equal chance of being selected, ensuris ™
+
+Ayurveda Research Example: ,
+Consider a study evaluating the effectiveness ofan Ayurveda nasya therapy for headae |
+
+the researchers have a list of 1,000 pati ; eal
+
+a patients suffering from headaches, they can ¥S°*
+number generator to select 100 patients from the li ir trial. Each patient has"
+probability of being selected, making the sample epee ok he beat po"
+
+: making the samy i larger pop
+headache sufferers, ig ple representative of the larg
+
+ducted using random number generators, drawing!
+This method is best suited for relatively sm!‘
+============================================================
+PAGE 418 of 785
+============================================================
+1odology & Biostatistics 393
+_ The researcher decides to use stratified random sampling. First, they stratify the
+opulation based on severity of liver disease (mild, moderate, and severe). Then,
+ney randomly select patients from each group, ensuring that each severity level is
+priately represented in the study. By doing this, the researcher ensures that the
+S reflect the impact of the treatment across different levels of liver disease,
+Oving the study's validity. ;
+Se Neale Sr Us saws cea @, ot ehermaisil a aS oranda ww waa sree
+&, fred adie sik aertia frend fara sr aa ae fears oo argde wile
+
+sit earaertte aisareat 3 cpr yo ara a teres aor oa: Sa at
+SSE et Sa 2, aT, aH st gaa ae 2, sik Aes vile as we oe
+a TES ert F crera ait aaa a cera, Caseieha, Bk Hara feat
+PL TEM So Tf 81 eienes ten aula fits saangt @ aia vA
+anfed sit aante wr a Sta sie He 8 gem sar 3
+
+ategories of sampling: Random (Probability) Sampling
+bility) Sampling. Each method has distinct advantages
+lation and the research objectives. Below, we elaborate
+clear explanations and relevant examples, including
+yurveda research.
+
+Sampling Methods
+f : _ | Non-Probability sampling
+Stratified Multistage} | Convenience] Consecutive |} Quota | PYtPosive Hl snowball
+Random i Sampli Sampling |}Sampling |" 2¢48™°""24] sam ling
+oa || Sampling ampling ampling ampling yt Sampling iP
+
+ach individual or item in the population has an equal and known
+This method helps ensure that the sample is representative of the
+and improving the generalizability of the results. In Ayurveda
+> representation of the population is crucial, random sampling is
+============================================================
+PAGE 419 of 785
+============================================================
+> |
+
+392 Probability, Probability Distributions, Sampling Techniques, and Sample Size Determination
+incredibly expensive, both in terms of finances and time. For example, if Tesearcher,
+wanted to evaluate the effects of a new Ayurveda treatment on blood pressur,
+studying every hypertensive patient in the country would require extensive financia]
+resources, long-term monitoring, and immense manpower. Instead, a careful},
+selected sample of 500-1000 patients can provide acceptable results that represen;
+
+the larger population, cutting down on time and costs significantly.
+
+2. Manageable Data:
+
+By working with a sample, researchers can manage data more easily. For instance.
+imagine collecting detailed health data from every person using a popular Ayurveda
+dietary supplement across the country. The volume of data would be overwhelming
+and nearly impossible to process. A well-designed sample, however, allows
+
+researchers to work with a smaller dataset that is easier to analyze, while stil
+proy iding accurate and actionable insights. Moreover, the conclusions drawn from
+this data can inform public health policy or clinical practices ina timely manner.
+
+studying the entire population is simply not feasible. Take, for
+aimed at understanding the prevalence ofa certain disease in a rural
+If researchers were to attempt to collect data from every single
+
+villages, the effort would be logistically challenging, if not
+
+pose the entire population to experimental treatments. For
+new Ayurveda formulation for treating arthritis, only 4
+ed to participate. This limits unnecessary exposul®
+involved in the trial, and the treatments
+evaluated. Sampling, therefore, helps maintain
+‘in trials involving human participants.
+cine, it might be unethical to harves!
+icinal properties. Sampling allows
+, preserving the species while still
+
+ating the effects ofa new herbal
+patients with liver dise@?
+stnumber of patients and the
+the study.
+============================================================
+PAGE 420 of 785
+============================================================
+ie
+
+‘ esearch Methodology & Biostatistics 397
+hachd haa ad era
+Stes arias = =6RATE
+aoe: atm? the de she dhe Be
+aa de anode the a ce de
+BAA%S 244% Saaad
+oi0ah @2484 bdo B
+
+criteria
+
+ws)
+
+Convenience Purposive Quota Snowball
+Sampling Sampling Sampling Sampling
+1. Convenience Sampling
+
+Convenience sampling involves selecting individuals who are easily accessible or readily
+
+available to the researcher. While this method is time-saving, it often results in a biased
+
+sample that may not represent the broader population.
+
+General Example: |
+
+A researcher conducting a survey at a shopping mall selects shoppers who pass by as
+
+participants. This approach is convenient but may not provide a sample that represents the
+
+shopping habits of the entire population.
+
+Ayurveda Research Example:
+
+Ina pilot study to test the acceptability of a new Ayurveda based syrup, a researcher might
+
+Select patients who visit a specific Ayurveda clinic over a period of two weeks. While
+
+- convenient, this sample may not reflect the broader population's views on the tonic.
+
+2.Purposive (Judgmental) Sampling
+
+_ In purposive sampling, the researcher selects individuals who meet specific criteria or
+Possess certain characteristics relevant to the study. This method is commonly used in
+
+- Qualitative research or case studies where depth of information is more important than
+
+her is studying the experiences of professional athletes with injury recovery, they
+uld purposively select athletes who have experienced major injuries, rather than arandom
+
+tion of all athletes.
+
+|Research Example:
+ey On. re effectiveness of an Ayurveda Raktamokshana, researchers
+
+Ayurveda practitioners who specialize in Raktamokshana, ensuring the sample
+ssary expertise for the study's aims.

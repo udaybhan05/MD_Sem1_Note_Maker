@@ -1,0 +1,365 @@
+# CHUNK 35/53 — Pages 511 to 525
+
+============================================================
+PAGE 511 of 785
+============================================================
+“a
+
+486 Tests of Significance and Parametric Statistica
+mI — Call Test
+
+234.0} 19.33| 8.94 | 6.16 | 4.95 | 4.28 | 3.59 | 3.24 | 3.05 | 2.85] 2.65 2.48
+
+pe rrerciors = al
+
+238.9 ees | 6.04 | 4. 3.| 2.74) 2.54] 939
+
+ae a t+
+
+ode ee 5.95 | 4.72 | 4.05 | 3.36 | 3.02 | 2.82] 2.63] 2.43 2.26
+sitll —|
+
+19.41} 8.69 | 5.83 | 4.59
+============================================================
+PAGE 512 of 785
+============================================================
+statistics
+i (Mean Square Within Groups)
+22.8
+============================================================
+PAGE 513 of 785
+============================================================
+> |
+
+490 Tests of Significance and Parametric Statistica)
+Note: ‘
+The steps in Repeated Measures ANOVA are essentially the same as in regular ANo
+with one key difference: VA,
+
++ InANOVA, comparison is done for different groups that are independent fj,
+other (e.g., three different classes of students).
++ In Repeated Measures ANOVA, comparison is done forsame group me
+multiple times under different conditions (e.g., the same group of students me
+before, during, and after a training session).
+
+| ETEST
+Introduction
+
+| The F-test i - inferential statistics.
+
+m Cach
+
+@Sureq
+@Sureq
+
+are the variances of two populations.
+
+in tests like ANOVA to analyze the differences among
+unt of variance within each sample, relative to the
+
+aped curveil
+============================================================
+PAGE 514 of 785
+============================================================
+jology & Biostatistics
+
+ative Hypothesis (H,): A significant difference exists between the means.
+
+ficance Level (typically a=0.05).
+
+F-Statistic using the ANOVA formula,
+
+1e F-Statistic with the critical value from the F-distribution table.
+
+ults: Ifthe F-value exceeds the critical value, reject the null hypothesis.
+ared (11°)
+
+?) is used to measure the effect size in repeated measures ANOVA.
+
+489
+
+mine the effect of a new medication on blood pressure at three time
+ent, 1 month after, and 3 months after.
+============================================================
+PAGE 515 of 785
+============================================================
+> |
+
+488 Tests of Significance and Parametric Stati
+Ica} Al Tey,
+F-Distribution
+¢ The F-distribution is used in ANOVA to compare the variance between groups
+the variance within groups. With
+
++  Itisright-skewed, and its shape depends on the degrees of freedom.
+Uses of Repeated Measures ANOVA
+* [tis used when measuring the same group of subjects under different Conditions
+time points.
+* Common in psychology, medicine, and behavioral sciences for XDerimeng
+measuring change over time.
+Types of Repeated Measures ANOVA
+1. One-Way Repeated Measures ANOVA:
+
+© Used when there is one independent variable with multiple levels.
+
+© Example: A study measuring blood pressure in patients before, during, ang aft
+treatment. er
+
+“— ‘Two-Way Repeated Measures ANOVA:
+there are tw Baan! variables.
+============================================================
+PAGE 516 of 785
+============================================================
+tossiel2 a 2-05.
+============================================================
+PAGE 517 of 785
+============================================================
+Step-by-step solution:
+1. Check assumptions: Two samples, variances known, normal distribution,
+2. Hypotheses:
+¢ H,: No difference in variances.
+Cod isa difference in variances.
+p = 0.05.
+109.63/65.99 = 1.66.
+
+LODWD UL CIP UUWaTy aU 1 GLALLICLTIC Statistic. |
+aT
+
+41-1 = 40.
+die 21-1 =. 20.
+aad level): 1.99 from the F-distribution table.
+
+pont the null hypothesis at the 5% significance level,
+1ificant difference in the variances of the two samples,
+
+S of a new treatment for hypertension b
+between two groups of patients: on
+============================================================
+PAGE 518 of 785
+============================================================
+lor2 samples,
+Known variances,
+ution: Normally distributed data,
+
+two variances,
+
+used in multiple Statistical tests,
+
+including ANOVA, regression
+
+opulation variances,
+lances as part of ANOVA.
+
+mmotions of independence, homogeneity of
+============================================================
+PAGE 519 of 785
+============================================================
+|
+
+Tests of Significance and Parametric Stati
+Ica]
+Sst,
+
+496
+
+Group 2 (Treatment B):
+BE Phsnton (hours): 6.2, 6.5, 6.4, 6.6, 6.7, 6.3, 6.5, 6.6, 6.4, 6.7, 6.3, 6.6
+
+The researcher wants to use the F-test to determine if there is a significant difference in
+variances of sleep duration between the two treatments. th
+
+Parametric Wétermr aa SIA febu are S a Ser AMAT Fer ST TT TB ah
+% aus, $a stad site afta, ara eta i sere H t-test, Z-test, 3k ANOVA fa 3 Bin
+SE eI Ra Bl A ele area ike eT & ste sees Ht Barta Se ATONE ae apeAA ,
+ait si, non-parametric Yam, BA Wilcoxon Signed Rank Test 4% Chi-Square Testa
+saan fou ara 8 stat Ser fepeht ferfere feraeor spr Tred AeMl HAA AI Sta parametric I ery
+yd aét ati Non-parametric Wem aftr erect gia @ atk Fee AN HAE tT ay
+area €
+
+Parametric 3 non-parametric Wart HI GAA Sel IHR, TA sar, aE a
+BEM, SARS IA, SH ARE Hl STH oR PR He 1 ATATAA:, IS TT a TA fea
+are Sar ® fere parametric whem saw Sa &, safes ote at aT sreTAT fer are Sa
+
+tric Her Bl AAS 4, t-test HI SIAM cI ARI H thea St eT S fa hy
+
+‘atte Sagi bt gern & fore watt fra Sra 21 Z-test aa arpa}
+MAAS ST AHR AST a
+============================================================
+PAGE 520 of 785
+============================================================
+Methodology & Biostatistics
+
+an (Online Classes): 495
+Ot -gores: 82,85, 90, 88, 84,87,91, 83,80, 86 84 op
+
+«8 7 (In-Person Classes): a
+
+, earcher wants to use the F-test to determi
+
+rice of the test scores between the two gro
+
+a ne if there is a significant difference in the
+Ips.
+
+; geenario 3:
+
+_ chologist is studying the reaction ti Eee
+
+Bias) Mis rencan times of individuals exposed to two different types of
+uli (2 aa! €action times (in milliseconds) of 15 individuals to each type
+-ofstimulus are recorded.
+
+Group 1 (Audio Stimuli):
+
+‘Reaction Times (ms): 320, 315, 330, 325, 310, 305, 320, 318, 327, 312, 311, 319, 326, 322,
+‘Reaction Times (ms): 290, 295, 300, 310, 295, 305, 308, 299, 302, 305, 310, 303, 298, 300,
+307
+
+_ Thepsychologist wants to determine whether the variability in reaction times is significantly
+different between the two stimuli groups using the F-test.
+
+Scenario 4:
+
+Afactory manager wants to
+aparticular part. The weight
+ Isrecorded.
+
+Group 1 (Machine A):
+Weight of Parts (g): 105.5, 106.0, 105.8, 106.1, 105.9, 106.2, 105.7, 106.1, 106.0, 105.9
+
+compare the consistency of two different machines in producing
+(in grams) of the parts produced by each machine over 10 trials
+
+5.1, 105.0, 105.3, 104.8, 105.1, 105.0, 104.9, 105.2
+
+light of Parts (g): 105.2, 104.9, 10
+eight of parts produced by the
+
+the variances in the w
+
+two different treatments for insomnia affect the
+er of hours slept by 12 patients on each treatment is
+
+1, 6.6, 7.0, 6.7, 7.3, 6.9, 7.1
+
+any
+============================================================
+PAGE 521 of 785
+============================================================
+494 Tests of Significance and Parametric Statist
+. Ci
+One-Tailed Critical Values: Al Teg
+
+Used when testing for an effect in one direction (e.g., testing if the variance of Gy
+
+greater than that of Group 2). MP Lig
+Two-Tailed Critical Values:
+
+Used when testing for differences in either direction (¢.g., testing if the variances of
+groups are different, regardless of which group has a larger variance). Wo
+
+Example Critical Values for «= 0.05 (5% significance level):
+
+Two-Tailed (0.025)
+199.50
+2h gZ
+
+3.33
+2.33 2.68
+
+—
+
+ane One-Tailed Test: Use when there is a directional hypothesis (e.g., "Group 1 has
+
+iance than Group 2").
+
+loss gs on patients’ weight
+eight loss (in kilograms)
+============================================================
+PAGE 522 of 785
+============================================================
+Uethodology & Biostatistics
+for Application
+
+‘Non-parametric tests Cet aifersia fet € SY distribution oe Ret wear =
+
+Roce ASaaA BE sample sizes 34 non-normal data, 3 ordinal at ranked data,
+
+% id Gl a tests mean 3M variances saa medians 3it ranks 1 fed ala 2, Ste
+é ah festesard €, Great da aa parametric tests Ht Ata yt zal Stet
+
+; e Chi-Square test is one of the most commonly used non-parametric tests in
+_ Inferential statistics. It is applied to categorical data to test hypotheses about the association
+een variables or the goodness of fit between observed and expected frequencies. The
+isalso known as "chi-squared" and is symbolized as ¥’.
+
+Square test assesses whether there is a statistically significant difference
+ved frequencies in categorical data and the expected frequencies under a
+. Ithelps determine if the differences are due to random chance or indicate
+
+ation between variables.
+servations:
+be independent, For instance, the weight of one subject in a
+affect another's weight.
+
+oy
+============================================================
+PAGE 523 of 785
+============================================================
+Statistical Testing:
+Non-Parametric Tests
+
+and non-parametric tests for non-normal data.
+
+tests like Kruskal-Wallis, Wilcoxon, and Fisher's Exact.
+correct test for ranked or categorical data.
+
+s post hoe test after Kruskal-Wallis for pairwise
+
+test results effectively. J
+
+Introduction
+
+Non-parametric tests tepresent a class of inferential statistical methods that do not
+rely on stringent assumptions about the underlying population's distribution. These tests are
+essential when data do not follow a normal distribution, making them particularly useful in
+scenarios involving small sample sizes, ordinal or ranked data, or when the assumptions of
+parametric tests (suchas homogeneity of variance and normality) are violated.
+
+Key Assumptions
+* Independence of Observations:
+Each observation must be independent, meaning no two observations in the dataset
+
+are correlated. For example, in a study comparing different treatments, the response
+of one subject should not influence another.
+
+* Ordinal, Ranked, or Categorical Data: i
+Non-parametric methods are suitable for data that is ordinal (ranked) or categorical.
+
+These tests can also be applied to continuous data when parametric assumptions are —
+not met.
+
++ Non-Normality of Data:
+
+Unlike parametric tests, non-parametric methods are applicable when the data d
+
+not follow a normal distribution. They are also preferred in cases with outliers ©
+skewed data.
+============================================================
+PAGE 524 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 525 of 785
+============================================================
+Moms prometric Statisticg,
+—— of digestive disorders is associated with a particular dosha Tey
+~ the two variables are independent. YPe on jg
+al Formula
+
+i=
+
+ant difference = observed and
+etween variables
+
+of columns!

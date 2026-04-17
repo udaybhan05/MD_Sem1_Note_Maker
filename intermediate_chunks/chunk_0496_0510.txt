@@ -1,0 +1,380 @@
+# CHUNK 34/53 — Pages 496 to 510
+
+============================================================
+PAGE 496 of 785
+============================================================
+ology & Biostatistics
+
+ate Test Statistic
+============================================================
+PAGE 497 of 785
+============================================================
+470
+
+Step 3: Significance Level
+
+° Significance level: a= 0.05
+
+Step 4: Calculate Test Statistic
+Sample Mean:x=95 mg/dL
+Hypothesized Mean: 11,= 110 mg/dL
+Sample Standard Deviation: s=10 mg/dL
+Sample Size: n=60
+
+Tests of Significance and Parametric Statist
+1a] 7
+
+e eer 28-110, 1s
+pe Siatistic: hao = 7511.63
+
+ibution table, the critical value for a one-tailed z-test at O=0.05 jg
+
+tatistic with Critical Value
+
+treated with Sra &
+‘is 60 with a standard
+. Is there a
+============================================================
+PAGE 498 of 785
+============================================================
+thod olo gy & Biostatistics
+
+is a part of inferential statistics andis o
+
+stands for Analysis of Variance. [t j
+
+groups by analyzing the variances w; Sused to compare the means of three or
+groups. within each group relative to the variance
+pes dh
+
+ne of the parametric tests.
+
+Statistical te: ‘
+ape a to determine whether there are any statistically
+reg ¢en the means of three or more independent groups.
+
+i the sample should be related.
+of a subject (40 kg) has nothing to do with the weight of another
+
+ee
+cross different groups should be approximately equal. This
+este ing methods like Levene's test or Bartlett's test.
+
+low a normal distribution (bell-shaped curve). If
+A is still robust, particularly when sample sizes are
+============================================================
+PAGE 499 of 785
+============================================================
+474 Tests of Significance and Parametric Statistica, T
+Scenario 2: i,
+A shoe company claims that its running shoes have an average lifespan of 500 Miles
+random sample of 60 shoes shows an average lifespan of 490 miles, with a known p :
+standard deviation of 20 miles. Is there enough evidence to suggest that the actual |
+different from 500 miles?
+_ InanAyurveda study, a researcher claims that more than 65% of patients treated with
+_ experience an improvement in their digestive health. A study on 180 patients shows that 125
+_ Teport improvement. Is there enough evidence to support the claim that the proportion of
+_ patients experiencing improvement is greater than 65%?
+Scenario 4:
+A government program claims that the average weight loss for participants in a fitness
+initiative is at least 5 kg after three months. A random sample of 50 participants shows an
+average weight loss of 4.5 kg witha population standard deviation of 1.2 kg. Is there enough
+evidence to challenge the program's claim?
+
+Opulation
+ifespan is
+
+2 of 45 patients receiving treatment B has an average pain
+ith a standard deviation of 12. Is there enough evidence to suggesta
+s between thetwotreatments? _
+
+improves sleep quality for more than
+
+n 75% of patients experienv®
+============================================================
+PAGE 500 of 785
+============================================================
+‘or One-Taileg and Two-Tailea Tests :
+
+One-Tailed Ci,
+: Titical Value Two-Tailed Critical Value
+
++1.645
+
++£1.96
+============================================================
+PAGE 501 of 785
+============================================================
+i |
+
+478 Tests of Significance and Parametric Statistical Tes
+© Interpretation: A larger 1? indicates a stronger effect of the independent Variable(s)
+on the dependent variable.
+
+Two-Way ANOVA and Interaction Effect
+
+A two-way ANOVA is a statistical tool used to examine how two different factors
+(independent variables) affect one outcome (dependent variable). It looks at both the main
+effects of each factor and whether they interact with each other.
+
+Main Effects:
+e« Maineffects show if each factor influences the outcome on its own.
+
+Example: If there is study of gender and age as the independent variables and wor,
+stress as the dependent variable:
+O The main effect of gender checks if men and women experience different levels
+of work stress, ignoring age.
+_ © The main effect of age checks if people in different age groups experience
+different levels of work stress, ignoring gender.
+
+teraction effect happens when the influence of one factor on the outcome
+
+Ey
+
+le epen s on the other factor.
+_ Example: The effect of gender on work stress might be different for younger people
+compared to older people. If men and women experience different levels of stress
+depending on their age, this would be an interaction between gender and age.
+
+tress Based on Gender and Age at
+
+her wishes to study how gender and age affect work stress.
+============================================================
+PAGE 502 of 785
+============================================================
+h Methodology & Biostatistics
+ova test shows signi
+the €st Shows significant results, it doesn't i iffer fi
+i 5 ‘ ’ sn't tell us wh y ‘ ‘
+* chother. To identify where the differences lie, ae sito “hs sitet
+6 Jukey § HSD a jaan Significant Difference) or Bonferronicorrection are
+common post-hoc tests used to compare each pair of groups
+ple:
+ia A a difference in weight loss among three groups, a post-hoc
+test like Tukey s can identify which specific groups differ (e.g., Group | vs. Group
+2).
+F ANOVA Test Formula
+
+ TheF-statistic inANOVA is calculated as:
+
+477
+
+F= Mean sum of squares between groups (MSB)
+Mean sum of squares within groups (MSE)
+
+es
+
+_ SSB (sum of Squares Between groups) : Measures the variance between the groups.
+SSE (Sum of Squares Error) : Measures the variance within the groups (due to random
+error).
++ MSB (Mean Square Between groups) : Calculated by , SSB , where k is the number of
+groups k-1
+
+* MSE (Mean square Error) : Calculated by SSE , where N is the total number of
+observations. N-k
+
+Steps to Apply ANOVA Test
+
+_ 1. Check Assumptions & Conditions.
+
+State Hypotheses:
+
+Null Hypothesis (H,): No significant difference between group means.
+
+Alternative Hypothesis (H,): Asignificant difference exists between group means.
+
+e Significance Level (a): Typically 0.05.
+
+culate the F-Statistic using the formula. -
+mpare the F-Statistic with the Critical Value (from the F -distribution table).
+
+ret Results: If the F-value exceeds the critical value, reject Hy,
+ta-Squared (1’)
+(1?) is used to measure effect size in ANOVA, It indicates how much of the
+sxplained by the independent variable(s).
+there SST is the total sum of squares.
+============================================================
+PAGE 503 of 785
+============================================================
+Tests of Significance and Parametric Statist
+Cal Tes
+ts
+
+s of ANOVA Test
+
+_ ANOVA is used to evaluate whether the means of three or more
+
+significantly different from each other. STOUpS arg
+
+Jay ANOVA - Unidirectional
+
+ween gender & work stress. To check relation between Age &
+tvariable work stress.
+Gender & Age: Independent variables
+Work stress: Dependent variable
+2 independent variables
+
+Sender with
+
+° or more groups of an|Comparison of the effect of two independent variahj
+t) on a dependent|(e.g., age and gender) on a dependent variable (e 7
+: work stress), and their interaction %
+
+on work stress.
+ere is a significant
+gender and age ot
+============================================================
+PAGE 504 of 785
+============================================================
+odology & Biostatistics
+pnclusion: There is a significant diffe 481
+‘significance level.
+
+ommon Example
+
+ence in weight loss among the 3 groups
+
+three different trainin:
+es after one month ne for new employees and records their
+58, 62 ing. The data is provided for three groups:
+
+ce in productivity scores among the 3 groups.
+in productivity scores among the 3
+============================================================
+PAGE 505 of 785
+============================================================
+480 i
+Step 4: Calculation of Test Statistic F
+Group Data:
+
+* Group1:1,2,1,3,3  — Mean =
+* Group2:1,4,3,4,3  — Mean
+Group3: 0,1,2,0,2 — Mean
+an between Groups:
+
+Tests of Significance and Parametric Statistic ;
+al Test,
+
+=1+0+1+1+1=4
+G-3 =44+1+0+1+0=6
+—1)?=1+0+1+1+1=4
+============================================================
+PAGE 506 of 785
+============================================================
+dology & Biostatistics
+s suggests that the effect of gender on s
+raction between gender and age.
+
+that neither gender nor age alone explains work stress fully. Instead, they
+eate more complex patterns of stress,
+
+‘ic Test Equivalent to ANOVA Test
+-Wallis Test: Non-parametric alternative to One-Way ANOVA.
+in Test: Non-parametric alternative to Two-Way ANOVA.
+
+479
+tress changes depending on age. This is an
+
+‘ight show statistical significance, practical significance should
+his can be measured using effect size (e.g., 1?) to determine the
+
+4
+f
+
+different dosage form in 3 groups is given below. Check if
+‘among the three groups ata 0.05 significance level.
+============================================================
+PAGE 507 of 785
+============================================================
+484 Tests of Significance and Parametric Statistica) é
+Scenario 3 : Ayurveda Example Sats
+Tn an Ayurveda study, researchers compare the effectiveness of three methods (an, ue,
++ gitea) on improving symptoms of arate. The data is provided for three groups:
+(Ha): 4, 5, 3, 5,6
+( ita): 7, 8, 7, 6, 9
+qA+eeA): 2, 3, 2, 4, 3
+Conditions & Assumptions
+============================================================
+PAGE 508 of 785
+============================================================
+Calculation of Test Statistic 7 =
+
+Methodology & Biostatistics
+we
+rou? Data:
+, Group 1: 10, 12,9, 11, 13 ~ Mean = 1]
+, Group 2: 15, 18, 14,17, 19 > Mean = 16.6
+. Group 3: 8,7, 9, 6, 8 > Mean = 7.6
+Mean between Groups:
+. Mean of all groups combined: (11 + 16.6 + 136) /3 = 11°73
+step 5: Calculate SSB (Sum of Squares Between Groups)
+
+SSB =5(11-11.73P +5(16.6-11.73??+5(7.6-11.73)? =2.67+119.45484.93=207.05
+step 6: Calculate MSB (Mean Square Between Groups)
+
+MSB = ae > 103.53
+Step 7: Calculate SSE (Sum of Squares Within Groups)
+SSE = (10-11)? +(12-11)? +..ecseecsssssseeese +(8-7.6 =40.8
+
+Step 8: Calculate MSE (Mean Square Within Groups)
+
+N-k 15-3
+_ Step 9: Calculate F-Ratio
+
+p= MSB _ 103.53 _ 39.45
+0) a
+
+p fep 10: Compare the Test Statistic with the Critical Value
+* Degrees of freedom:
+© Numerator (Between Groups): k-1 = 3-1 = 2
+q © Denominator (Within Groups): N - ki= 15-3 = 12.
+
+“Critical F-value (from F-distribution table at 0 a = 3.89,
+Test statistic F = 30.45, which is greater than the critical value of 3.89.
+11: Conclusion
+
+Since the calculated F-value (30-45)
+Teject the null hypothesis.
+
+conclusion: There isas
+UPS at the 0,05 significance lever
+
+is greater than the critical value (3.89), we
+
+ignificant difference in weight reduction among the
+============================================================
+PAGE 509 of 785
+============================================================
+482 Tests of Significance and Parametric Statistic
+Step 8: Calculate MSE (Mean Square Within Groups) al Teg
+
+SSE
+
+n MSE mis 1.23
+Compare the Test Statistic with the Critical Value
+
+MSB _ 266.90 _ 54
+
+cant difference in productivity scores
+ficance level.
+
+scenario 3
+============================================================
+PAGE 510 of 785
+============================================================
+ogy & Biostatistics
+
+p 1 (Technique A): 6, 5, %,6;5
+up 2 (Technique B): 3, 4,9. 4,3
+(Technique C): 7, 8,7, 9,8
+
+487
+
+Tt More measure
+
+ments taken from the same
+fferent Conditio
+
+ns.
+
+Smirnov tests.

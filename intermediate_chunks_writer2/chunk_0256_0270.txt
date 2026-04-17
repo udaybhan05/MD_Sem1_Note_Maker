@@ -1,0 +1,1063 @@
+# CHUNK 18/30 — Pages 256 to 270
+
+============================================================
+PAGE 256 of 447
+============================================================
+pases of Research Methodology and Medical Statistics for Avurvedi S¢
+
+‘O-Observed number
+
+E-Expected number
+
+D.{/DE-Degree of freedom
+
+K-Number of groups oF classes
+
+X-Mean
+
+sdard deviation
+
+p-Proportion
+
+‘q- Complement of Proportion
+
+Relevance and functions
+scting, analyzing and making
+
+Statistics is the science of colle
+larly useful branch of mathematics that isnot only studied theo
+
+but one that is used by researchers in many fields to o
+analysis are often used to commu
+
+of statistics
+ig inferences f
+
+Statistics isa
+
+by advanced mathematici
+jcal methods and
+
+‘anlayze and summarize data. St
+aire yecearch findings and to support hypothesis and give credibility 10 research methodol
+‘ogy and conclusions.
+
+f statistics are to help us understand and describe
+
+Some of the major purposes o!
+phenemenon in our world and help us to draw reliable conclusions about those p
+Pm This is particularly important in the area of medical research and can help to pre
+cor minimize biases and errors.
+
+In medical science the statistical tools for collection, presentation and analysis ct
+observed fats relating to causes and incidences of diseases and the result of applications
+various drugs and medicine are of great importance,
+
+Funetions/Importance-
+
+1. It presents facts in a definite form
+
+2. It simplifies mass of figures.
+
+3. It facilitates comparison
+
+4. It helps in formulating and testing hypothesis
+
+5. It helps in prediction
+
+6. It helps in formulation of suitable policies in public health.
+
+7. It helps in finding probability of happening
+
+8. Examination and varification of principles can be done.
+
+9, Medical statistics helps in finding efficacy of new drugs and their comps
+
+Scanned with CamScanner
+============================================================
+PAGE 257 of 447
+============================================================
+ferences fro,
+studied theo,
+y fields to ie:
+1 used £0 cops
+.
+research met
+rtand and deg,
+gut those phenoa,
+an help 10 preg
+
+on and analysis
+t of applications
+
+J
+ir com
+
+# cess itis Pathological and physiological =
+#8 °° 12, Tofind association between two attibute Sap
+
+13, Epidemiological studies can be interpreted
+Conducting statistical enquiry.
+{A statistical enquiry passes through several stax
+sing an ening vith Wing te fal ep. Tae gs meson. sari om
+(@) Planing the enquiry ages an be summatized a-
+(b) Executing the enquiry
+ining the enquiry-This cons
+bes a ered stslowat fae This constitutes the collection of data, includes earful
+
+( Purpose of enquiry (ii) Scope of enquiry
+(ii) Unit of data collection YE Seat crate
+
+i) Technique of data collection (vi) Choice of frame
+
+(ui) Degree of accuracy desired (viii) Miscellaneous considerations
+
+(b) Executing the enquirey- After a plan of data collection has been prepared, the
+text step is to execute the Survey, the various phases of this stage are-
+
+(@ Setting up an administrative organization
+
+(ii) Design of forms
+
+(iii) Selection, training and supervision of field investigators
+
+(iv) Control over accuracy.
+
+(v) Arrangement of follow up cases
+
+(vi) Presentation of information
+
+(vii) Statistical analysis
+
+(viii) Preparation of report
+
+Statistics in Ayurveda-
+
+Statistics is the science of collecting and analyzing significant numerical data. Nu-
+Dwccal means to deal with numbers. In this regard, in charaka sambita there is direst
+teference defined and utility described for the presence of the term Samkhya (Bf) The
+tem samkhya is used in many places ie. while explaining indriya panchaka (sense
+
+Scanned with CamScanner
+
+’
+ES
+
+¢
+'
+============================================================
+PAGE 258 of 447
+============================================================
+the concept of samkhya is
+
+amita sutra sthana (18° chapter
+
+Talation between diet and
+
+is based on
+
+‘sean org afore (F.)
+
+eo ve en (ATH)
+
+ee eer tg (ATR) ance 10
+tnwhich the term 1 refers to mathematics and expression in numerical fgution of ndiv
+
+In Ayurvedic classics the word samkhya
+‘cha (@) these two words reflect numbers
+[Ancient Ayuredic experts (Purvacharya)
+
+sloborate the experience and Knowledge of each ote, cs lead to statistical collec
+
+then used to sidhanta sthapana i
+we find that in many places
+
+data. This was
+into the saml
+
+(a) Garbha uttpati Embryology)
+(b) Rasa samkhya (Types of taste)
+(©) Punarjanama (Theory of regith) etc
+
+The average ayu (life spai) in
+and quoted by Ayurveda Acharya (experts).
+
+data are explained. For example-
+
+all ages/decades/yuga was also statistically observed
+
+“The obseravation made at that time were very huge in magnitude and at innunes
+able pales, therefore, authors avoided the numerical compounds or statistical distributions
+and packed on the scientific influences and conclusions for later generation.
+
+in Brihatrayee (Thre important Ayurvedic Books), numerical values ofa parti
+
+ithe strength
+
+th
+th
+
+is being represented by- praya
+
+| 2, Health Statis
+searive aspects Of
+
+“A healthy pers
+gional activi
+
+‘mind feel we
+Af this is maint
+
+_ 3, Tabulatior
+
+held seminars and symposia to think a
+
+a oeablishment of postulates. If we look
+sambashana parishada (seminars) were ar.
+
+| ranged to conclude with right decision. Some of the topics of seminars held are as-
+
+| () Pancha mahabhuta (i) Tridosha
+| ii) Saptadhatu (iv) Shada rasa
+| (v) Pancha indriya (vi) Panchakarma
+(vii) Shat karma (viii) Trividha rogmarga
+(ix) Eight mahagada (x) Ashthavidha and Dashavidha parkst®
+(xi) Nidana panchaka ete. :
+
+Even the concept of karma, kala and i (di
+
+7 k yoga basti (different typ«
+are classified based on numbers. while monitoring about virechana vega and vaman vee
+(Purificatory porcedures) the concept of samkhya is used.
+
+es of enema thera)
+
+Scanned with CamScanner
+============================================================
+PAGE 259 of 447
+============================================================
+n numerical.
+- Prayaha (x7y
+Posia to thin,
+
+istical collect
+tulates. If y,
+
+kang
+0 of
+© loo
+eminars) were
+
+eld are as.
+
+stically observed
+
+and at innumer
+cal distributions
+n
+
+s of a particular
+
+vidha pariksha
+
+ma therapies)
+vaman ¥
+
+observations around the central tendency.
+osha, dhatu, mala and agni, and wellness of soul, se
+‘indita purusha (Eight contraindicated persons for t
+the normalicy.
+
+* Concept of samanya (samany
+* Lakshana of apta- True value of estimate (To rule out bias)
+
+al Terms f
+rom Avur
+vedic P
+
+his concer is hxhlighted inthe fist eno
+iors, signs & symptoms and treatment arene nate
+Vrkruti pariksha (Examination of morbidity) haarch
+vn seference to each specilic causative factors dah none fo be ex
+enining the strenath of above mentioned factorsitisnot postin hee nts
+ing intensity of the disease isnot possible to obtain the knwok
+2, Health Statistics-It is application of statistical method:
+
+A healthy person is one whose bodily humors and digestive fire 7
+
+functional activities of the tissues and exeretory organs ar in balance and she senace
+ct and mind feel well” wreck tina
+
+If this is maintained then one can prevent the diseases and promote the health.
+
+3. Tabulation- Tabulation are the devices for representing data from a mass of
+saistical data. The concepts of Gana (Collection of drugs) like Aragvadhadi gana, salasaradi
+‘ama explained in Sushruta samhita, so maha kashaya (Medicated decoctions), lakshana of
+rains (Signs of bodily constitution) explained in charaka sambita repsesent tabulation
+
+forms.
+
+4, Data- Data refers of the set of values recorded on one or more observational
+its. The two types of data are qualitative and quantitative data. The concepts of guna
+(proerty) where each guna is atributed with specific quality can be considered under quali-
+tative data, Quantitative data is obtained by measurement (Parimanam punarmaanam) and
+‘counting (ganana).
+5, Measure of variability- It describes about spread and seatteredness of individual
+The range for swastha (Health) is equillibrum of
+nses and mind, The concept of ashta~
+‘eatment) deseribe the deviation from
+
+yeneralization.
+
+6. Sampling method-
+yam ekatva karama) ie. generality oF 8
+
+Scanned with CamScanner
+============================================================
+PAGE 260 of 447
+============================================================
+|
+|
+
+254 Basie of Research Methodology sud Medical Statins (OF Ayurvedic Sehotg,
+7. Correlation-
+
++ The percentage of correlation of agi in case of arsha, atisara, grahni and yg,
+(Asictis)
+
+Pe ee ley at suckacegyberouiicambbensiyn s/29> NeNN eth
+anubandha also gets treated.
+
+«s_Keanyakaranasambandha where in hereis mutual relationship between cause (kata
+and effect (Karya)
+4, Designing of experiment- This is evident in the quotation which says-"Ong
+
+should be thorough withthe knowledge by nterpretting and analyzing in all possible direc.
+
+(charak vimana sthan 4/10).
+
+tions and then carry out the work,” (
+
++ Expectancy of longevity ie. Alpe
+
+and experimentation of conclusions.
+
+made possible due to Sandhaya sambasha.
+
+9. Vital stati
+Ayu and Dirgha-Ayu lakshana (Symptoms of shor
+
+and fong life span.)
+Kala and akala Mrutyu (Tmiely & untimely death)
+“The number of people exposed to disease and the number of people fall ili ev
+dentby the references in Janapadodhwamshiya Adhyaya (Chapter on Epidemic i
+eases) of charaka samhita
+
+10, Measurement (Manna)-
+
+Pramana sharira (Measurement of body)
+‘Anjali pramana (Messurement by palms)
+‘Anguli pramana (Measurement by finger breadth)
+‘The measurement of life as-hitayu, ahitayu, sukhayu and dukayu shows importance
+
+‘Ayurvedic |
+authentic s
+
+of maana.
+‘Vimana sthana of charaka samhita is named so because it emphasizes on accuras)
+i.e, mana,
+
+Fractions and multiplications are useful in prescribing medicine and food Rashi
+(amount) vz. sarvagraha (Total quanti) and Parigraha (quenity of individud
+‘compoent) is an example of fraction.
+
+Statistical Terms Explained in Ayurveda-
+1. The 44 vada marga (Rule and ways of Debate) were described for the inspest°®
+al
+
+2, Sthapana (confirmation of postulates) through Pancha avayava vakya W2®
+
+3. Pratigya (afan)-setting up of hypothesis
+
+Scanned with CamScanner
+============================================================
+PAGE 261 of 447
+============================================================
+4 Pratshthapana (HFS1)-Nul) hypoy
+
++ pnyojana (AF) Alternate hypothe,
+
+6 samshaya (#72) Probability
+
+7 sidhanta (FAA) Concept estabilished
+
+Se (kar,
+Panay  Arthprapti (740%) indicats how mutt hypoth
+Says.« ws js accepted. hesis is rejected and alternate hy.
+ible ain 9, Karya-karana siddhanta (#4 re Frama) Exp)
+Y -Explains cause a f
+two factors, concept of correlation and regression ate ayn tens
+set! regression also explains karya karana
+S Of sh, 10, The word bhuyishta (4f%) explains the measure of contral tendency i.e., Mode
+iite word Praya (774:) or Sambhavana (H=sT=1) is-meant for probability zee
+11. The basti explained in the form of therapy like kala (3
+b r 30), karma oga
+iis ey, _} iat the importance of numbers in panchkarma ‘ ee ess
+2mic dis. The thorough understanding of Ayurvedic texts reveals that the statistical methods
+seeused in those times. Though the tools used were different, the approach was same
+Itis difficult to apply the statistical parameters of the present science in Ayurvedic
+ecurch because of the multiplicity of variables and needs modification with Ayurvedic
+Standardization of the variables like dosha, dhatu, prakruti, agni, ama, bala, koshtha
+e will help Ayurvedic scholars to get accurate results and hence global acceptance of
+ortance J Ayurveda as authentic science
+
+Application of Biotatistics in Ayurveda-
+.. Biostatistics is the branch of statistics resposible for proper interpretation of scien-
+
+curacy
+tiedata generated in the biology, public health and biomedical sciences.
+
+ye Biostatistics is an application of mathematical statistics to the evaluation of bio-
+
+vidvtl_ | Ica and medical experimental data. It is based on probability theory and mathematical
+Sttsics, Biostatistcal methods are widely used in medical research. A scientific paper
+‘thot such an evaluation is currently almost inconcievable ed
+
+ction Ayurveda is an ancientic holistic science and there is alot of scope of biostatistics to
+‘plied in Ayurveda
+
+als 1. Application in Sharira Rachana- ;
+
+panne S ment of all the anatomical structures of
+
+\d mesure! ;
+Sir dhamni, snayu, twacha, kala, mastishka etc.
+
+Scanned with CamScanner
+============================================================
+PAGE 262 of 447
+============================================================
+ww
+
+co)
+(i)
+ii)
+(i)
+
+)
+(wi)
+co)
+
+(vii)
+
+ics for Ayurvedic Sch
+
+slogy and Medical St
+arement seales like in
+
+no modern menst
+
+dosha, dhatu, upadtiatu, mala
+
+dhatu and sthayi-dhatu and
+
+correlation
+
+ro find the
+pie fhayi dhatu
+sahanana, prakr
+
+conversion of margaga 10 8!
+ve find variation in dosha, hath mala, upadhatu, sara,
+jeouraphical areas and climates
+
+Jith its variations due to exter
+
+cording to different 8
+‘mat of prakriti along W
+
+a standard for
+
+To form
+5. Application in Roga Nidana evurt Vikriti Vigyana-
+75 fd normal laboratory values of al osha, dhatu, mala, upadhatu and deine
+their normal mits (Range).
+
+tioned in Ayurveda along with their nora
+
+‘To find biomarkers of the diseases men!
+
+limits.
+
+“Te ewablish relation between hetu and vyadh
+mouse te concept of correlation, regression, 045 0, and tisk ratio
+magnitude of relationship between risk actors (nidana) and diseases mentioned in
+
+Ayurveda.
+
+‘Topreparea gradi
+To make scales of ‘measurement of assessment
+
+“To make scales of measurement for assessmen
+
+and Chetasa bala.
+
+To conduct different nidanatmaka and
+
+‘of diseases and use of appropriate tests
+
+to check the significance
+
+4, Application in Kaya chikitsa-
+
+sid conduct different clinical trials to see the efficacy of Ayurvedic treatments
+
+ens diferent groups and find the signficance with appropriate statist!
+
+ae .¢ t-test, chisquare, ANOVA, Wilcoxon tets, Mann-whitney test etc
+
+0 2 s
+
+poh as design to study the effictiveness ‘of complete chikitse
+
+es mentioned in Ayurvedic classics and use of differet
+
+tests to prove its significance on scientific background
+
+To standardize
+Bi the Ayurvedic treatment according to desha, kala,
+applying various statistical procedures
+
+and find the
+
+scale for change in color and appearance in 20 types ofp
+
+it of Roga
+t of Roga bala, Rosi bala, Agni tat
+upashayatmaka trials to study the same
+like t-test, Z test, ANOVA, or Chisquare es
+
+and
+7
+
+sutra it
+i
+
+ant statisti
+
+prakrit, 28% ai
+
+Scanned with CamScanner
+============================================================
+PAGE 263 of 447
+============================================================
+a Vigya
+The tabular presentation ofall the dravy
+mal,
+
+% Mentioned in Ayurveda according t
+as, a OA, Vpaka, panchabhauc conn 7 ee
+The tabular presentation of dravya
+
+Monographs of the dravya as alrea,
+rakriti To sudy diferent species of same dravyn and fag variation
+virya, vipaka, prabhava and karma
+
+Mp cade iret clinica as 1 see te eicacy o ere
+diseases by using appropriate statistical proceanes
+
+To standardize the doses of medicine
+deing ag
+
+According to ther
+
+“esha, kala and karma
+dy done and p-esented in API
+
+in their rasa, guna,
+
+nt drugs in different
+
+'S according
+u and
+
+to prakriti, vaya, desha, kala, bala
+
+Similarly statistics can be applied in all the branches of Ayurveda
+their norma)
+
+and find the
+entioned in
+
+f prameha
+
+mprapti
+quare test
+
+ents and
+tatistical
+
+Scanned with CamScanner
+============================================================
+PAGE 264 of 447
+============================================================
+en
+* ade feed back
+to redefinitio
+
+ead
+ade timely
+
+@
+ime fo"
+ao pital. Dale
+
+A ne other SOU"
+
+& Interpretation of by,
+
+Collection, Classification, Presentation, Analy
+Definition-
+Tie Gollectve recording of information either mumerical or otherwise is calle
+Data the plral of datum, are facts expressed in numerical terns. Data needs process
+Car tr can be used for analysis. Data can also be defined as the set of values re
+
+‘one or more observational units.
+Collection of data.-The fist step ina statistical investigation is collection o
+
+ering of data, The data collected should be relevant to the purpose ofa statistical ine
+— (b) Registra
+
+tion.
+dy lav
+act cam
+
+a
+
+The first cens
+The data on:
+
+The collected data consists of discrete observations of events. It needs tobe tar
+formed into information by reducing them, summarizing them and adjusting them for a
+tions, such as age & sex composition of the population so that comparisons overtime
+place are possibe Beteysample
+
+yf birt!
+
+‘The main sources for collection of medical data are-
+
+1, Experiments
+2. Surveys
+3. Records
+Gi) Experiment-Experiments are performed in laboratories of physiology biochee
+istry, pharmacology & clinical pathology or in hospital wards for investigation and fund»
+mental research. ’
+oe me collected with specific objective by one or more workers are compiles is
+: je results are made use of in preparation of dissertations, Thesis &
+papers of publication in scientific journals & books
+oe Deere ental ut for epidemotogical studies inthe field by 2m
+fe eee or prevalence of diseases such as incidence of malar ®
+prevelance of leprosy. Surverys gives useful information on
+
+Scanned with CamScanner
+============================================================
+PAGE 265 of 447
+============================================================
+wt trends
+ain
+
+Chatetal hazards etc
+
+ide feed back wh me
+
+w) Pagto redefinition of objectives °°" 19 moa
+
+ide timely warning of public health
+
+0 (ii) Records-Records are maintained nes
+
+arte Or VaFIUS Purposes such a yi)
+
+iq hospital. Data thus collected
+
+pases ‘
+‘he other sources of data collection which eo
+
+ome under record
+
+(a) Census:-The total process of collectin a
+
+sical & social data pertaining to all pessons i
+
+e008.
+
+The first census was done in 1872 & every 10 years it d
+
+years itis repeate
+
+The data on age, Sex, income & other information obisme,
+
+4 routine in regi
+maul irths, death
+de use of in demograph
+
+hy and public heal
+
+ton ofa,
+ta,
+
+Compliing & publishing demograph
+
+in & country at specified time is call
+
+called day,
+Processci,
+recordeg
+
+On org
+sath.
+: biained in census provides a
+
+Vinvestigg. | gseforplanning action & research in the field of medicine as well a othe nec
+ae Sectors
+(b) Registration of Vital Events:-In India re
+ip *gistration of births, deaths, marriage:
+
+© be trans. J jgmundtony by law. This is a foundation of health & vital statistics. This compulsory
+‘for varia. | istration act came in 1970. Bes
+er time is i
+
+é (c) Sample Registration System-It is a dual record system, consists of contineous
+
+enumeration of births & deaths by an enumerator. It is an independent survey every 6 months
+yan investigator.
+
+Due to sample registration system, it is prossibel to get reliable information of birth
+& death rates, age specific fertility & mortality rates, and infant mortality rates
+
+(@) Hospital Records-This is a basis & primary source of information about dis-
+‘ass prevalent in a community. This data gives useful information regarding time, place,
+enon & distribution of various diseases
+__ (¢) Research Findings:-Researches done in hospitals
+‘ies us the data which is useful for planning & implement
+seer,
+
+Classification of Data-
+
+__ The collected data is not in easy assimilable fo
+Maisto classify it, The items having common chareten
+
+“Sis splayed in tabular form.
+
+and medical institutions pro-
+ation of health activities in
+
+rm. The first step in the analysis of
+stic are brought together before the
+
+Scanned with CamScanner
+============================================================
+PAGE 266 of 447
+============================================================
+260 Basics of Res -
+
+14 Medical Statistics for Ayurved
+
+at
+
+Classification Is the grouping of related facts into classes, Facts or c 7
+class differ from those of another class with respect to some charecteristics call i
+classification, 4
+Presentation: rimary
+Objective of Classification or Utility of Data Presentat t
+
+(To Condense mass of data.
+
+Qualitative
+(ii) To facilitate comparison a
+(iii) To highlight important information. Bjscrete
+
+(iv) To enable statistical treatment ofthe material collected (p Primary/Direc
+
+Minnes directly f
+
+‘Types of Classificati bor
+
+) be colle;
+
+(i) Geographical (ii) Chronological oe a
+i tative By Dit
+
+(iii) Qualitative (iv) Quantitative o By See
+
+(i) Geographical Classification-Data are classified on the basis of weouraopig
+or locational differences between the various items.
+
+o » Sending Env
+‘put can be done
+(By Postal Ques
+Dut the respons:
+(ii) Secondary
+are utilized b
+or indirect data.
+ae
+
+(i) Chronological Cassification-When data are observed over a peridot ing
+the types of clasification is called chronological classification
+
+(ii) Qualitative Classifieation-When the data is classified on the basis of som
+attributes or quality such as sex, literacy, religion etc which can not be measured is ce
+qualitative classification
+
+(iv) Quantitative Cla
+
+ication-When data is classified on the basis of son
+
+charecteristic that can be measured is called quantitative classification e.g. height, wheigh, —_—
+tempreture etc aay
+In this type of classification there are two elements !
+aie
+
+(i) Variable- That is measurement itself. |» Qualitatiy
+
+(Gi) Frequency:-How many times the measurement is measured measurable
+Principles of Classification:- data there
+
+(@) The number of classes should preferably between 5 to 15. erent the c
+
+(b) As for as possible one should avoid odd values of class intervals.
+(© Thestarting point ie. the lower limit ofthe frst class should either be 2270 01°°
+or a multiple of 5.
+
+(@) The interval should be equal forall classes.
+
+(©) If possible : “
+sod iter snaps ended classes should be avoided as this presets problemsin
+
+Scanned with CamScanner
+============================================================
+PAGE 267 of 447
+============================================================
+Data
++
+
+ualita
+
+Quali Quantitative
+or or
+
+Discrete Contineous
+
+(i) Primary/Direct Data-The data that is coll
+ys sabordinas directly form the source of informs fag
+pranary data can be collected in three methods; tie
+
+By Direct Personal Observation, itis considered b
+is considered as accurate but ni
+
+5 of, ®
+Se0Rra the extent of study is large
+») By Sending Enumerators with Questi
+Peroid of but can be done with proper training and supenision.
+(By Postal Questionarie Method, It is the cheapest method of collection
+
+but the response rate may be comparatively less.
+
+the basis o
+Pf
+(ii) Secondary or Indirect Data-If the data collected by one person or
+
+neasured is cae
+eve study are utilized by another person or agency for another sty, it scaled secondary
+1¢ basis of me [ee indirect data. Secondary data is advisable provided its accuracy is ascertained
+height, whege Primary Data
+Qulitative Quantitative
+1. Qualitative/Discrete data-Qualitative data is defined as the data that is not
+precisely measurable. It is a subjective mearsurement and can vary between observers. In
+‘qualitative data there is no notion of magnitude and posses only one variable that is number
+of persons not the charecteristics.
+Qualitative data are discrete in nature such as number of deaths in different years,
+Population of different towns, persons with diferent blood groups in « population and so
+so 0,
+sro OF > < “
+ee Iequaitative data is measured through naming the charestens0& 8 called “Nomi-
+nal Data,
+
+Present/Absent
+Cured/Not cured
+
+eg Pain -
+Disease -
+
+Scanned with CamScanner
+============================================================
+PAGE 268 of 447
+============================================================
+262 Basics of Research Methodology and Medical Statistics for Ayurvert
+
+And the qualitative data is expressed in some intrensic order
+as “Ordinal seal
+
+ai
+nd a true 71
+
+por se
+eg, height, weie
+
+easurement
+
+called “0 and the scale of n
+
+Mild/Moderate/Severe
+e/Mild
+
+or Severe/ Moder
+
+Income Poor/Moddle/High
+
+Qualitative data is also called as “Categerical data” as it 1s categoriz £
+name like present/absent, cured/ not cured, mild/moderate/severe ete Qualitativ
+In medical studies, qualitalive data are mostly collected in pharmacolog or
+action of drugs, in clinical practice to test or compare the efficary of drugs, vaccine ise
+oF line of treatement, In demography, to find births, deaths, still births etc
+“The results of qualitative data are expressed as a ratio, proportion, percentage A
+rate. ‘Nominal
+The statistical methods commonly employed in analysis of qualtitative dat ‘i
+“Standard errors of proportion” and “Chi-square tests”. a
+2. Quantitative or Contineous Data- Quanititative data is defined as the das . Pain-
+is accurately measurtble by some instrument, device or some technique, In quanti ay
+data there may not be any difference in the values between observers. Bissene
+It is also called “Numerical data”. as it is grouped in numbers e.g. weight, heig
+blood pressure, temperature, pulse rate, Hb etc.
+It is also called as “Contineous Data” as each individual has one mearustemet
+from a contineous spectrum or range such as temprature from 35° to 42°c, or height fi
+150 to 180 cm. etc. () Groupe
+Statistical methods employed in analysis of quantitative data are mean, range,ste | SeRtage of 10 men
+dard deviation, coefficient of variation, correlation coefficient.
+The quantitative data that can be expressed only in whole numbersis called “Dien
+Data” eg. pulse rate, number of RBC’s, number of boys in a class etc
+The quantitative data that can take innumer e
+tay rable values either whole numbers 9
+fractions is called “Contineous Data” ae
+©. Height, weight, temperatures etc Cha
+‘The quantitative data can be pa 5 pect
+ane can be measured either in an interval scale or in ratio scale cour
+‘Interval Scale” are used ‘ sc | ii
+interval it to measure the variables that are having equ * :
+Is but an arbitary zero point 2. Valid
+©-g temperature, 3. Precis
+
++4. Retiat
+
+Scanned with CamScanner
+============================================================
+PAGE 269 of 447
+============================================================
+” day
+
+ay
+
+Bech Se ec
+
+Mpeand a te Zer0 point
+on height, weight, volume ete
+
+263
+
+‘hat are having @ constant
+having a constant
+
+Secondary/tndirect
+
+zed by
+Y Some
+an Qualitative Quantitative
+ooh or or
+Peration Discrete
+Contineous
+centa
+ge * i
+or al Ordinal Discrete Conti
+‘call ; : | si
+a Pain- Pulse rate Height
+di thay Pain- Mild/ Number of Weigh
+ita
+ne Present! Moderate/ RBCs ‘Temperature
+s
+a, heig Absent jevere etc ete
+t Data
+asrement
+ae Grouped Ungrouped
+(i) Grouped data:-The data which is presented in groups e.g. haemoglobin per-
+
+ce, stan. setlage of 10 men can be presented as-
+
+13.2gm% = - 3 men
+Piserete 13.9 gm% > 4men
+
+12.5 gm% - 3 men
+
+(i) Ungrouped Data:-The data which is presented individually e.g. Haemoglobin
+Peventage of 5 men can be presented as-12gm%, 12.9gm%, 13.1 gm%, 13,5gm%, l4gm%
+
+Charecteristics of Data-
+
+i.e., measures true values
+measures only what is supposed to be measured.
+
+gives adequate details of measurement.
+
+bers oF
+
+Scanned with CamScanner
+============================================================
+PAGE 270 of 447
+============================================================
+264
+
+Basics of Research Methodology and Medical Statistics for Ayurvedic ,
+ty,
+
+Series & its Types
+
+ae - 2A sequence of numerical datas called series. Anumber of objecs
+'ged or coming one after the other in succession is called a series
+
+Types-
+Series
+
+Discrete, Contineous
+series, the data is collected and arranged as
+
+There are no fractions in the series.
+(ii) Discrete:-When data of the series contains only whole numbers, itis cay
+
+discrete series.
+e.g -Number of patients dying from cancers
+-Number of RBC’s in humans.
+e.g. series-15, 19, 23, 25, 27, 35, 37 etc.
+(iii) Contineous Series:-When data of the series contains both whole numbers ai
+fractions, it is called contineous series. It takes all possible values in certain range
+eg. series (Hbgm%)-8,9, 10.5, 10.7, 11.1, 11.3, 11.8.
+‘Analysis & Interpretation of Data
+
+__ Data analysis and interpretation is the process of assigning, meaning to the colleved
+information and determining the conclusion, significance, & implication of the findings
+statistical data analysis and applying statistical significance test, one has to make severd
+_assumptions to obtain correct & meaningful results.
+Objectives of Analysis-
+(@ Evaluate & increases data quality
+Gil) Access possible bias
+Gi) Estimate measure of frequency
+_ (iv) Estimate measure of strength of association.
+7 Analysis-
+
+zi the data for analysis.
+
+ice detect invalid values, investigate unsual numbers
+= The number of variables for analysis is reduced bY conti
+combined variables, extraneous details are avoided
+
+chet
+
+Scanned with CamScanner

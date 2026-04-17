@@ -1,0 +1,726 @@
+# CHUNK 20/30 — Pages 286 to 300
+
+============================================================
+PAGE 286 of 447
+============================================================
+[ox
+
+Scales of Measurement
+
+Avvariable is defined as anything that varies or changes in value. A vara
+that may assume different numerical or cat
+
+ristic that vary in quantity, intensity or amour}
+
+variables are things that we measure, control or manipulate in research
+20/80 mmHg. 130/99
+
+Example: Blood pressure is @ variable, it can take on values like |
+
+Variable-
+able can also be defined as anything
+
+values A variable refers to charectet
+
+mmHg, 170/110 mmHg ete
+Marital status is a variable, it can take on values of - never married/ single/ ma.
+
+ried/ divorced) widowed.
+‘Similarly height, weight, temperature, intelligence, income ete are variables which
+
+can take on any value.
+
+‘Types of Variables-
+
+A. On the basis of nature, variables are of 4 types-
++
+Independent
+
+£ T
+Discrete Contineous
+
+(I) Discrete Variable-
+A variable which takes only particular values i.e., whole numbers and no fractions
+
+Dependent
+
+is called discrete Variable.
+eg. number of students in a class.
+Population of a country.
+Gender- male/ female
+Economic status - poor/ middle class/ rich etc.
+All such variables that produce data that fits into categories are said to be discrete o"
+categorical or classificatory variables,
+te Contineous Variable-
+variable taking all possibl. i i vided into
+ee nee in a certain range and can be divided int
+eg. weight, Height, Temprature, income, age etc.
+
+Scanned with CamScanner
+============================================================
+PAGE 287 of 447
+============================================================
+sf Mensurem
+
+Spat vaisble. A dependent var, IRE Outcome of another vatiable is called
+
+el 19 change Whenever independent variance °°, Med 4s the event studied aed
+eo reistred sis altered. Dependent variable is only
+fy
+
+y’ is dependent variable
+
+nis also called as-
+
+ical oF cate, ee + Response variable
+ty or an ti?
+Y OF amount ye + Measured variable
+e
++ Experimental variable ’
+
+30 mmHg
+
+130/09 (IY) Independent variable ;
+variable are tho |
+
+Tied single’ my Independent variable are those that are manipulated,
+eg j
+
+© variables which
+
+eS
+
+5
+
+5
+1 Es
+spendent
+
+20 30 40 50
+Age in years
+
+nd no fractions
+
+Hear ‘age’ is an independent variable
+Hbgm®% is a dependent variable
+
+Independent variable is controlled by the experiment
+Itis also known as
+
+* Predictor variable
+
+*  Controtied variable
+
+* Explanatory variable.
+
+be disorete or
+
+- divided inte
+
+Scanned with CamScanner
+============================================================
+PAGE 288 of 447
+============================================================
+282
+
+Variable
+
+Interval
+
+Nominal Ordin
+
+(i) Nominal Variable
+
+Nominal variables are variables that have two or more categories, but no intr
+
+order.
+e.g. Gender - male or female
+(ii) Ordinal Variable-
+
+Ordinal variables are variables that have two or more categories and can be o
+
+or ranked,
+e.g. Pain- mild/ moderate/ severe
+
+(iii) Interval Variable-
+‘These are variables for which their central charecteristic is that they can be me
+sured along a continuum and they have a numerical value. They have an arbitary 0
+
+point.
+eg. Temperature measured in degree Celsius or Fahrenheit
+
+(iv) Ratio Variable-
+
+‘These are similar to interval variable; they feature an identifiable absolute ze0
+point.
+
+eg Temperature measured in Kelvin as 0 Kelvin (absolute zero) indicates that tse
+is no temperature whatsoever. Height, weight, distance, blood pressure, pulse etc are other
+examples of ratio variables.
+
+Measurement-
+
+Measurement is finding a number that shows size or amount of something,
+Measurement can also be defined as the assignment of a number to a charecteristic ofan
+‘object or event, which can be compared with other objects or events.
+
+eg. — charecteristic - Height
+measurement - 150 cm or any other value
+Scales of Measurement:
+‘Measurement scales are used to categorize and quantify variables
+
+Scanned with CamScanner
+============================================================
+PAGE 289 of 447
+============================================================
+y can be mea.
+arbitary zero
+
+bsolute zero
+
+es that there
+ste are other
+
+something.
+sristic of am
+
+sho ales exist
+
+q
+22% ay Kbeaity-Each value of measuremeny hy,
+
+r: 2a
+
+'© OF more Of the fo)
+following properties of
+
+¢ @ unique
+(b) Magnitude-Values on the measurement Scale pi aise
+
+relationship 10 one another i.e., som,
+ual intervals-Units along the
+
+cenoe" 4 8 the scale are equal to one another
+
+(@ A minimum value of zero-The scale ha
+
+‘Tue or absolute zero point below
+
+‘Types:
+nly used measurement scales in statistics are as-
+
+Scales of measurement
+
+5 T T +
+Nominal Ordinal Interval Ratio
+() Nominal Scale-
+
+Inthis type of scale values assigned to variables represent a descriptive category
+
+turhaveno inherent numerical value with respect to magnitude. eg. gender. religion, class
+
+‘plumbers etc are measured on a nominal scale.
+(ii) Ordinal Scale-
+The ordinal scale has the property of both identity and magnitude, In this type of
+scak, data is shown simply in order of magnitude, since there is no standard of measure-
+‘nent of differences, this scale represents an “Ordered Series” of relationship or rank or-
+
+er.
+
+» 1
+WAS pain Moderet pain
+
+eg. Visual Analogue Scale ( VAS)-
+Ona scale 1 to 10 with 1 being ‘no pain’ & 10 being high pain.
+
+= 10
+High pain
+
+This data is also considered as non-parametric and cann’t be added etc
+
+£8 products ranked by costumers-
+L-best
+
+Scanned with CamScanner
+============================================================
+PAGE 290 of 447
+============================================================
+284 rch Methodatogy and Medi tistics for Ayurvedic Seba,
+Basies of Resea .
+(iii) Interval Seale
+
+This scale has the properties
+quantity and
+
+al interval
+
+of identity, magnitude and
+
+1 has equal units but for which zero represen
+
+This scale represt
+additional point of measurement
+
+e.g. Fahrenheit scale
+
+Where difference between 60°F and 70° F's equal to difference between 707
+80°F
+
+The zero doesnot represent the absolute lowest value, rather it is point on th
+swith numbers both above & below it
+
+eg -30 -20 -10 0.70 +20 +30
+(iv) Ratio Scale-
+
+‘The ratio scale satisfies all four of the properties of measurement that is ident
+magnitude, equal intervias and a minimum value of zero. . This measurement scales
+Similar to the interval scale as both scales represent quantity and has equality of unis
+
+e.g, mearsurement of height & weight etc
+‘Table showing properties of different scales of measurement:
+
+Scale | Identity] Magnitude| Equal Absolute
+Sa ‘Intervals Zero
+Nominal) v
+Ordinal
+Interval | ¥
+Ratio | ¥ |
+
+KAA
+AA RK
+KKK
+
+Scanned with CamScanner
+============================================================
+PAGE 291 of 447
+============================================================
+Measures are the-statistical consta
+
+ints Which enable
+gm ve seicace ofthe sshole S Which enable us to comprehend in a single
+
+(Professor Bowley
+hat is ig Measure .
+met ‘entity bees
+a
+ent sca Sy =
+Of units Measures of central tendency Measures of dispersion %
+x &
+or
+Measures of location/position Measures of variability :
+7 £ T _ +
+Mean Median — Mode Range Mean or Standard
+Average deviation
+deviation
+
+Measure of Central Tendency-
+
+The measurements that are describing the tendency of the data tot be in the centre
+(middle) are called “Measures of central tendency” or “Statistical averages”.
+
+The measure of central tendency makes reduction or condensation of a group of
+
+sbservations into a single number.
+It makes possible the compirision of different sets ot data and provide valid inter-
+
+The important measures of central tendency are-
+1. Mean/The Arithmatic Mean/Average
+
+2. Median
+
+3. Mode
+
+Properties of “Good Measure of Central Tendency”
+"1 It should be rigidly defined (well defined formulls).
+2 It should be easy to calculate & easy 10 understand
+
+Scanned with CamScanner
+============================================================
+PAGE 292 of 447
+============================================================
+286 Basics of Research Methodology and Medical St Seta
+ny
+
+3. It must be the representative of whole grouP.
+4. It should be based on all obsesvations
+
+5. It should be affected by much extreme values
+6. It must be amenable for further mathematical and statistical operation,
+
+7. It must be less amenable to sampling fluctuations
+
+(A) (a) Mean/ Average/ Arithmatic Mean-
+
+The arithmatic mean is defined as the sum of observations divided by the to,
+number of observations
+
+=Ex
+5
+
+x = Arithmatic mean
+‘Ex = Sum of observations (x,+%,+,4.....%,)
+n= Number of observations
+Other Definitions of Mean/ Average:
+1, An average is a figure that represents the whole group. (Clark)
+2, An average is a single value which is selected from a group of values to represent
+them in the same way. (A.E. waugh)
+3, An average is a single value with in the range of data that is used to represent al
+the values in a series, it is also called as “measrue of central value”. (Croxton & cowdon)
+4, Average is an attempt to findout a single figure to deseribe whole group of fg:
+ures. (Clark & Schakade)
+5. Average is a typical value around which all other figures concentrate. (Simpson)
+Weighted Mean-
+Weighted mean is the average of grouped series in a frequency distribution table. It
+is also known as Grand mean or Mean of means,
+Assumed Mean-
+‘When large number of observations are involved in the data, an “Assumed meat
+arbitary taken as mean from the set and is subtracted from each observation, then devito"
+
+us ed values from assumed mean is added fi ay
+__ sumed mean and the set. . to find mean of difference betwee!
+
+Scanned with CamScanner
+============================================================
+PAGE 293 of 447
+============================================================
+vedic g, ar contral Tendency
+
+: single arithmatic Weighted Assumed nile
+ions a4 =a a Combined
+frommullas to Calculate Mean. “
+-d Data/Simple ,
+vt For Ungroupe eries- “Simple Arithmti
+es ations are large
+Arithmatic mean ,
+=
+™
+x ‘Arithmatic mean Ly
+x= Sum of observations (x,+x.4x,4....%.)
+n= “Number of observations
+epresent Example-Diastolic BP of 10 undividuals is as-
+83, 75, 81, 79, 71, 95, 75, 77, 84, 90
+ssent all
+»wdon)
+of fig-
+ipson)
+
+Scanned with CamScanner
+============================================================
+PAGE 294 of 447
+============================================================
+ple-Incul
+
+Basics of Research
+
+Met
+
+sation peroid of 9 polio cases is given
+4, 16, 17, 18, 19, 21
+
+nodotogy and Medical Statistics for Ayurver,
+
+Let us take
+a
+3
+20(W) 20-20 0
+m4 24-20 +4
+16 16-20 4
+17 17-20 3
+18 18-20 2
+19 19-20 “1
+21 21-20 +1
+180 0
+
+180_
+9
+
+(b) Height in cms of 7 children are given below
+
+=20 - by Arithmatic mean
+
+- by Assumed mean
+
+x= 148, 143, 160, 152, 157, 150, 155
+
+Arithmat
+
+mean-
+
+065 = [152.1
+
+148+143+160+152+157+150+155
+Seo
+
+Assumed mean-Let us take 150 as assumed mean
+
+w= 150
+
+Scanned with CamScanner
+============================================================
+PAGE 295 of 447
+============================================================
+yy
+
+For grouped data, weighted mean is applied
+
+When the number of observetions is large, the data are arranged in groups and
+Ssueney distribution table is prepared first. In all grouped series, only weighted mean has
+‘ste found and not the ordinary mean
+
+Steps to calculate weighted mean-
+
+Frequency distribution table is prepared
+
+“Mulliply the mid value of group to frequency
+
+axxf 8 2
+
+“Suin the resultant values and divide by number of observation to obtain weighted
+
+me of 30 servants- males & females
+$ servants = 400/ month
+
+Scanned with CamScanner
+============================================================
+PAGE 296 of 447
+============================================================
+Basics of Research
+
+M
+
+1 Statistics for Ayurvedic sy
+
+Methodology and :
+
+ix
+4000 _|
+12000
+Dfk=16000
+X=Efx = 16000 = 533, 33
+=f 30,
+Example 2- a
+Weitht of Mid point or No. of children | Weight contnbuteg
+children(kg) | average wt. in each group | by each group
+x each group 0 xf
+x
+60.5 10 10x605
+61.5 20 20x 61.5
+62.5 45 45 x 65.5
+63.5 50 50 x 63.5
+64.5 60 60 x 64.5
+65-66 65.5 40 40 x 65.5
+pal e6.5 15 15 x 66.5 = 9975
+== 240 Ex f= 15310
+
+_ [Age group] No, of small pox | Fatality rate, fx
+years cases Percent
+
+| £ =
+150 35.33 | 5299.5
+304 2138 | 6499.52
+421 16.86 7098.06
+
+Bear ibiiiee 14.17 | 2408.9
+
+N==f= 1045 | 21305.98
+
+Scanned with CamScanner
+============================================================
+PAGE 297 of 447
+============================================================
+Ayurvedic Sch of Central Tendency
+ly
+
+pas
+£° SF
+21305.98
+70S
+2039
+
+gxample-4
+
+x= a =15
+Example-5
+Mean days of confinement after delivery-
+Days of No. of Total days of
+Confinement |  Petients each group
+f fx
+5 20.
+4 28
+4 32
+3 27
+2 20
+18 137
+
+Mean in Grouped Data-
+‘any arbitary working origin (w)
+mid value from working origin (x, - w) = x
+
+Scanned with CamScanner
+============================================================
+PAGE 298 of 447
+============================================================
+292 xd Medical Statistis for Ayurvedic 5
+Sch,
+he,
+
+Basics of Research Methodology 4m
+
+(©) Maltiply requeney with working unit =f
+
+(4) Calculate the mean in working unit
+
+| Tat
+(e) Mulliply this mean by class interval
+(0) Add this to working origin (w)
+This gives the mean.
+
+I which may be 1, §,0F 1088 the case my
+
+Weight | Mid value] Frequeney] Working unit] Group weight|Sum of
+ke | os aca % f%
+
+10%-2 20,"
+
+60-61 2
+61-62 20x-1 20
+62.63 40 | 0
+
+50% 30
+60%+2 120
+40x43 120
+
+15x
+
+A ss x Class interval
+7-3 x 1=1.29
+(Class interval =1)
+X=wt+y
+
+= 62.5 + 1.29= 63.79
+
+Scanned with CamScanner
+============================================================
+PAGE 299 of 447
+============================================================
+‘op Central Tendency
+“an not be determined
+grecanmorbe determined by jn.”
+sg nisaffected Very MUCH by exter gn
+
+aphically
+
+“sured quantitative
+
+1, When the scores are distributed s
+
+()2. MODE-
+
+Mode” (Kenny)
+
+2 The Mode may be regarded as the ty
+
+Example-
+(Ina Tuberculin test of 10 boys given below-
+
+size of induration (mm)= 3,5,7,8,8,8,10,11,12
+8 mm is the mode.
+(i) Diastolic B.P. of 10 individuals is given below
+
+mmig- 80, 85, 85, 90, 84, 85, 95, 100, 85
+85 mm Hg is the Mode.
+
+gmeannot be obtained even iy sn)
+
+valitative
+harecters like intelligenc
+
+‘ymmetrically|
+oot badly skewed. The’ ‘allyl around
+l lean is the cen
+Me eiciutes to its determination nen
+When the measure of central tend
+2 ‘ency having the greatest stability is wan
+
+of th ;
+ere Me Yatiable which occurs most fequentiy ifs distribution is called
+
+Pical of a series of values. (Croxton &
+
+cowdon)
+3, Mode is the value occuring most frequently in a series of i
+
+& central point, ie, wh
+ity in the distribution and
+
+d
+
+items. (Zizek)
+
+[Class Interval scores (x)
+195-199
+
+190-194
+
+185-189
+180-184
+175-179
+170-174
+
+() Frequency
+TerT
+
+Scanned with CamScanner
+============================================================
+PAGE 300 of 447
+============================================================
+Basics
+of Research Methodology and Medical Statistics for Ayurved,
+
+Let us find the mid pointx
+
+ey Mid pola x|
+
+190-194
+
+185-189 \ 187
+180-184 10 18
+170-174 2 i2_|
+
+Crude mode-182, as its frequency is 10.
+(i) True mode-
+The true mode is the point or peak of greatest concentration in the
+
+is the point at which more measures fall than any other point
+(ii) Crude mode-
+The crude mode is only approximately equal to the true mode
+Graphical presentation of mode:
+
+ys
+
+} Mode
+
+0 x
+
+Relation between Mode, Mean & Median:
+A formula for approximating the true mode, when the frequency distributo
+
+symmetrical or atleast not badly skewed.
+Mode = 3 Median - 2 Mean
+
+Mean-Mode = 3(Mean-Median)]
+
+Merits of Mode-
+
+1. Itis applicable to qualitative and quantitative type of data,
+2. Mode is not at all affected in extreme values,
+
+3. Mode is readily, comprehensive and easy to calculate
+
+* 4. Modes the avera; r ‘ : crea
+“made ige, to be used to fi : anufacture of
+germents and shoes ete (0 find the ideal size e.g. in manufactu
+
+5. Mode can be obtained graphically.
+
+Scanned with CamScanner

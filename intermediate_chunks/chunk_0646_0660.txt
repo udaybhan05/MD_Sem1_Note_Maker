@@ -1,0 +1,738 @@
+# CHUNK 44/53 — Pages 646 to 660
+
+============================================================
+PAGE 646 of 785
+============================================================
+Advancements in the field of research in AYUSH and Safety Aspects
+Method Maesures
+
+Normal Values IL Interpretation
+| colorimetr; hol 1, ||mg/dL of heart disease
+| Eee alieuolesterol, ire 100 mg/dL || High Triglycerides:
+er HDL, HDL:>40 mg/dL Metabolic syndrome,
+triglycerides (men),>50 mg/dL ddiabetes
+(women)
+Triglycerides: <150
+mg/dL
+
+Kidney Function Test |
+
+ae Creatinine Creatinine, Heat Geo is ae Creatinine/BUN3|
+and B ADK
+
+a assty8 || BUN, eGFR 1.1 mg/dL (women e€GFR<60mL/min: |
+BUN:7-20 mg/dL Kidney damage
+
+eGFR:>90 |
+| mL/min/1.73m/ I
+
+Hives Heaction Test ALT, ast. ||ALT: 7-56 U/L High ALT/AST: Liver||
+(FT) ALP > AST: 10-40 U/L injury, hepatitis 1]
+
+Ree? ALP: 44-147 U/L || High Bilirubin: |
+Fe Bilirubin: 0.1-1.2 |! Jaundice, bile duct \
+
+mg/dL obstruction |
+Albumin: 3.5-5.5 |
+
+g/dL |
+
+Average _|/Normal: <5.7% High HbA 1c: Poor
+blood glucose Prediabetes: 5.7% long-term glucose
+Over 2-3 |/6.4%
+
+control, diabetes
+Diabetes: > 6.5%
+
+0.6-1.3 mg/L High Cystatin C: Early
+
+CKD marker, better
+
+than creatinine
+30-30 mg/g: Early
+kidney damage
+>300 mg/g: Advanced
+
+Kidney damage
+
+Nephelometry or
+turbidimetry
+
+Microalburmin
+Estimation
+
+Nephelometry or
+immunoturbidimet
+
+Clinical pathology laboratories use a variety of basic and advanced instruments to
+analyze biological sam
+
+ples and diagnose diseases. Below are some common instruments
+sed in clinical pathology labs, along with the techniques associated with their use.
+
+Basic and Advanced Instruments in Clinical Pathology
+1. Auto Cell Counter:
+
+© Purpose: Analyzes blood samples to count different types of blood cells
+(e.g., red blood cells, white blood cells, platelets).
+
+i i isplayed digitally for fast and
+ique: Automated sampling, with results disp
+alae cell counts. Used in routine Complete Blood Counts (CBC).
+============================================================
+PAGE 647 of 785
+============================================================
+Research Methodology & Biostatistics 62]
+3. Sandwich ELISA:
+
+o Two antibodies specific to different epitopes of the target antigen are used,
+One antibody captures the antigen, and the other, conjugated with an enzyme,
+binds to it for detection.
+
+o Pros: High specificity and sensitivity.
+
+o Example: Used to detect cytokines, hormones, and viral proteins.
+
+4. Competitive ELISA:
+
+o The sample antigen competes with a reference antigen for binding to a fixeq
+amount of antibody. The amount of color produced is inversely proportional
+to the antigen concentration in the sample.
+
+o Pros: Suitable for detecting small molecules like hormones and drugs.
+
+Applications of ELISA
+
+Disease Diagnostics: Used for detecting infections (e.g., HIV, hepatitis),
+autoimmune disorders, and allergies.
+
+Hormonal Assays: Measurement of hormone levels, such as insulin and hCG.
+Food Safety Testing: Detection of allergens, toxins, or pathogens in food products.
+Vaccine Development: Monitoring immune responses in clinical trials to evaluate
+vaccine efficacy.
+
+Advantages of ELISA
+
+Highly Sensitive: Capable of detecting very low concentrations of target molecules.
+Quantitative: Provides precise and accurate measurements of antigens or
+antibodies.
+
+Versatile: Can be used to detect a wide range of molecules, including proteins,
+hormones, drugs, and antibodies.
+
+Cost-Effective: ELISA kits are relatively affordable and available for a wide range
+of applications.
+
+Disadvantages of ELISA
+
+°
+
+Time-Consuming: Multiple washing and incubation steps are required, which can
+prolong the time to obtain results.
+
+Interference: Cross-reactivity and non-specific binding can occur, leading 10
+inaccurate results if the assay is not well-optimized.
+
+Skill Requirement: Requires trained personnel to perform and interpret the assay,
+especially for complex tests.
+
+Interpretation
+ue 7126 mg/dl. FBS) F
+. ‘dL Pp i
+| enzymatic method, pie level || PPBS:<140 mg/dL iar Bae
+RBS:<200 mg/dL <70 mg/ML:
+
+meee
+============================================================
+PAGE 648 of 785
+============================================================
+Advancements in the field of research in AYUSH and Safety Aspects
+
+, Significant Contributions:
+0 Formulation of national policies on Ayurveda research and education,
+0 Support of extramural and intramur
+studies in academic institutions and h
+Central Council for Research in Ayurvedic
+Overview: CCRAS is an auto
+on scientific research in Ayy
+and collaborative studies,
+« KeyResearch Areas:
+o Pharmacological Validation: Research on the therapeutic properties of
+Ayurveda formulations and herbs.
+0 Clinical Trials: Rigorous trial
+in managing conditions such
+diseases,
+
+1.1.3 Indian Council of Medical Research (ICMR)
+
++ Overview: ICMR primarily focuses on modern medicine but has been working to
+integrate Ayurveda into public health systems through collaborative research.
+_¢ KeyContributions:
+@ Clinical Validation: ICMR collaborates with CCRAS to conduct clinical
+trials on Ayurveda interventions using biostatistical methods.
+_ © Ayurgenomics Project: This groundbreaking project correlates the
+Ayurveda concept of Prakriti (body constitution) with modern genetics.
+1.1.4 Council of Scientific & Industrial Research (CSIR)
+
+* Overview: CSIR conducts multidisciplinary scientific research, including the
+digitization and validation of traditional knowledge in Ayurveda through modera
+scientific frameworks.
+
+* Key Initiatives:
+
+0 Traditional Knowledge Digital Library (TKDL): A collaboration with
+AYUSH to digitize Ayurveda manuscripts and protect India's intellectual
+property rights globally. me
+
+© CSIR-IIIM: Research on the therapeutic potential of Ayurveda medicinal
+plants using Phare and biostatistics,
+
+* 11.5 All India Institute of Ayurveda ( :
+
+* Overview: AIJA is a premier institute for inagien rece em —
+Ayurveda with contemporary senses to promoleg Nit — a
+
+' Key Focus Areas: Chronic disease managemen’ ;
+
+evidence-based Ayurveda education.
+
+al research schemes to fund Ayurveda
+ospitals,
+
+Sciences (ECRAS)
+
+homous body under the Ministry of AYUSH, focusing
+tvedg, It conducts clinical research, drug development,
+
+§ to assess the efficacy of Ayurveda treatments
+as fever, diabetes, arthritis, and cardiovascular
+============================================================
+PAGE 649 of 785
+============================================================
+Recent Advances In The
+Field Of Research In
+Ayurveda
+
+eee eee eeeeeeneeenees
+
+on recent projects and financial benefits to researchers in the |
+
+Recent advancements in the field of Ayurveda research reflect a growing recognition
+of the system's potential to contribute to global healthcare. With support from both
+governmental and private organizations, Ayurveda is increasingly integrated with modem
+scientific practices, focusing on clinical yalidation, pharmacological research, and public
+health applications. This integration is crucial for developing evidence-based approaches
+that combine the ancient wisdom of Ayurveda with contemporary biostatistics and
+genomics. Furthermore, a range of digital platforms and projects have been established to
+enhance the accessibility of Ayurveda research, while innovative fellowship schemes
+provide opportunities for budding scholars, The synergy between traditional knowledge and
+modem science not only strengthens Ayurveda's position in the global health landscape but
+also ensures its continued evolution and relevance, :
+
+The topics are classified as follows :
+
+1. Organizations
+1p, Projects
+2 E- Portals
+
+1.1 Government Organizations
+1.1.1 Ministry of AYUSH (Governmentof India)
+* Overview: The Ministry of AYUSH promotes the development of Ayurveda, Yos*
+Naturopathy, Unani, Siddha, and Homeopathy (AYUSH systems), It plays 4 ert
+role in policymaking, regulation, and funding of Ayurveda research nationwide.
+============================================================
+PAGE 650 of 785
+============================================================
+; Advancements in the field of research in AYUSH and Safety Aspects
+on Emission Tomography)
+
+cts poepnolic and chemical activity in the body using a
+‘i It's commonly used to detect cancer, heart problems, and
+
+joactive tracer is injected into the patient's body, and the
+radiation emitted from the tracer as it accumulates in
+es. The PET scanner converts these emissions into 3D
+
+show the process of tracer injection, scanning,
+
+resulting images that highlight areas of abnormal
+============================================================
+PAGE 651 of 785
+============================================================
+Research Methodology & Biostatistics 629
+
+1.2.3 Amrita School of Ayurveda, Kolla
+» Overview: Amrita School of Ayurveda is part of Amrita Vishwa Vidyapeetham
+University and integrates traditional Ayurveda with cutting-edge biomedical
+
+research.
+
++ Key Focus Areas: Ayurveda pharmacology, integrative medicine, clinical trials, and
+traditional Ayurveda treatments.
+
++ Significance: A leader in Ayurveda drug development and evidence-based
+validation of Ayurveda treatments.
+
+1.2.4 The AryaVaidya Pharmacy (AVP), Coimbatore
+- Overview: AVP is one of the oldest and most respected institutions in Ayurveda
+practice, research, and medicine manufacturing.
++ Key Focus Areas: Ayurveda clinical trials, drug formulation, and Pancakarma
+
+therapies.
+
+- Significance: Renowned for its commitment to scientific research and international
+collaborations in Ayurveda.
+
+1.3 Pharmacies
+
+1.3.1 Shree Dhootapapeshwar Limited (SDL)
+: Overview: SDL, established in 1872, is one of the most prestigious names in
+Ayurveda pharmaceutical manufacturing. It produces authentic Ayurveda medicines
+based on classical formulations, maintaining high-quality standards.
+« Key Products: Classical formulations like SwarnaBhasma, Saraswatarishta, and
+a wide range of Ayurveda medicines. 7
++ Significance: SDL maintains the purity and efficacy of Ayurveda formulations
+through a blend of traditional methods and moder processes.
+1.3.2 Himalaya Drug Company
++ Overview: Himalaya is globally recognized for combining Ayurveda practices with
+modern scientific research. Founded in 1930, it is known for creating standardized,
+: Liy.52, Himcolin, personal care items, and herbal supplements.
+a has brought Ayurveda & Herbal Medicine to the gl ba
+ative, research-backed herbal products for a wide audience.
+
+(me)
+
+of India's oldest and most tru
+raditional Ayurveda formulations.
+============================================================
+PAGE 652 of 785
+============================================================
+@
+
+if 12 Global Centre for Traditional Medi
+", Overview: The Global Centre for
+
+:
+A Var Cemen; Sin the leld of
+d e) fi resea:
+le of Ayurve a In t Cating m
+
+Key Focus Areas: The yo
+
+disorders. tch in AYUSH and Safety Aspects
+
+ental health and neurological
+
+cine (GcTM)
+
+Tradie
+World Health Organization (WHO) inoue
+10)
+
+the first-of-its-kind institution dedicated ¢
+and policy development in traditi :
+Key Objectives:
+
+To strengthen the evidence base f
+
+ae , gece Or traditional medicine by facilitating research,
+clinical trials, and validation of traditional practices like aptesad :
+
+ping sustainable models that integrate traditional
+healthcare frameworks.
+
+Medicine (GCTM), established by the
+tation with the Government of India, is
+global research, evidence, innovation,
+onal medicine, including Ayurveda.
+
+To promote innovation by develo
+knowledge systems with modern
+
+Significance:
+
+GCTM provides a global platform for sharing and validating traditional medicine
+knowledge across countries.
+
+Itaims to standardize traditional medical practices globally, supporting their safe and
+effective integration into mainstream health systems.
+
+1.2 Private and Academic Institutions
+1.2.1 SDM College of. Ayurveda, Udupi
+
+12.2 AryaVaidyaSala (AVS), Kottakal
+
+Overview: SDM College is known for its high standards in Ayurveda education,
+research, and clinical practice. 3
+
+Key Focus Areas: Clinical research, integration of Ayurveda with contemporary
+
+science, and preventive healthcare, Folklore Research. a
+cal trials and validation of
+
+Significance: A leading institution known for its clini
+
+Ayurveda treatments.
+
+Overvi AryaVaidyaSala is an iconic institution engaged in Ayurveda practice,
+
+erview:
+
+education, and research. <
+
+Key Focus Areas: Traditional Ayurv
+
+waren ee: the production of Ayurveda medicines and treatments with
+ignificance: ‘ eae
+
+arich heritage and high-quality tes
+
+da treatments, Pancakarma, and drug
+============================================================
+PAGE 653 of 785
+============================================================
+Research Methodology & Biostatistics 6
+1.1.6 National Medicinal Plants Board (NMPB)
+
+* Overview: NMPB, under the Ministry of AYUSH, focuses on the Conservation,
+sustainable harvesting, and research on medicinal plants critical to Ayurveda,
+
+¢ Research Areas: Studies on plant-based treatments and herbal medicine to suppor
+sustainable healthcare practices.
+1.1.7 Institute of Teaching and Research in Ayurveda (ITRA), Jamnagar
+* Overview: ITRA, located in Jamnagar, is a national center of excellence and a tog
+Ayurveda institute.
++ Key Focus Areas: Advanced clinical research, Ayurveda drug development, ang
+standardization.
+* Significance: A leading hub for postgraduate studies and interdisciplinary research
+in Ayurveda.
+1.1.8 Banaras Hindu University (BHU), Varanasi
+
++ Overview: BHU's Faculty of Ayurveda is a prestigious center that blends Ayurveda
+with modern biomedicine in healthcare education.
+
+« Key Focus Areas: Ayurveda pharmacology, integrative medicine, and public health
++ Significance: A leader in advancing Ayurveda through high-quality research and
+
+1.1.9 National Institute of Ayurveda (NIA), Jaipur _
+
++ Overview: NIA is an autonomous institution dedicated to research, education, ané
+
+training in Ayurveda.
+¢ Key Focus Areas: Basic research and Clinical research.
+* Significance: A top institution for postgraduate and doctoral studies in Ayurved.
+1.1.10 National Institute of Indian Medical Heritage (NIIMH), Hyderabad
+
+; " eteheodal NIIMH is focused on preserving traditional medicinal knowledge,
+veda, through manuscriptology and research.
+vital role in digitizing ancient texts and fostering research
+ealth and Neurosciences (NIMHANS)
+
+arch institute collaborating
+============================================================
+PAGE 654 of 785
+============================================================
+632 Advancements in the field of research in AYUSH and Safety Aspects
+
+. Significance: Provides easy access i
+nific: to é
+validation of historical knowledge. amet
+32 AMAR (Ayush Manuscripts Advanced Repository) Portal
+
+. aa aa A digitized collection of rare manuscripts on Ayurveda, Yoga, Unani,
+Siddha, and Sowa Rigpa.
+
+; Significance: A valuable resource preserving ancient knowledge, supporting
+modern scientific validation.
+
+3.3 SHAI (Showcase of Ayurveda Historical Imprints) Portal
+
+. Overview: A collection of historical inscriptions, archeo-botanical information, and
+philological sources related to Ayurveda.
+
+. Significance: Useful for researchers and historians studying the development of
+
+Ayurveda.
+3.4 NAMASTE Portal (National AYUSH Morbidity and Standardized Terminologies
+Electronic Portal)
+
+- Overview: A government initiative standardizing terminology and morbidity data in
+Ayurveda.
+- Significance: Provides epidemiological data for Ayurveda treatments, supporting
+evidence-based research.
+3.5AYUSH GRID
+
+- Overview: AYUSH GRID is a digital infrastructure project aimed at connecting all
+AYUSH systems, including Ayurveda, for research, education, clinical practices,
+and governance.
+
+Significance: Facilitates data sharing and collaboration among institutions,
+enhancing large-scale biostatistical research and making Ayurveda knowledge
+accessible globally.
+
+3.6 AYUSH Research Portal
+
+- Overview: A centralized portal for accessing data on research studies, clinical trials,
+and publications related to Ayurveda and other AYUSH systems.
+
+Significance: A valuable resource for researchers consolidating findings and
+providing biostatistical tools for Ayurveda-related data.
+3.7 e-Samhita Portal
+
++ Overview: An online portal providing digital access to classical Ayurveda texts and
+commentaries, Developed and maintained by CCRAS, this portal makes ancient
+
+wisdom easily accessible to researchers and students,
+Features:
+
+o Access to original Sanskrit texts of classical Ayurveda literature along with
+translations and commentaries.
+============================================================
+PAGE 655 of 785
+============================================================
+Research Methodology & Biostatistics 631
+- Significance: This platform encourages young researchers to contribute to clinical
+
+trial databases, enhancing transparency and collaboration in Ayurveda research.
+
+2.7 SPARK (Studentship Program for Ayurveda Research Ken)
++ Overview: A scholarship program aimed at undergraduate Ayurveda students to
+
+encourage early involvement in research.
+
+- Significance: SPARK promotes a research culture among young scholars and
+provides financial support for their projects, fostering innovation and scientific
+inquiry in Ayurveda.
+
+2.8 SMART 2.0 (Scope for
+Professionals)
+Overview: SMART 2.0 trains Ayurveda teaching professionals to become more
+research-oriented.
+
+- Significance: By empowering educators, SMART 2.0 aims to improve the research
+output of Ayurveda institutions and integrate evidence-based research into academic
+curriculums.
+
+2.9 AYUSH PDF Scheme (Post Doctoral Fellowship)
+
+- Overview: The AYUSH Post Doctoral Fellowship (PDF) Scheme is a government
+initiative aimed at providing support to scholars pursuing advanced research in
+AYUSH systems, including Ayurveda, after the completion of their PhD.
+
+- Objectives:
+
+o To encourage advanced and quality research in Ayurveda and other AYUSH
+systems.
+
+o To nurture young researchers by offering them financial support, resources,
+and access to experienced mentors.
+
+- Eligibility: Postdoctoral scholars with a PhD in Ayurveda or other AYUSH
+disciplines, under 35 years of age, are eligible to apply.
+
++ Significance:
+
+o Research Opportunities: Provides a platform for young researchers t0
+engage in meaningful postdoctoral research and contribute to the evidence-
+based development of Ayurveda.
+
+o Funding: The fellowship offers financial assistance to ensure scholars can
+dedicate themselves to full-time research, fostering innovation in Ayurveda.
+
+© Mentorship: Scholars benefit from guidance from experienced researchers -
+and clinicians, which enhances the quality of their research. i
+
+Mainstreaming Ayurveda Research in Teaching
+
+3.1 E-MEDHA (Electronic Medical Heritage Accession) Portal
+Overview: An online a
+heritage, accessible through
+============================================================
+PAGE 656 of 785
+============================================================
+Advance :
+Pad significance: Zandu has a lo a. a
+; , Ng-standj
+effective Ayurveda products while maint
+
+he field of research in AYUSH and Safety Aspects
+"8 Teputation for producing high-quality,
+alning authenticity,
+
+2257 aS Sa ee |
+ria yveda Dataset on Clinical Trig) Registry of India (CTR)
+| Overview: An Ayurveda-specific dataset o
+
+iat i nh (Can ; ; ; f
+clinical trials based on Ayurveda Be ettions RI allows for the registration o
+
+Cc CRAS Research Management Information Sy.
+, Overview: RMIS is a digital platform de
+_ streamline Ayurveda research and developme
+. Features:
+
+stem (RMIS)
+
+veloped by CCRAS and ICMR to
+nt.
+
+o Freeresearch guidance from experienced scientists and clinicians.
+o Access toresearch tools, resources, and reference materials.
+
+» Significance: RMIS fosters collaboration and supports Ayurveda researchers by
+providing comprehensive resources.
+
+13 Traditional Knowledge Digital Library (TKDL)
+
+‘ Overview: TKDL is a digital repository capturing traditional Ayurveda knowledge
+inastandardized, accessible format.
+* Significance: TKDL has digitized over 2.9 lakh Ayurveda formulations,
+safeguarding India's knowledge from biopiracy.
+24National Innovation Foundation (NIF) - Folklore Projects
+* Overview: NIF documents and scientifically validates folklore-based herbal
+remedies, many of which overlap with Ayurveda.
+* Significance: These projects ensure traditional knowledge from rural and tribal
+communities is preserved and scientifically validated.
+4SICMR-Ayurgenomics Project at
+* Overview: This project integrates Ayurveda principles of body constitution
+(Prakriti) with modern genomics. :
+Significance: Ayurgenomics creates personalized health strategies based on genetic
+|. Makeup Pe cing Ayurveda and molecular science,
+; TAR (Postgraduate Students’ Clinical Trials Advanced Registry)
+Overview: PG-STAR is @ clinical trial registry specifically for postgraduate
+
+Ayurveda students.
+
+h
+============================================================
+PAGE 657 of 785
+============================================================
+635
+
+Research Methodology & Biostatistics ; : 4°
+h: Engaging with communities and social STOUps
+
+* Community and Social Researc
+to address societal issues, enhance public welfare, and influence policy-making,
+
+* Environmental and Health Studies: Investigating environmental impacts, Public
+health concerns, and sustainable development practices.
+Research Methodology
+EMR projects hold significant importance in research methodology for several reasons,
+¢ Enhanced Resources and Expertise: Collaborations with external partners provide
+additional resources, specialized equipment, and diverse expertise.
+* Real-World Impact: These projects are often driven by practical needs, ensuring
+thatresearch outcomes have direct and appreciable societal benefits.
+¢ Interdisciplinary Approach: EMR projects involve interdisciplinary teams,
+promoting innovative solutions from multiple fields of knowledge.
+¢ Funding and Support: External collaborations can offer additional funding
+_ Opportunities and support, enabling more ambitious research initiatives.
+¢ Professional Development: Participation in EMR projects offers valuable
+professional development opportunities, including networking and exposure to
+industry practices.
+
+EMR 4aiatsere atett dear (external collaboration) 3k se-fartt Bem
+(multidisciplinary approach) ®% arenita at @, frat qearh saqgen, selfs aqde 4
+amis we Sa Fecal aa fret ed Sa whats ears seat wl agra BH ay-ay
+aifera Peta at senfad acct 21 s4 Rass a steencion at sifaite gare, fastsaa, sik dia
+Besa ST alc @, fre Sars Bile Ghtora carats sik orale sad JI
+
+Having explored the importance of Extra-Mural Research (EMR), we now focus on how
+these concepts apply to AYUSH through the EMR-AYUSH scheme.
+
+The Extra-Mural Research Scheme by the Ministry of AYUSH aims to promote
+research and development in priority areas aligned with the National Health Programme,
+based on disease burden. The scheme aims to achieve focused outcomes aligned with the —
+needs e the AYUSH sector ve encourages young scholars to apply their expertise to
+_fesearch using modern scientific methods.It is now formall ‘ h &
+ationinAYUSH', 3 a
+
+(Source: https://ngo.AY USH. gov.in/scheme-extra-mural-research)
+
+AYUSH represents Ayurveda, Yoga and Naturopathy, Unani, Siddha, Sowa-Rigpa, and
+============================================================
+PAGE 658 of 785
+============================================================
+_Extra-Mural Projects
+& AYUSH
+
+>
+
+tting research proposals for
+roach in EMR projects and its
+
+ofthe EMR-AYUSH scheme.
+gn with the priorities of the AYUSH
+
+Extra-Mural Projects (EMR) are research initiatives that extend beyond the
+traditional academic environment, promoting collaboration between universities, research
+organizations, industries, and government bodies. These projects are intended to address
+complex, real-world challenges by using diverse expertise and resources. EMR projects are
+crucial for bridging the gap between theoretical research and practical applications,
+ultimately contributing to societal development and innovation.
+
+Scope
+
+EMR projects encompass a broad range of activities and disciplines, characterized
+
+ih mnnltidieay aae approach and external collaboration. The scope of these projects
+* Collaborative Research: Joint efforts between academic researchers and external
+
+partners to tackle specific research questions or technological challenges.
+
+Applied Research and Development: Focusing on the development of new
+
+technologies, products, or processes with direct practical applications,
+============================================================
+PAGE 659 of 785
+============================================================
+Research Methodology & Biostatistics 633
+o Acomprehensive repository of aficient texts such as the Carakasamhitg,
+
+Sushrutasamhita, Ashtangahridayam, and others.
++ Significance:
+
+o Digital Preservation: e-Samhita preserves classical knowledge and makes jt
+
+accessible globally for researchers; scholars, and students.
+Research Resource: A valiiable tool for conducting comparative studies 9
+ancient Ayurveda eonicepts and their modern interpretations, aiding Scientia
+validation.
+o Promotes Learning: A resource for both academics and practitioners,
+facilitating a deeper understanding of classical Ayurveda teachings.
+
+As Ayurveda continues to grow as a respected scientific discipline, recent research
+efforts and technological advancements are paving the way for its integration into
+mainstream healthcare. Organizations, projects, and e-portals are driving a shift towards
+evidence-based Ayurveda, ensuring that traditional practices are supported by rigorous
+scientific validation. These initiatives not only protect and preserve the vast knowledge of
+Ayurveda but also empower researchers and practitioners to explore new therapeutic
+possibilities. With continuous investment in research and development, Ayurveda is poised
+to offer sustainable, natural, and scientifically-backed solutions to modern health
+challenges, contributing significantly to global well-being.
+
+ET @l SIS FaTea, CCRAS ait ICMR Stet aeardt deat argde H setifis grace, sive
+SA Sh areas Cares SU A aecagel yften fie wt 81 sac aafefts, SDM sie, as
+SERTeT SK SAT BRS sis sgd Ta sh sie Marlies ears sae F fests ares 2 eal a
+gaara feies (SDL), fortes ot oot afk Wg wrafegfeace Sat ufafted wraiegiena aahtat
+va rant sett, dais wr So wants agate sitter & scares we AfBa B sade Sarde sii
+CTRI 3 ICMR -arashifirea staae $a sepa sistace orgae firgidl sik siftae at esiga R
+seen eee fen, ore sit Sateen Ba f-tices F
+lie EEE ET hime
+============================================================
+PAGE 660 of 785
+============================================================
+are reviewed by the concerned Adviser of the Ministry and Director
+
+ir of the respective Research Councils, and then placed before the Project
+mittee (PSC) for final approval. Projects are monitored by local
+erned councils and other experts as required.
+
+, such as publications in reputed journals, product
+tions on international platforms, will be assessed by the
+') and PSC. Funding by the Ministry of AYUSH must be
+
+ofertas Fett ht
+
+Section-A:
+* Title of the Research

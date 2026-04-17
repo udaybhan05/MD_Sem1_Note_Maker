@@ -1,0 +1,787 @@
+# CHUNK 27/30 — Pages 391 to 405
+
+============================================================
+PAGE 391 of 447
+============================================================
+|
+4 nage
+The Geen was proposeed by Mann-Whitney in toq7 rt
+Be fand Kendall's test. This tests 47 ind is sidan wi
+on Also called with Wie
+je fann-Whitney Wileoxon wo"
+fandom sampling
+J Mutual independence between sample
+* ay samples
+obser 7 otseration within sample ar independent of a
+setng fl lent of ac’ other
+rn YB tedataare measured at est on an oral sal
+‘he data need not be normally i
+a a ly distribuld but the
+Fat ae buld but the distribution ofthe samples should
+
+‘The Mann whitney “U? test and Wil
+ilcoxon matched
+eS sce ny Pairs are the same tests as th
+suheampare between two medians to suggest if both the samples ae i *
+we from the population
+
+d Mey
+
+ce eg Before and after treatment- wilcoxon matched pair testis applied
+Be st is applies
+the samples are independent- Mann whitney “U’ test should be applied
+é Caleulation-
+Ference q
+
+U=n,n,+
+
+‘Where
+
+U=Mann-whitney U test
+
+n, = Sample size one
+
+1n,= Sample size two
+
+R =Rank of the sample size
+
+Uses-
+In psychology itis used to compare attitude or behaviour et.
+srences In Medicine, itis used to know the effect of two medicines and whether they are
+equal or not.
+‘To test whether a particular medicine eures the alment or no.
+ita (5) Post HoC Tests/Analysis
+yal oF Post hoc is a Latin name which means ‘afer this’, Post hoc tests analyze the results
+of experimental data, The ‘examination of differences between pairs of groups after the
+i ‘global analysis is post hoe analysis.
+aa Post hoc analysis consists of looking oF ‘examining at the data after the experiment
+Liat ost hoe analysis com re usually concermed with finding patterns and relaton-
+
+has concluded. Post hoc an
+
+Scanned with CamScanner
+============================================================
+PAGE 392 of 447
+============================================================
+‘and Medical Statistics for Ayurvedic se,
+of Research Methodology we
+386 Basics of
+
+tes hoc sera also called as “Posteriori tests.
+
+ye been obtained and additional exploration of difference among
+
+each other.
+
+The post hoc tests are as follws =
+
+( Bonferroni procedure
+(ii) Fisher's least significant dfference (LSD)
+(Gil) Rodger’s method
+(jv) Duncan’s new multiple range test (MRT)
+(0) Scheffe’s method
+(vi) Turkey's procedure
+| (vii) Dunnett’s correction
+(viii) Holm-benferroni procedure ete.
+The post hoc tests give varrying degree of protection against making a ‘type I error
+| i.e, rejecting the null hypothesis when itis true or ‘type-II error’ ie, accepting the mil
+hypothesis when a real defference is present.
+Dunn Test
+
+a
+
+‘Dunn test is a statistical test used to do a specific number of comparisons between
+‘groups of data and find out which one of them is significant. This test was developed by
+Olive Dunn in 1965. This is also commonly known as Benferroni test.
+
+Dunn test is used as post hoc test after analysis of variance (ANOVA) which con-
+cludes that there is a significant difference between the groups. The ANOVA (Kruskal!
+Wallis test) can only tell that there is an overall significant difference. The dunn test com
+ares each pair of groups and tells which of these pair-wise differences are signfieant
+
+_ Overall significance level (ct)
+“Number of comparisons (e)
+
+6: 8-Ioveral significance (a) is 5% and there are 5 comparisons to be made, the
+
+new significan level (a,_.) = 295 — 9 9),
+
+(6) Kruskal Wallis Test;-
+
+Geen 7s aie ‘est was developed by Kruskall and Wallis (1952) ands named
+ate ot met Ih is ag een Parametric test and is used when the assumptions of ANOVA
+
+r0ups, 0 used as an extension of the Mann whitney ‘U" test to three ot
+
+Significance level
+
+Scanned with CamScanner
+============================================================
+PAGE 393 of 447
+============================================================
+1B @ ‘type
+CCeDting the my
+
+Terror
+
+irisons between
+S developed by
+
+A) which con-
+VA (Kruskall-
+unn test com-
+ignifieant.
+
+> made, then
+
+dis named
+f ANOVA
+
+non Parametric Tests
+
+This test is used to con
+
+nse 387
+SS teat it (60 independent sample whether ty
+‘ples is different from the other samples, Warr cone ae
+doesn’t identify where the ditt
+
+soe ren
+
+Procedure-
+
+H, : Samples an
+
+Peiiesis. [2% © from identical populatic
+. ae population
+(@— Steps-
+
+(i) Arrange the data of both
+
+a" SAmPIES in a single series in ascending order
+AG) sign rank to them in ascending order ie the
+sign ranks to them by averaging thee rank pontor
+
+(i) Sum up the diffe
+
+Tent ranks, eg. RR, RR
+groups. ih
+
+ase of repeated value or a tie
+
+for each of the different
+
+(iv) To calculate the value apply the following formula
+
+Where, H : Kruskall Wallis test statistic
+
+2 Total number of observations in all samples
+R, : Sum of ranks assigned
+
+The test statistic (H) is approximately a chi-square distribution with k-1 degree of
+freedom, where n, should be greater than 5
+
+If the calculated value of Kruskal-Wallis test is less than critical chi-square value,
+then the null hypothesis can’t be rejected. Ifthe calculated value is greater than the catical
+chi-square value, the null hypothesis is rejected that means sample came from different
+Population
+
+Assumptions:-
+
+Independent sampling
+
+Random sampling
+
+The data are measured at least on an ordinal scale.
+
+(iv) The data need not be normally distributed, but the distribution of samples should
+have the same shape.
+
+tions within a sample are independent of each other,
+ern statistics for the kruskall wallis test is only appropricate and be-
+(vi) The alee surate with longer sample size (more than 30)
+comes
+
+e or more
+
+1e contineous distributions for the test variables are exactly same for
+the test
+The ss distr
+
+populations.
+
+Scanned with CamScanner
+============================================================
+PAGE 394 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayurvedic Seg
+
+(7) Fisher's Exact Tes
+Fisher's exact test is a statistical test used to determine if there are non
+associations between two categorical variables. This test was given by R.A. Fishe
+This test is most commonly applied to 2.x 2 ney tables and is emp)
+small samples.
+Fisher's test is the best choice to compute ‘P” value as it gives exact ‘P
+the chi-square test only calculates approximate ‘P” value.
+The testis useful for categorical data that result from classifying objects in 4
+different ways. It is used to examine the significance of association between the tw, jig
+of classifications,
+Fisher's exact testis used, when there are two nominal variables. This test i mg
+accurate than chi-square test of G-test of independence, when the expected number,
+small, less than 10 in any cell of the data.
+
+4
+
+Group-I Group-IT
+Exposure a b arb
+No-Exposure c d etd
+atc b+d n=atbt+ctd
+p- (a+b o+dya+o\6+d)!]
+albic!d!N!
+
+4, ¢ d are individual frequencies of the 22 contigenc’
+d y tables and
+frequency. The symbot ‘!” indicates the fact
+integers less than or equal to n. e.g. 3!
+The formulla obtains the
+actually obtained,
+Assumptions:-
+
+(Sample is drawn from population by random sampling.
+
+probability of the combination of the frequencies that af
+
+8 nen
+4 ” teres Tests-! (Chi-square for within subjects)
+chology and statistics denay ns) Quin Me Nemar, who was a Professor in Ps
+
+Psychometrika article Bian at standford university. This test was published in
+
+Scanned with CamScanner
+============================================================
+PAGE 395 of 447
+============================================================
+yon Parametric Tests
+
+cormal approximation used on
+
+nominal dat —
+Mo Nemar’ testis used for binary depend etme Points i
+E wi | gti abit desen y yaay SPE alr Thine moog
+P Vale aber esis used whenever the same individual gest” Sbiects ANOVA, the
+4 “hig [tte paritpants are pared in same way or regnon ce MUTE (or surveyed) ice or
+aan =n SPonses on two measures are vant
+plied using 2 ——
+Neen i plied using 2 x2 contgency ables se
+ings [are]
+This te, ia
+Rin i, Present | Absent
+Dumbe; Pr
+resent f
+[Before } geal |
+Absent} d C
+(Fo
+The statistic with Yate’s correction for continuity
+N’ is the tout BLE c! = 0.5)
+Of all positive Ce
+
+The alternative correction of 1 of Edwards is given by
+Ob-c) - 17
+bre
+
+The calculated value is compared with the chi-square table value. If the calculated
+value for McNemar’s test value is greater than table value, null hypothesis is rejected, but if
+calculated value js less than table value, mull hypothesis is accepted
+
+cal research, ia researcher wants to determine whether or nota particular
+
+dny eres ‘pg disease (yes or no) then a count of the individuals is recorded (as +
+
+ah ina table before and afer drug being given. Then MeNemar's test is applied to
+
+mnake satstcal decision using Chi-square tes statistic, as to whether or not a drug has an
+
+statisti
+
+effect on a disease.
+
+[Contigencey-
+
+certainity]
+
+ncies that are
+
+i
+
+ither a posi-
+
+sor in psy-
+
+a future event which may happen, but can’t be predicted with
+
+Scanned with CamScanner
+============================================================
+PAGE 396 of 447
+============================================================
+Correlation & Regression Analysis
+
+==
+
+Correlation:-
+
+The strength of association or relationship between quantitatively
+contineous variables is called correl:
+dent and other dependent variable, it is called bivariate correlation, if more 1
+variables are involved then it is called multivariate correlation.
+
+If most of the points are lying on a line or near a line, itis called linear
+and if on or near a curve, it is called curvilinear correlation.
+Ina bivatiate data, if one variable increases, the other variable also incre:
+called positive correlation and if one increases and other decreases itis callled
+correlation.
+
+Example- Relation between height & weight, prakruti & swabhava, agni & kosa
+
+correlation
+
+ASes, itis
+negative
+
+etc.
+
+Correlation Graph:-
+The linear bivariate correlation can be e:
+tion graph or scatter diagram. Al
+lation co-effecient.
+
+ie) anak correlation graph can be drawn by taking one variable along the base line (-
+xis) and other along the vertical line (Y-axis) and each pair of association iz denotes
+
+stimated graphically by drawing a corel
+can be estimated mathematically by Pearson's come-
+
+Scanned with CamScanner
+============================================================
+PAGE 397 of 447
+============================================================
+n & Regression Analy
+
+Correlation co-efficient «;
+sp’is a pure number i.e, uy
+ftwo independent variables
+
+always
+®YS lie between _1
+N19 4)
+
+less quantity
+
+i
+it
+te dation: by elationship be Weer
+
+isstrong relationship between varighjeg PWN tWo variables ¢ Wed
+
+If'r is between 0.3 & 0.7, there ig
+
+j x Onsiderable/ signif
+If isless than 0.3, there is very poor o ae Pe tionlp
+a ~ — Correlation between the two variables
+1 eer Fe} Saration
+e in —
+© indepen
+Ore than 03-07 :
+rm Considerable
+>08 Si
+’ COrrelatio, o a
+No relation
+
+Types of Correlation Co-efficient-
+1. Karl Pearson’s correlation co-efficient- (for ‘ungrouped data)
+
+2. Spearman’s rank order correlation co-eficien- for grouped data)
+‘Types of correlation:-
+
+There are 5 types of correlation depending on its extent and direction. Each type is
+scribed mathematically and graphically
+
+a correla- 1, Perfect positive correlation
+ons corre- 2. Perfect Negative correlation
+
+: 3. Moderately Positive correlation
+e line (X- 4. Moderately Ne relation
+a 5 ly Negative co!
+
+5. Absolutely No correlation.
+
+rants it 1s ; :
+in ii Correlation :- In this the two vari-
+of nega- (i) Perfect Positive Correlation/Simple Linear: "
+relation. [| ledenoted by letter “X° and *Y” are directly proportional and fly correlated with each
+‘ther The correlation coefficient ‘r’ = +1 ie, both variables rise or fallin same proportion
+: ae js not found in nature but some approaching
+sured in ___ Example of perfect positive correlation sno
+othe extent are there, such as -
+‘ 3 :
+ve units _ Height and weight,
+
+‘Age and height, :
+"Age and weight (upto a certain age).
+_ Wayama and vata dosha ete
+
+degree!
+aship
+
+Scanned with CamScanner
+============================================================
+PAGE 398 of 447
+============================================================
+asics of Research Methodology and Medical Statistics for Ayurvedic Sey,
+
+392 B
+XaY
+y
+a (iv) M
+x 5fici
+co-el
+(ii) Perfect Negative Correlation:- Here X and ¥ values are inversely propor tation i a:
+to each other ie, when one rises other fill in same proportion. The correlation coesic,. oak
+" i Incom
+
+r=-1
+The example ofthis type of correlation isnot found in nature but some approscig
+to that extent are - :
+* Mean weekly temperature & number of colds in winter,
+* Pressure and volume of gas at a particular temperature,
++ Wyayama and kapha dosha etc.
+
+1
+ep
+
+= 2et ean
+" . x
+(til) Moderately Positive Correlation:- In this case, the non-zero values of core
+
+lation coefficient ‘r’ ies between 0 & lie, ‘O<r<1’ such as-
+Infant mortality rate and overcrowding,
+
+and pulse rate,
+Age of husband and age of wife,
+
+lama volume in ml and circulating albumin in grams ete
+
+Scanned with CamScanner
+============================================================
+PAGE 399 of 447
+============================================================
+& Regression Analy
+
+Proportionay Age and vital capacity in adults,
+ient J) Income and infant mortality rate, et,
+
+mn coef
+
+PProaching Say
+
+Here the value of correlation coefficient is zero
+no linear correlation exists between the two variables. There is no mean/
+indicating the trend of correlation. X is completely independent of Y.
+ion between height and pulse rate,
+
+and divorce rate etc.
+
+XonY
+
+Scanned with CamScanner
+============================================================
+PAGE 400 of 447
+============================================================
+asics of Research Methodology and Medical Statistics for Ayurvedic Se,
+
+394
+
+Calculation of Correlation Coefficient:~
+(1) For Ungrouped Series-
+Karl Pearson’s Correlation co-efficient:-
+
+‘This is used for ungrouped series, when associated variables are normally «jy,
+uted such as height and weight. The correlation co-efficient is called Pearson's correla.
+co-efficient. It is denoted by letter ‘r’. It was given by Prof. Karl Pearson, la
+
+)
+
+x= (X-¥)
+yey)
+‘Af mean is not found-
+
+Ina study to see hous of dai
+scored, the flowing dat is obained,
+
+Teading for M.D entrance examination and marks
+calculate co-relation co-efficient
+
+Marks scored
+10
+============================================================
+PAGE 401 of 447
+============================================================
+dig
+oo comaation & Regression Analy
+a 2s
+
+Let us reconstruct table as-
+
+e.., Hours of | Marks pee
+a i =<
+carson’ a dng, reading scored
+on, elation « @) xy =
+2 10 20 tt
+2 4 100
+10 25 250 100 =
+8 30 240 4 00
+6 12 R 36 44
+4 20 80 16 400
+2X=30 ZY=97 EXY=662 | Ex%=220 169
+Correlation co-efficient
+pp. Dy
+z =
+py2_e?? |,
+i ell
+op 087
+Lg om
+229-0520] 69-7]
+3 5
+662-582 __ 80
+‘Vaox2872 i148
+ion and marks 80
+107.18
+r=40.75
+
+Since 1> + 0.5 theres positive correlation between the hours of reading and marks
+
+obtained in the exammations.
+
+Series :-
+RS deen Order Correlation Co-efficient:-
+
+jables are correlated but they do not follow normal distribution, an-
+other et called Spearmans’s rank order correlation coefficient is used.
+correlat
+
+its symbol is p (Rho).
+
+Scanned with CamScanner
+============================================================
+PAGE 402 of 447
+============================================================
+dical Statistics for Ayurvedic «
+of Research Mi choy
+396 Basics
+
+prscleckasay othe is a measure of monotone ass,
+oe ‘orrelation is positive or negative.
+
+of correlation but also the direction Le,
+6yd
+a= 1)
+
+= difference of two corrosponding observations in two variables
+Assumptions for Spearman's Rank Correlation:-
+Atleast one variable is ranked
+Both variables are quantitative but the normality requirement isnot satis
+There is linear relationship between the variables
+The two variables under study are not in normal distribution
+
+There is a cause and effect relationship between the forces affecting the distribu
+of the items in the two series.
+
+Calculation of p (Rho):-
+
+J. State nll hypothesis (Ho) i, there is no relationship between the two sets of data
+2, Rank both sets of data from the heighest to lowest
+
+3. Subtract the two sets of ranks to get the diference ‘a
+
+4. Square the value of ‘d’
+t
+
+‘Add the squared values of d to get sigma d?
+
+ip Oxy
+n= 1)
+d-X-y 1. of data pairs
+TG
+
+P=-l, there isa perfect negative correlation
+P==I10-0.5- strong negative correlation
+P=-0.5100- weak negative correlation
+
+P=0n0 correlation
+
+P=0t0+.5- weak Positive Correlation
+
+Scanned with CamScanner
+============================================================
+PAGE 403 of 447
+============================================================
+sion & Regression Analysis
+
+p= 0510 +1 - Strong postive conaaion —
+
+p= 1- Perfect positive corre,
+Ife
+
+lation
+, Null hypothesis is accepted, ot
+
+herwise itis rejecte
+ar associa, Exercise it is rejected,
+>t ont
+nly the a, Inan abdominal surgery two anaesthetists asse
+sins init Patient fellows assessed the grade of pain level after
+Patient Grad
+Ansesthistist-1 _Anaesthetist-2
+T z :
+2 3 Fi
+‘ 7 Fi
+t Satisfied w 8 7
+5 1 2
+6 5 A
+7 D 8
+he distriby
+ation a = =
+Calculate the rank correlation coefficient.
+
+D sets of data Solution-
+Lets rearrange the table as-
+Grade Assigned
+Patients | Ansesthetist-1 | Ansesthetist-2] X-Y=d | a
+
+& )
+
+vie
+
+Ps Co en a
+
+Scanned with CamScanner
+============================================================
+PAGE 404 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayurvedic Scholgg
+
+6x
+
+Which indicates strong positive correlation
+
+Application of Correlation:-
+1. Most of the variables show some kind of relationship e.g. Kostha and Agni, with the
+help of correlation analysis we can measure in one figure the degree of relationship
+
+existing between the variables.
+2, Weccan estimate the values of one variable given the value of another, this is done
+
+with the help of regression equation.
+3. Correlation measures nothing but the strength of linear relationship and it doesn't
+necessonly imply a cause-effect relationship. Even a high degree of correlation
+doesn’t necessanly mean that the rel iship of cause and effect exists.
+‘Types of Correlations-
+A) — Simple, partial & Multiple
+(1) Simple Correlation:-
+‘When two variables are studied, it is a simple correlation.
+(2) Partial & Multiple Correlatior
+When three or more variables are studied, it is either multiple or partial correlation,
+(B) Linear & Non Linear Correl:
+L Linear Correlation:- If the amount of change in one variable tends to bear a
+Constant ratio to the amount of change in the other variable, then the correlation is sai tobe
+linear. Simple linear correlation is a measure of the degree to which two variables va")
+together or itis a measure of the intensity of the association between two variables.
+For example, If the amount of output it is i r
+mple, If iput ina factory is doubled by doubling the nu
+ber of workers, it is said to be a linear correlation.
+ve 2. Non-linear/ Curvilinear Correlation-
+atio of change is not constant. It can also be d
+diagram tends to lie near a smooth curve. [tis al
+
+Correlation s said to be non-linear ifthe
+lefined as if all the points on the scatte
+so called as Curvilinear correlation
+
+Scanned with CamScanner
+============================================================
+PAGE 405 of 447
+============================================================
+nd Agni, y
+\Zni, with
+"e of relationsge
+
+her, this is dong
+P and it doesn’,
+
+Of correlation
+xists,
+
+al correlation,
+
+nds to bear a
+n is said to be
+ariables vary
+jables.
+
+ing the num-
+
+sinear if the
+‘the scatter
+
+non & RBS Anal
+
+jed Regression equation. Similarly the line
+| ate aata the Tine that can be dray
+
+399
+
+sion i
+
+The variable to be extimated is call
+variable”. Regression analysis enable us to pret
+
+pussofthe other variable, There-fore cause and effect rene one va
+
+7 fect relationship between two
+
+led “dependent variable’ and later is “in
+
+Regression also means stepping back or retu
+fathers have tals sons and short fathers have short sons. This study rev See bale
+
+sion.
+
+Nowadays Regression is used in budget target study
+
+Regression Co-efficient (b):-
+
+In Regression equation, the unit change in one variable can make a corresponding
+change in the other variable, which is measured by Regression coefficients, .
+
+As there are two variables x and y the Regression co-efficient can be calculated by
+
+two different formula-
+(If variable x is known
+(ii) Ifvariable y is known
+
+‘Accordingly there are two regression equations possible-
+1d regression co-efficient is denoted
+
+() Regression equation of x on y, ify is known an
+
+by ix"
+i Regression equation of yon x, ifxis known an reresionco-ficient is denoted
+
+by ‘by.x"
+
+Catculation:- ;
+(@) tt correlationco-fcen (7) aeaty clelated the regression cosets de
+Tied as-
+
+SDof xseries
+
+Scanned with CamScanner

@@ -1,0 +1,929 @@
+# CHUNK 28/30 — Pages 406 to 420
+
+============================================================
+PAGE 406 of 447
+============================================================
+Statistics for Ayurvedic oy
+
+Basies of Research Met
+
+SDof x we
+SDof ysertes
+already calculated, the regression co-efficient are
+
+Ew SO-X-¥)
+ne? Ex Bxcees
+
+ire od is adopte
+If means are not to be calculated, a simple and direct mehtod is adopte
+
+©
+below-
+
+Co-efficient:-
+
+(© The correlation co-efficient is the geometrical mean between the regression o
+
+efficients
+
+fone regression co-efficient is greater than one, the other must be less than on
+(tii) Regression co-efficients are independent fo the change or origin but not of sc
+(iv) Correlation co-efficient between two variables X&Y is a symmetrical function be
+
+tween Y&X ier, =r,
+
+But the Regression co-efficients are not symmetrical functions of X and Y.
+
+ere }egression co-efficient determines whether the correlation is P*
+
+Scanned with CamScanner
+============================================================
+PAGE 407 of 447
+============================================================
+sion & Regression Analysis
+
+s,
+Se imple Regressio
+
+When only 10 variables are inca,
+preanew Xvalue CX.) and the predicted yyy Sipe Regression 5
+a ‘lu for corresponding Y valog co?
+2, Mul
+When effect of more than two varabe
+
+spiile regression is a collection of
+
+vale kinds and a single outcome
+
+When new predictors, call them (x
+nding Y value is-
+
+Fi
+
+le Regression:-
+
+S's studied, it is called multi
+
+ple regressios
+'es in which there are multipk
+
+techniqui
+le predictors, of
+
+Jame aKa. The predictor value forthe
+
+8S indicate
+vig Mae =U #5 (X Dues +0,0K Jn BK)
+Regression Line
+head a aes Sy be ee ‘ona graph paper by finding expected
+a » Y, corresponding to observed values of ‘X’ from the regres-
+on co-efficient (b,.). Same can be done for X on ¥ a
+Y,=¥+bx
+Calculated valite of Y= Mean of Y+ Regression co-efficient X (x) of Y
+Y+b(x-X)
+y+ bx=bx
+y+ bx = bx
+sion co- ‘y+ bx” 3 :
+“F + bX” being constant may be denoted by ‘a’. Itis an intercept of the line i.e, value
+n one. of ¥ when X is Zero and ‘b’ indicates the slope of the line
+scale
+jon be-
+Standard Error of Estima 243
+zm mate is the measure of the accuracy of predi
+Standard error of est f estimate is given by the formulla as-
+regression line. The standard error of ©
+; posi- ted from a population
+
+i, When Se is compu
+
+Scanned with CamScanner
+============================================================
+PAGE 408 of 447
+============================================================
+Summary
+
+1. There are two methods to find whether two variable charecters are correlate
+
+(i) Mathematical: Find the correlation co-efficient which is a measure of relation
+and the SE to rule out chance.
+
+Graphic
+
+Jot the meeting points of the two variable and note the trend in
+scatter diagram.
+
+2. The proportionate value of one variable charecter when it is correlated with
+other can also be found either way:
+
+@.
+
+Mathematically: By finding the regression co-efficient and expected or caleul
+values of one variable for the observed values of the other.
+
+Graphically: By drawing the regression line for values of Y_ corresponding t
+values or Vice versa. Read expected value of the other directly
+
+3. Whether a particular value of the variable is proportionate to the other su
+“height wiht weight’ can also be known,
+
+(ii)
+
+(@) Mathematically: By finding SD of regression co-efficient which is a meas
+chance variation form regression line or mean line for the two variables X & Y
+proportionate value should lie between calculated value + 2SD regression,
+confidence limit.
+
+(ii)
+
+Graphically: By plotting the values and seeing where it falls, ie betwee tH
+gression line and ‘one SD regression line and or between it and the 2SD res" a
+lines. The nearer it falls the regression line, the more proportionate its
+
+Scanned with CamScanner
+============================================================
+PAGE 409 of 447
+============================================================
+ae
+
+Sch,
+ol
+
+Sampling and Sample Size Computation
+for Ayurvedic Re: earch
+
+Population:
+
+A group of items having one or more common charecteristics is called Popul
+_ or Universe. It may be living or non living things. Popula Sore dates
+criti ais nd olen i pulation is a group of units defined
+edo, | according objectives of the survey. Population may be finite or infinite
+
+fall the items of population are taken into study, such studies are called *Census
+studies’.
+
+Sample:-
+
+A representative part of a population is called “Sample” ora finite measurable sub-
+set of statistical inidviduals in a population is called sample.
+
+f rel
+*relationshin
+
+trend in the
+
+ted with an.
+
+‘The number of individuals in a sample is called sample size, The method of draw-
+
+ing smaples from a population are called sampling methods.
+
+The list of all the sampling units from which the samples are drawn is called sam-
+pling frame.
+
+In medical research the sampling data is collected from a population/ universe suf-
+ficiently large. These samples are representative of the pupulation under study. Sampling
+techniques are applied to make the data more concise for applying stat laws. Sam-
+pling is more frequently used in surveys The important purpose of a sample survey is to
+obtain information about the population. ;
+
+Statistic:- The value calculated from a sample is called statistic, such as Mean,
+SD, SE, Proportion ete
+
+Parameter:~ The value
+
+E of mean etc.
+Pareeten qich as Mean, S.D, S.E of mean ae
+ICuprecteristics of Representative Sm ©
+: ain charecteristics of a representative sample-
+There are two m
+
+Precision which implies the si2° of the sample.
+
+Unbiased charecter
+
+calculated
+
+nding to X
+
+her such as
+
+neasure of
+c& Y. The
+
+sion, 95°
+
+calculated from a finite defined population is called pa-
+
+en the &
+er essio®
+
+Scanned with CamScanner
+============================================================
+PAGE 410 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayurvedic cy
+
+Pr
+Precision depends on the sample size, i.e number in the sample depend
+purpose. Ordinarily it should not be less than 30. A sample small in size isa i
+should never be depended upon for drawing any conclusion,
+Precision is directly proportional to square root of sample size (n)
+
+Ss
+
+‘S= Standard deviation of sample
+
+ile, if sample size (n) is increased 4 times the precision will be double
+
+For Quantitative data:- For quantitative deta we deal with means ofa sample
+of the universe. Ifthe SD of a population is known, the size of the sample can be ers
+mined with some allowable error (E).
+
+pa 2Z
+In
+
+For qualitative data we deal with .
+
+aw ative dai Proportions such as ma
+
+aoe Cure rates. To find the suitable size of the sample, the assumption usually
+llowable error of 10% or 20% of the Positive charecter.
+
+Scanned with CamScanner
+============================================================
+PAGE 411 of 447
+============================================================
+opting and Sample Size Comp
+
+Sample bias comes in when the samples from
+gm oF samples are not drawn from similar popu
+pls Bke mean willbe away fom theyre: Whe theres bis, the sat
+
+It is often difficult to rule ae
+subjective observations are made. It is easy te
+iments where objective observations
+
+‘or double blind trials
+
+Sampling techniques are employed to choose
+riques are employed the chance error can be ealou
+rests from sample to sample and sample to popula
+
+thus selected are called probability samples, A
+
+definite probability or chance of being included,
+
+Sample Size:~
+
+The following considerations are made
+
+for Ayurvedic Rese
+
+opulation are not choosen at 1
+
+out bi
+
+ias in retrospective
+Pective studies and in studies where
+
+ective studies and in
+Subjective bias is ruled out by singl
+
+avoid bias in prosp
+are made
+
+‘an unbiased sample, if these tech-
+lated and probability of getting different
+tion can be determined. Hence, samples
+AY unit or member of such samples has a
+
+while determining the sample size for a
+
+The size of the sample should increase as variation in the individual items increases.
+The greater the degree of accuracy desired the larger should be the sample size
+Relative sizes of the groups being compared
+
+ivity Analysis - A seties of calculations of sample size, based on different
+
+Sensiti
+assumptions and requirement is helpful in fnding an appropriate size of a sample for a
+lar study
+Sample size computation- The fundamental research question for study design in
+how big one need the sample size A smaller sample size may fail to detect a clinically
+important differences & it may even not be replicable. On the other hand a big sample size
+may involve unnecessary extra cost and documentation
+‘The sample size should be such that it represent all factors in population. It should
+be feasable in terms of time and money. The sample size is inversely related to the differ
+ence between the comparison groups that are to be investigated. The standard deviation or
+variability of the two comparable groups is diretly proportional to sample size
+Sample size determination fora study involves making decisions about
+@ —_Attribute/ Variable
+(ii) Is it possible?
+(iii) Decide the margin of error
+(iv) Decide how sure you want 10
+dence interval
+Know the size
+
+such as mor-
+ption usually
+
+be that the sample proportion falls with in the confi-
+
+cof your population.
+
+Scanned with CamScanner
+============================================================
+PAGE 412 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayurvedic Soha,
+
+e deal with me
+
+For Quantitative da ;
+of the universe. Ifthe SD ofa population is known, the size of the sample
+
+‘mined with some allowable error (E),
+
+For Qualitative data:- For qualitative data we deal with proportions such as mo,
+bidity rates and cure rates. To find the suitable size of the sample, the assumption usual
+made is of allowable error of 10% or 20% of the positive charecter.
+
+Where P = Positive charecter
+q=l-P
+E=Allowable error
+Sampling Techiques-
+
+‘Sampling techniques are broadly divided into two categories-
+1. Non-Probability/Non-Random Sampling
+
+2. Probability/ Random Sampling
+
+1, Non-Probabilit Sampling-
+
+___ The samplng technique in which probability of selection of each item cannot be
+assigned is called non-probability or non-random Sl It is selected with a conscious
+bias and is not the representative of the population under study:
+
+its cre Sahat ane which is the process of selecting some of
+
+aes a predeterimed objective as a representative
+
+As there are some restrictions
+“Restricted Sampling”
+
+At times, purposive samples are sel i “ue
+, ur lected according to the convernience of the
+Searcher and then it is termed as convernience Bae
+
+Put froward by the investigater, it is also known
+
+Scanned with CamScanner
+============================================================
+PAGE 413 of 447
+============================================================
+jenee, which is called Quoey g.° *l
+eo for different election pon
+
+of 5 Probability/Randon ii
+insample selected after »
+item of the population is van.
+tative ofthe Population, sin
+
+ual
+and indep
+
+da‘Ra
+
+dom
+the probabj
+
+ative sampl
+~ Jnrandom sampling the Prob;
+rand therefore it is also known
+
+The techniques for
+
+ability of 5
+as
+
+election
+Probability samplings ue unit can
+
+random sampling are ¢
+jy Simple Random Sampling (Ss)
+Complex Random Sampling (CRs)
+(1) Simple Random Sampling (SRS).
+This method is applicable when the popul;
+
+smsble such as patients comming to the hospital 1
+
+ich ci Pital or lying in the wards. It
+isi medicine or clinical trials like testing the etfcacy o¢
+jereisthat every unit of population has an eq
+
+vided into-
+
+ONS such
+
+; a8 mo,
+uMption ‘
+
+Usually
+
+lation is small, hom
+
+Nous and readily
+
+is used in experi-
+4 particular drug, The
+qual chance of being selected hence thi
+
+principle
+
+ssameimes called “Unrestricted random sampling” igen
+Asimple random sample can be selected in two ways.
+(Lottery method
+
+- Gi) Random numbers table method
+(i) Lottery method:-
+
+The method of selection of items from a serially numbered sampling frame with the
+‘Ap ofsmall chits of paper or cards of equal size bearing serial numbers kept blind folded
+
+1 cannot be
+a conscious
+
+‘Method of selection of items with the help of a ready-made list of random
+Arandom number table) is called Random number table method. In this case
+
+ially ei ci 12 from any of the rows or
+read y row wise or column wise starting
+eet 1d columns equal to the number of
+
+ome of
+
+ag some of
+ive part of
+
+: F rows ani
+known as Page by keeping the number sf age to the number selected will be taken
+Sampling frame. the items corres il be ig-
+Bere, hat ig repeated or nat covered by the population Ss We
+
+of the re eae erated with the help of comp
+
+“Random numbers’ can also be ge
+
+Scanned with CamScanner
+============================================================
+PAGE 414 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayuryeqic
+
+408
+
+pling, an extaret of wh
+
+Tippets table can be sued for Random s
+table below
+| 3082 6641 3992 9792 7979 SOI
+3170 $624 4167 9525. 1545 1396
+7203 5356 1300 2693 2370. 7483
+| | 3408 2769 3563 6107 6913 7691
+0560 5246 1112 9025 6008 8126
+Suppose one doctor requires to select a sample of 6 patients from 40 mat
+Random number table.
+In this case total number of patients is 40 i.e a two digit number. He has
+rows or two columns of any page. Ifhe fix the two columns in tippet’s table the
+of the sample will be- 29, 31", 3", 34, 8", 5® item.
+In another example if sampling frame contains 55600 items. It isa five divit
+ber, so five rows or columns should be fixed. If first S columns are fixed, then ,
+numbers of sample will be 29526, 31705, 72035, 34082 and so on. It is customrary io
+somespace after 4 digits in the random number table, but can read the numbers contina.:
+as if there is no space
+(2) Complex Random Sampling:-
+
+In any sampling plan, the initial procedure is followed by one or more of the dif
+ent procedures, such a sampling plan is called complex method of random sampling
+
+The important complex methods of random sampling are-
+
+(i) Systematic Random Sampling (ii) Stratified Random Sampling
+(iii) Multistage Sampling (iv) Multiphase Sampling
+(%) Cluster Sampling
+(i Systematic samplin :
+The sampling plan in which the items are selected sys i
+The ; systematically or at some pe
+eid interval, after selecting the first sampling unit at random (lottery method) fo"
+tong the serial numbers 1,2,3...upto the count number is called “Systematic Random
+Sampling”. %
+
+In this case, population size divid
+
+sy inthis ca led by the sample size will give the “count nu™
+ber” or “Sampling fraction” or “sampl nea
+
+le interval” calculated by the formulla
+
+Scanned with CamScanner
+============================================================
+PAGE 415 of 447
+============================================================
+and Sample Size Com,
+
+fed repeatedly tll the adog,
+
+Ayurvedic
+tic Seng
+
+5 ay
+of which ip =
+
+FE Forexample, if 10% sample jg 1, 8s cea
+1000 i
+
+100 ~
+
+he frist number is selected ,
+
+BHO=15, 15+10=25, 95445 ™
+This is applied to the field studi. i $0 on
+where p
+
+then oth
+
+40 makin,
+
+Population is ta
+
+He has to fy
+le then six j
+
+Merits:
+
+I The systematic design i simple, convenien
+
+2 The time and labour involved in the colewing
+
+3. It the population is suffi “y
+seed can yield accurate results
+
+(ii) Staratifed Samp
+
+The sampling plan in which the items are selected w ere
+
+The population under study is fist divided into homogenous groups! classes cal
+
+five dig
+. of sample is
+d, then randon,
+OMFArY t0 keep
+FS contineously
+
+iently large, hor
+lomogenous and each unit is mu
+
+tified
+
+> Of the differ.
+
+ampling.
+‘wrala’and then the sample is drawn from each stratum at random in population to is
+: Sie Stratified sampling enables us to draw a sample representing various strata of the
+sling population to any desired extent. this type is more complex to calculate and the strata should
+te dearly defined.
+Merits:
+I. Proportinate representiative sample from each strata is secured
+t some pre- 2 It gives greater accuracy
+ethod) from (iii) Multistage sampling:
+¢ Rando Tnthe study involving the ‘country as a whole’ or the ‘state as @ whole it will be
+into different. administrative blocks like districts, taluks panchayats ete and draw-
+yunt num- from each such administrative block with simple random sampling technique
+
+‘multistage sampling. '
+ferent stages using
+This method refers to the sampling procedures carried out at ieee se od
+i orm survey in a district, Choo’
+. For example, for hookw
+tuto : all persons in every
+
+the talukas and then examine stools of
+
+10" house
+
+Scanned with CamScanner
+============================================================
+PAGE 416 of 447
+============================================================
+410 Basics of Research Methodology and Medical Statistics
+
+Me
+
+1 It introduces flexibility in sampling which is lacking in other tech
+
+> It enables the use of existing division and subdivision which sa
+labour
+
+(iy) Malti ph
+al studies, involv
+
+different diagnostic procedures the stud
+ample for the first phase and a
+
+rent phases by selecting a |
+
+ced in di
+first in the second phase and so on this method is called n npling
+elected at random usually with simple rand
+
+units are
+
+phase the sampl
+technique and the costly di
+last phase
+For example in a tubercul
+done in all cases of the sample in the first phase, in the second phase X-ray of the
+be done in montoux positive cases and in those with clinical symptoms while sp
+be examined in X-ray positive cases in the third phase only.
+Merits:
+1. Itis less costly, less laborious and more purposeful.
+(v) Cluster sampling:~
+When the complete list of the items in the sampling frames of different homo
+enous groups is not available, some of the groups of items (clusters) as a whole will be
+taken into study with simple random sampling technique which is called “cluster sam
+pling’.
+
+istic procedures are subjected to small sampl
+
+survey physical examination or mont
+
+In this technique the population is divided into finite number of distinct and ident.
+fiable units called as sampling units or elements, Elements are the smallest units into which
+population can be divided and groups of elements are called ‘clusters’
+Cluster sampling gives higher standard error but the data collection inthis method
+is simpler and involves less time and cost than in other techniques.
+This type of technique is used to evaluate vaccination coverage in immunization
+programme.
+_____ The disadvantages with this method are that if clusters contain similar persons. iis
+difficult to estimate the precision with which generalization may be made to the pare
+population
+
+Indentification of clusters of collection of data:-
+
+1. List all cities, towns, villages and wards of cities wiht their population fli
+the target area under study for evaluation.
+
+_ 2 Calculate cumulative population and divide the same by 30. This gives he St™
+pling interval’
+
+Scanned with CamScanner
+============================================================
+PAGE 417 of 447
+============================================================
+chni
+iques
+
+S8Ve5 thy x — fetal popuation
+Sample sizedesired
+
+3, Select a random number less than or
+umber of digits. This forms the
+
+IY Will be equal to sampling interval having. san
+
+a sub s,
+
+st cluste
+
+» em 4, Random number plus sampling interval gives the population
+
+5. 2" cluster+sampling interval = 3" cluster and so on
+
+6. All houses with population are numbered
+
+ae Other types of sampling techniques
+the ohn be (1) Random Digit Diating:-
+est may
+$ This method is a convenient method for selecting a sample for telephone inter
+
+views. Only residential phone numbers are kept in sampling frame. Information is directly
+collected speaking to those phone owners or volunteers to collect other information
+(2) Simple Samplin;
+This is the easiest method of sampling. Sample is randomly derived from the popu-
+lation under study without any rules or norms.
+(3) Sampling by computer:~
+Random number required for samplin
+‘generate random numbers
+
+‘ent homog
+hole will be
+luster sam-
+
+are obtained by using a computer, these
+
+Sampling Techniques
+
+and identi-
+into which
+
+Probability/Random
+Sampling
+
+Non probability/ non
+random Sampling
+
+his method
+
+Purposive Sampling
+Restricted Sampling
+Convenience Sampling
+Quota Sampling
+
+Snow-ball sampling
+
+nunization
+
+sons, itis
+he parent
+
+‘Complex Random Sampling
+
+simple Random Sampling
+
+Lottery Method Systematic Sampling
+able of Random number Stratified Sampling
+Multi-Stage Sampling
+Multi-phase sampling
+cluster sampling
+
+falling in
+
+Computer method
+
+Scanned with CamScanner
+============================================================
+PAGE 418 of 447
+============================================================
+8 for Ayur
+
+While comparing the sample studies wiht census studies, there are +
+(1) Sample estimates may give better accuracy at times
+(2) Sample study can minimize man, money and q
+(3) Incase the material under study is lost its existence at the end, onl
+are possible
+(4) Sample study is the only possible method, in case the population is infin
+existent
+Charecteristics of sampling-
+1 Tim saving 2. Cheaper
+4. Scientific
+
+3 Relible
+5. Suitable for various survey studies
+Advantages of Sampling:-
+
+‘Sampling is economical in nature
+
+‘Sampling gives accurate estimate about population
+
+Sampling takes less time
+
+‘Sampling makes calculation easy.
+
+Very accurate and reliable
+
+Presentation of data is easy due to sampling,
+
+Sampling isthe only practicable method of study where the universe is infinite
+Personal bias are eliminated.
+
+Every person has a chance of selection from the population,
+
+Sampling has much smaller dropouts from the study
+
+High suitabilty ratio towards different surveys.
+
+Disadvantages of Sampling-
+
+Chances of bias
+
+Problems of inadequacy and accuracy
+
+Representative sample is dificult to get
+her oles error in sampling by untrained mainpower and by applying
+ia sample studies a representative part alone is studied and hence there ar °
+
+‘major disadavantages-
+
+Scanned with CamScanner
+============================================================
+PAGE 419 of 447
+============================================================
+for Ay,
+
+‘sampling and Sample
+
+lere are
+
+‘edie Research
+
+many Smapling error 413
+
+acy 0)
+(@ Non
+
+sampling error oF Bias ins
+(1) Sampling Errors-
+
+The difference between the s
+estimated from all the items), that is
+error. It can be minimized if
+
+1. Type VAlpha error
+
+2. Type-li/Beta error
+
+1. Type-I Error:-
+
+arene aut 28 Alpha errr, here rejection of null hypothesis is done even
+
+Bue Sitistical testing methods depends on this kind oferor,In this pe ne ore
+level of significance from 5% ot 6.8 or 10% 4
+
+2. Type II Error:-
+
+The error that may be possible due o acception of ml hypothesis even fit sf
+In this type we change the level of significance from 5% to 4.3.2 or 1°
+inversely proportinal to type-I. Sample errors helps usin dete
+
+IL. Non-sampling Error/Bias in sampling
+
+sample estimate ang
+a, inherent to the samp
+
+4 suitable sampling techni
+
+d the population true val
+i , pling procedure is called samp
+
+ue is applied. It is of two typ
+
+nis infinite o,
+
+. Type II
+mined sample size of study
+
+The difference between the sample estimate and the pupulation estimate that is not
+inherent to sampling procedure is called non-sampling error or Bias in sampling. Such
+difference is possible even if all the items are taken into study but it will influence the
+estimate considerably in Sample studies
+
+Good Sample:
+
+is infinite.
+
+The sample that yields the maximum precision with minimum cost and time is
+called a Good sample.
+
+yy applying
+
+e are two
+
+Scanned with CamScanner
+============================================================
+PAGE 420 of 447
+============================================================
+(Sampling Errors.
+fom all the items), ng
+
+Le be minimized if a 5
+Presta, f Mtvan
+
+the
+
+samp
+At is inher
+table s
+
+le estimate
+
+1 Type VAlpha error
+2 Typeli/Beta error
+
+' applied yj
+
+1. Type-I Error:-
+This is called as Alpha en
+
+: Seperation of my Poth is dong
+satstial testing methods depen this kind of eror te this type we chars
+I of significance from 5% oy g 9 10% so
+ale 2. Type II Error:-
+The error that may be Possible due to &cception of nul} hypothesis even i
+pe We change the level of sentane er S10 423 ore Tet
+ey proportinal to type Sample errors helps us;y, Aetermined sample sie ote?
+2 ing Error/Bias in sampling
+ai difference between the me estimate and the pupulation ssn ha snot
+dite Provedite is called non-sampling es Bias in sampling Such
+Se sinmoreecunn the items are taken ito sty pag ine, be
+is :
+ageing in Sample studies

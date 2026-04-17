@@ -1,0 +1,593 @@
+# CHUNK 27/53 — Pages 391 to 405
+
+============================================================
+PAGE 391 of 785
+============================================================
+> |
+
+366 Probability, Probability Distributions, Sampling Techniques, and Sample Size Determing
+P(Side Effects)=0.3 0+0.20—0.10=0.40
+2. Complementary Rule
+The probability ofan event not occurring is | minus the probability of the event occurring
+P(Not A)=1-P(A)
+Example : Ifthe probability of curing a disease with a treatment is 0.7, the probability that the
+
+treatment does not cure the disease is:
+P(Not Cured)=1—0.7=0.3
+
+; 3. Multiplication Rule (For Independent Events)
+| Iftwo events A and B are independent, the probability that both events occur is the product of
+
+_ their probabilities:
+
+tion
+
+‘ P(Aand B)=P(A)xP(B)
+
+Example : If the probability of side effects from Drug A is 0.3 and from Drug B is 0.2, the
+
+probability of experiencing side effects from both drugs (assuming independence) is:
+P(Side Effects from Both)=0.3<0.2=0.06
+
+4. Conditional Probability
+
+ditional probability is the probability of an event occurring given that another event has
+
+P(Lung Cancer and Smoker)
+
+P (Smoker)
+
+mH recap fee rare 8, fats eu @ fafaacer afta 83 fe
+Sea & faves f aerre ea 8, Brad goal et aya 7
+a fal Sl Gea BI |
+
+gnificance allow researchers to determine whethe!
+============================================================
+PAGE 392 of 785
+============================================================
+Methodology & Biostatistics
+Oo, Example 2: The outcome ofa drug being
+chance of occurring.
+. Complementary Events
+Events are complementary if one event's occurrence inhibits the other. The sum of
+the probabilities of complementary events is always 1.
+
+Example I: Amedical test yielding either a positive or negative result, indicating the
+presence or absence of a condition.
+
+ample 2: A disease being either curable or incurable; these are complementary
+nts.
+
+ssible Events
+ssible event has a probability of 0, meaning it cannot occur.
+ple 1: Rolling a9 ona six-sided die is impossible.
+ple 2: The symptom ze (burning sensation) due to ##25 dominance is
+sible, as # generally exhibits cooling qualities.
+Exclusive Events
+tually exclusive if they cannot occur at the same time.
+: Getting both heads and tails ona single coin toss.
+
+A patient cannot be in both the placebo and treatment group
+yin a clinical trial.
+
+365
+FR, Sra or are, assuming each has an equal
+
+dent if the occurrence of one event does not affect the probability
+
+fa blood test does not influence the probability of developing a
+dependent.
+
+ly Exclusive Events)
+
+bability that either A or B occurs is:
+
+)+P(B)-P(A and B)
+
+e side effects from Drug A, 20% from Drug B,
+t a patient experiences side effects from at least
+============================================================
+PAGE 393 of 785
+============================================================
+Probability Distributions
+
+/ Section Outcomes: \
+
+¢ Understand the core concepts of the normal distribution and its application in
+real-world data, especially in healthcare.
+
+© Develop skills in calculating probabilities and predicting outcomes using the
+normal distribution.
+
++ Apply the 68-95-99.7 rule to interpret data within a normal distribution —
+
+al tools, like confidence intervals and standard error, to make
+out populations based on sample data.
+research data using normal distribution to identify health
+
+Introduction
+
+In statistics, the normal distribution is a fundamental tool used to analyze real-world
+data, particularly in natural and medical phenomena. It is the foundation of many statistical
+methods and concepts like sampling distributions, standard error, and confiden‘
+intervals, which are crucial for making inferences about populations based on sample “2!
+In the medical field, these concepts help clinicians and researchers assess clinical ‘8's
+treatment outcomes, and patient variability.
+
+Let us analyze the topic of normal distribution with routine example. Imagine *
+researcher studying the number of chapati people eat at dinner in a large hostel. %
+researcher gathers data from hundreds of hostel residents and plots the number of chap"
+consumed by each person. After collecting the data, they notice an interesting patter: most
+
+_ people tend to eat around 3 to 4 chapati. As researcher moves further away fro™ as
+
+; average—whether people eat fewer or more chapati—the number of individuals decreas’
+
+The result is a bell-shaped curve where the majority of people cluster around the averse
+and only a few eat significantly more or fewer chapati than the average.
+============================================================
+PAGE 394 of 785
+============================================================
+' “i Methodology & Biostatistics 369
+_ Adeck of cards contains 52 cards. What is the probability of drawing a King or a
+i) So acen from the deck?
+
+A lottery game involves choosing a number from 1 to 50. What is the probability of
+choosing the number 7?
+Ifa die is rolled twice, what is the probability of getting two even numbers?
+a clinical trial, 100 patients were given a drug, and 75 of them reported
+improvement. What is the probability that a randomly selected patient reported
+improvement?
+‘The probability that a patient tests positive for a disease is 0.12. What is the
+probability that two patients both test positive for the disease?
+
+: pital, the probability of a patient developing a side effect from a drug is 0.2.
+probability that a patient does not develop any side effects?
+ening test for a disease has a sensitivity of 90% and a specificity of 95%. If the
+ence of the disease in the population is 5%, what is the probability that a
+'y selected person tests positive?
+f 200 patients, 80 are smokers, and 30 of the smokers develop lung cancer.
+is the probability that a randomly selected smoker develops lung cancer?
+f a population are vaccinated, and the probability of contracting a certain
+if vaccinated is 0.01, what is the probability that a randomly selected
+contracts the disease?
+s that 70% of patients who have a particular symptom are diagnosed
+A. Ifa patient has the symptom, what is the probability that they have
+
+that a person has a genetic disorder is 0.03. If two people are selected
+sthep robability that both have the genetic disorder?
+============================================================
+PAGE 395 of 785
+============================================================
+oo
+
+368 Probability, Probability Distributions, Sampling Techniques, and Sample Size Deter
+Problem4: | Mal,
+Ina study, 30% of patients experience side effects from Drug A, 20% from DrugB, q .
+from both drugs. What is the probability that a patient experiences side effects from nu
+one of the drugs? At ea
+Solution:
+
+P(Side Effects from A or B)=0.30+0.20—0.10=0.40
+
+Thus, the probability of experiencing side effects from at least one drug is 0.4 or 40%,
+Problem 5:
+
+Ina population, 5% of people have Disease X. A diagnostic test has a sensitiv;
+specificity of 95%. Wits is the probability that a person who tests positive a
+
+TY 0F90% ang
+
+a we calculate the posterior probability:
+
+= =P (Positive Test Disease) x P (Disease)
+
+P(Positive Test)
+
+5) + (0.05 x 0.95) - 0.045 + 0.0475 =0.0925
+
+0.9 x 0.05 _
+0.0925 0925 0.486
+
+tial tools in biostatistics, en2bll®
+ents, and make data-driven decisiO™
+juate students to interpret clinical dat
+research are statistically valid and reliad®
+ibute to evidence-based medici"®’ ail
+i-world scenarios to improve poll
+
+,
+7 when rolling two six-sided dic
+alls, what is the probability of
+
+4
+============================================================
+PAGE 396 of 785
+============================================================
+1 Methodology & Biostatistics 323
+al For blood a. if the average systolic blood pressure is 120 mmHg with a
+dard devia 7 of 10 mmHg, then 68% of patients will have blood pressure
+petween 110 and 130 mmHg, and 95% of patients will fall between 100 and 140
+
+pe
+
+8
+Form rmula of Normal Distribution:
+" aropability density function (PDF) of anormal distribution is given by:
+
+~@ =n
+[Ae ree
+e co
+Oo Vn
+
+f(x)=
+
+standard deviation
+‘the value for which we want to calculate the probability.
+and spread of the bell curve are determined by the mean (1) and standard deviation
+er standard deviations result in a wider curve, while smaller standard deviations
+wer curve.
+Normal Distribution
+istribution is crucial for several reasons:
+
+Power: If data follows a normal distribution, researchers can predict the
+of certain outcomes occurring within the population.
+
+tistical Tests: Many hypothesis tests, including the t-test and ANOVA,
+the data follows a normal distribution, allowing researchers to make
+ta population.
+
+mn: Data from different scales and measures can be standardized
+ce comparisons easier. This is particularly useful in medical
+erent biological variables may have different units of
+
+aan rey &, eer satin Fae er 8 ae STE hk
+paren 2 ae eater feet (Sample Distribution), Hs gfe
+interval 98 48 aiferata fafeat ar sree, free eerpat
+ait i fread Preprert  aam etd 81 ars faa at wT
+aiferran ai agers Ue a fig Bd &, Bit 68-95-99.7
+============================================================
+PAGE 397 of 785
+============================================================
+Probability, Probability Distributions, Sampling Techniques, and Sampjg ae
+
+yperties of the Normal. Distribution: “ety
+smetry: The normal distribution is perfectly symmetric ATOUNA its,
+e left and right sides of the curve are mirror images of eect oe :
+
+either side.
+and Mode: In a normal distribution, the mean, me
+
+dia
+dat the center of the distribution. This central y,,. 2%! my
+
+POint jg 4 th
+
+hape of the curve is bell-shaped, indicatin
+and the mean, with fewer data points as y
+
+g that Most ty
+OU move fut
+
+ese thie ema tule. This rule describes hoy, dati
+ii i
+============================================================
+PAGE 398 of 785
+============================================================
+sh Methodology & Biostatistics 371
+‘Now, let's take this idea to a medical Context. Imagine a researcher investigating
+rol levels in a group of adults. They collect data from thousands of individuals and
+plot the cholesterol levels, they notice a similar pattern. Most individuals ae
+levels around a certain average value —let's say 200 mg/dL —with fewer
+having extremely high or extremely low cholesterol levels. Like the example of
+data also forms a symmetrical, bell-shaped curve.
+ile ly, let's take another medical example where a researcher is measuring the
+d pressure of a large number of patients. Most patients have blood pressure
+e to the average (around 120 mmHg), with fewer patients exhibiting very high
+d pressure. This, too, results in a bell-shaped curve when plotted, indicating
+lows anormal distribution.
+
+ples—chapati consumption, cholesterol levels, and blood
+ey statistical concept: the normal distribution. Whether it's a simple
+ke the number of chapati consumed or biological measurements
+pr sssure, many real-world phenomena exhibit this bell-shaped,
+ajority of data points are concentrated around the average,
+move further away from it.
+
+in outcomes.
+acteristics from sample observations.
+============================================================
+PAGE 399 of 785
+============================================================
+oN
+
+376
+
+Probability, Probability Distributions, Sampling Techniques, and Sample Sizg Dor,
+
+1 Mat
+Definition:
+
+The binomial distribution is used when we are interested in the number of suc, een
+fixed number of trials, where each trial has only two possible outcomes: success o, bi in,
+Each trial is independent, and the probability of success remains the same for each tia LI
+Key Points:
+
+* Number of Trials (n): The total number of attempts or trials.
+
+* Probability of Success (p): The likelihood of getting a success on each trial,
+
+* Outcome: We count the number of successes (e.g., how many heads when tossing.
+10 times). Cig
+
+of getting k successes out of n trials is:
+
+‘in o exactly 7 heads,
+ry of heads is 0.5 fore
+============================================================
+PAGE 400 of 785
+============================================================
+| Methodology & Biostatistics
+| gest cticality: Provides aclear decision: ifthe Pp
+| * "20,05, the data deviate significantly from no
+
+Bs)
+-value > 0.05, the data are likely normal; if
+rmality.
+c : Widely used due to its high power for small to moderate sample sizes and ease of
+- jnterpretation.
+: Kolmogorov-Smirnov Test (K-S Test)
+
+, Description: This test compares the empirical distribution of the sample with a normal
+distribution. It is used for larger sample sizes,
+
+. Practicality: Less sensitive than the Shapiro-Wilk test, but still useful in practical
+gh scenarios. A p-value greater than 0.05 suggests normality.
+
+Usage: Commonly used in larger datasets, though not as powerful as Shapiro-Wilk in
+small samples.
+
+on-Darling Test
+
+tion: A more sensitive test that gives more weight to the tails of the distribution,
+itparticularly useful when data in the tails may deviate from normality.
+
+: Similar to the Shapiro-Wilk test in ease of interpretation. Useful when tail
+ior is of concern.
+
+ften used in research, especially in scenarios where deviations in the tails are
+
+ule for Large Samples
+al test, empirical methods can be helpful for large datasets where
+
+| tributed data, skewness and kurtosis should both be near 0.
+Seige de the range of -1 to | indicate possible deviations from
+
+ity that are often used in exploratory data
+
+ition of Q-Q plots and the Shapiro-Wilk test
+lity, ensuring both visual and statistical
+============================================================
+PAGE 401 of 785
+============================================================
+_
+
+374 Probability, Probability Distributions, Sampling Techniques, and Sample Size Det
+Methods to Check Normality: Migs,
+When it comes to testing normality in practical and commonly used Scen;
+researchers tend to favor methods that are both effective and easy to inte
+list focusing on the most commonly used and practically feasible meth
+normality:
+1. Graphical Methods
+Graphical methods are simple to use and provide a quick, visual re
+stribution. They are commonly used alongside statistical tests,
+
+arios,
+on Heres,
+OdS for agg
+Co;
+Sig
+
+Presentation Of
+
+istogram shows the frequency distribution of the data. A bell shag
+mm ty.
+
+> generate and interpret, giving a visual insight into whethe, th
+
+and potential outliers in the
+rovides insights into skewness atl
+============================================================
+PAGE 402 of 785
+============================================================
+ea —
+
+jn Methodology & Biostatistics 379
+
+hata where a researcher is studying the average recovery time
+
+er SUTESTY- ak olowing up with all patients, the researcher takes multiple samples
+
+of 100 . a a calculates the average recovery time for each sample, and records
+
+the results. Bove ie ¢, the average recovery time might be 6 days, while in another, it
+
+oni t be 5. Bg Craps will vary, and the distribution of these sample means
+
+ formsthe sampling distribution.
+
+These examples—study hours, blood sugar levels, and recovery times—illustrate the
+
+concept of asampling distribution.
+
+ition
+
+A sampling distribution is the distribution of a statistic (such as the sample mean)
+ied from multiple samples drawn from the same population. It shows how much the
+tic, like the mean, can vary from one sample to another and helps researchers estimate
+
+ah Ci antral Limit Theorem (CLT) is a fundamental concept in statistics. It states that
+nple size increases, the sampling distribution of the sample mean will approach a
+
+chers take repeated samples of blood glucose levels in diabetic patients,
+on of the sample means will tend to be normally distributed if the sample
+enough — even if the blood glucose levels in the population are not
+
+of sampling distribution and applying the Central Limit
+urate predictions about population parameters and
+ates. These principles are essential for conducting
+settings and the medical field.
+
+that provides an approximation of an
+le data and is used to estimate the
+mean, proportion, or variance.
+e the sample information
+============================================================
+PAGE 403 of 785
+============================================================
+“e
+
+378 Probability, Probability Distributions, Sampling Techniques, and Sample Size Deter;
+inal
+Counting successes out of Counting number of event. il
+
+Typ : nt
+Outcome Type trials (e.g., number of heads) | (e.g., number of calls) ‘
+5 oe }
+
+juality control, clinical Rare events, call ¢
+
+Common Use Cases | C2lity enter traf
+
+trials, surveys disease occurrence
+
+Conclusion
+
+* The Binomial distribution is ideal for situations where researcher has a fixe
+number of trials and are interested in counting successes (e.g., tossing a coin multiply
+times, conducting surveys).
+
+¢ The Poisson distribution is best used for counting rare events over a period of time
+or in a given space (e.g., number of customers entering a store in an hour, numberof
+disease cases ina year).
+
+sree fear a seit cat fase Sar & a fepett Patera eee # afenit H asa
+c. SEAT Se Tore et A 8, Ket ect ween Hemera a sre at eee or aS
+eT Hera ser Seer aa Pape Tar & re Peneht Preatfea are an carr a okey aemtall at dora
+&, feats el BeaTsHl aot athe ex FE StI areas Pare  Aewit 3 frie da
+hee St THT FRR Teh 8, sass digas fare wearait 34 sitga cen arena aT?
+
+oT Pa, Belen, sie Get, aA aeii a wae Ba fates Boi 8 Par eT
+
+lalyze the topic of sampling distribution with a simple, everyday examph
+rcher trying to estimate the average number of hours students study
+ince it's impractical to ask every student, researcher decide to random
+ples) and calculate the average study time for each grou?
+t be 4 hours, while in another, it could be 4.2 hours, Mt
+keep taking more samples, the average study times .
+hese sample averages forms the sampling distribut
+
+dea toa medical context. Imagine a researcher is investiga
+el in diabetic patients. Instead of measuring every Se:
+ultiple random samples of 50 patients each time and cal
+for each sample. In one sample, the average blood ae 21®
+‘it could be 175 mg/dL, and in yet another, it mizh" ig
+
+A igtribU
+> sample means forms the sampling dist"
+============================================================
+PAGE 404 of 785
+============================================================
+& Biostatistics 377
+
+ition:
+
+on distribution is used to model the number of events happening within a fixed
+
+‘od of time or in a specific space when these events are rare or happen at a constant
+This is commonly applied when the number of trials is very large, but the
+
+feach event happening is very small.
+
+pois
+
+vere e rate.
+pi “ability 0
+KeyPoints:
+Rate (nh): The average number of events occurring within a given time or space.
+
+, Outcome: We count the number of times the event occurs (e.g., the number of cars
+passing through a toll booth in one hour).
+
+Theprobability of observing k events ina fixed interval is:
+
+kh es Mew
+
+k!
+
+eaverage no. occurances (rate parameter)
+e of natural logarithm (-2.718)
+
+* k, representing the no. of events.
+
+er receives, on average, 5 calls per hour, the Poisson distribution can : help
+ability of receiving exactly 7 calls in one hour.
+
+Predicting the number of calls coming in within a specific time frame.
+‘Modeling the number of rare diseases occurring in a population.
+
+1g how many cars pass through a checkpoint in an hour.
+nces Between Binomial and Poisson Distributions:
+
+Poisson Distribution
+
+Number of events can be
+unlimited in a fixed time/space
+
+Depends on average rate of
+occurrence (2)
+============================================================
+PAGE 405 of 785
+============================================================
+Probability, Probability Distributions, Sampling Techniques, and Sample Size De
+
+In both real-life and medical examples, we see how sample averages can vary et
+
+sample to another. But the key is understanding how precise these sample Ries th
+8
+
+estimating the population mean. ate j
+
+382
+
+The standard error (SE) provides this me..."
+precision. The lower the standard error, the more confident we are that the sample SUte op
+close to the true population mean. Mean
+
+Asmaller standard error suggests that the sample provides a more accurate estimat
+population parameter, whereas a larger standard error indicates more variability 7 the
+
+precision in the estimate.
+Definition and Formula
+
+» standard error (SE) is the measure of the variability of a sample statisti
+
+Srp ALA : AtIstic, suchas
+timating the population parameter. It tells us how much the sample ine
+
+m the true population mean if we were to take multiple samples. 3
+
+less
+
+trial is conducted to estimate the average systilt
++1 eae
+
+opulation standard deviation o is known to be?
+Calculate the standard error to determi
+
+population mean.
+tit
+
+; dy
+nts to estimate the average ” 6
+d deviation

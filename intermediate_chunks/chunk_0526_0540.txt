@@ -1,0 +1,514 @@
+# CHUNK 36/53 — Pages 526 to 540
+
+============================================================
+PAGE 526 of 785
+============================================================
+ethodology & Biostatistics
+pected. This helps assess whether the gj 501
+
+reflects ly opulation or if there may be ee of dosha types in the sample
+jn the population. uencing factors like lifestyle or climate
+
+chi-Square Test for Independence
+
+purpose: The Chi-Square Test for Independence j
+isa significant relationship between two aio is used to determine whether there
+the occurrence Dione variableis Benen: oe. It assesses whether
+Mode of testing : The test compares the Bee ie er.
+observed) to the expected frequencies if the two herve PR eetabtgees
+instance, the relationship between gender and ine ob eal Bf secu a
+the disease a fluenced by perder. n-be examined to assess if
+Common Example:
+o Scenario: A study is conducted to examine the relationship between gender
+(male, female) and voting preference (Candidate A, Candidate B).
+o Observed Data: The survey results indicate the following:
+e Males who voted for Candidate A: 30
+* Males who voted for Candidate B: 20
+« Females who voted for Candidate A: 25
++ Females who voted for Candidate B: 35
+0 Goal: The Chi-Square Test for Independence evaluates whether gender and
+voting preference are independent of each other or if a relationship exists
+
+| between these variables.
+* Medical Example:
+
+The Chi-Square Test for Indep
+
+to examine whether two categorical variables are relatec
+_ ‘May want to investigate whether dosha type (Vata, Pitta,
+s digestive disorders.
+
+particular health condition, such ai
+50 patients, and the
+
+Suppose a study is conducted with 1
+e disorders: 30
+
+_ Vata patients with digestiv a
+ta patients without digestive disorders:
+patients with digestive disorders: 40
+
+endence can be applied in Ayurveda research
+Jated. For example, researchers
+Kapha) is related to a
+
+following data is observed:
+
+; uld compare the observed number of
+
+wol
+d number, assuming that dosha type and
+
+ther, The goal is to determine whether
+
+Independence V
+with the expecte
+- depen t of each 0
+============================================================
+PAGE 527 of 785
+============================================================
+Non-Parametric Statistic
+al
+its ample Size:
+
+_ The sample size should be large enough to meet the
+
+at least 20 observations in the data set. The
+il samples.
+
+requirements of the test, typical,
+test can become unreliable With
+
+The Chi-Square Goodness of Fit Test is applied to determine whether the
+frequencies of a single categorical variable align with the eXPecteq
+based ona known or theoretical distribution.
+testing : The test evaluates whether the collected data Matches the
+es under a specific assumption. For example, if a six-sided die ig
+expected that each number (1 to 6) would appear 10 times if the
+compares the actual number of times each number
+
+appears with
+ale S.
+============================================================
+PAGE 528 of 785
+============================================================
+hodology & Biostatistics 505
+D s of Freedom (df)
+
+of freedom for the Chi-Square test is calculated as:
+
+df=(r-1)(c-1)
+
+where:
+«r= 3 (number of rows),
+
+¢ c=2 (number of columns) .
+df =(3-1)(2-1)=2x1=2
+
+al Value
+if cance level (a) of 0.05 and 2 degrees of freedom, the critical value from the Chi-
+tribution table is 5.991.
+nclusion
+ted chi-square statistic (29.40) is greater than the critical value (5.991), we
+] athesis. This means that there is a significant difference in disease
+n the two countries.
+
+is conducted to test whether Pancakarma therapy helps alleviate joint
+ategorized as "Improved" or "Not Improved" after therapy, comparing 30
+py and 30 who did not.
+============================================================
+PAGE 529 of 785
+============================================================
+Non-Parametric Statistica, T
+
+So
+
+expected frequency table is:
+
+Expected for Country 2
+============================================================
+PAGE 530 of 785
+============================================================
+an be calculated, and the Chi-Square statistic is then
+ected frequencies.
+============================================================
+PAGE 531 of 785
+============================================================
+‘the observed distribution significantly differs from the exp ected
+
+15% significance level.
+
+svurveda center hypothesizes that the distribution of patie
+cific pattern: 5 0% Vata, 30% Pitta i.
+
+des the following data
+
+pain follows a spe
+0 patients from their clinic provi
+
+ved distribution differs significantly from the
+5% significance level.
+
+ner there is an association between
+of respiratory disorders ina
+============================================================
+PAGE 532 of 785
+============================================================
+logy & Biostatistj
+h Methodo cs
+ate yse the Table ? 507
+fe degrees of freedom): Thc ;
+ae i * b ): This is the Humber of categories mi
+rows- ) * (number of columns - 1), €gories minus 1, or (number of
+‘onificance level (a): can
+ies when it ‘ le 4 “Bniticance or pr obability of rejecting the null
+: OSt Common values are 0.05 and 0.0 5
+jn the columns. O05 and 0.01, represented
+To determine the critical value, find the
+the critical value for your chosen ¢ value
+orexample:
+. Ifyour degrees of freedom (df) = 2 and
+the critical value is 5.991,
+
+parametric Test Equivalents:
+
+[| __NovParametrie | Parametric Equivalent
+Chi-Square Goodness of Fit fs One-Sample Z-Test
+
+Chi-Square Test for Independence | tndependen t-Test or ANOVA
+
+—
+
+appropriate df in the first column and locate
+
+you are using a significance level of a=0.05,
+
+Chi-Square Test Type
+
+Goodness of Fit
+
+Test for Independence
+
+Chi-Square Test for Homogeneity ANOVA
+
+Chi-Square test Uh non-parametric aiferaHla fate 2, frat sear softerg Sheacs
+ae deel a stepca HEY aT Sel 1g Bik arth argheal & sta als ar wert al & fare fear
+Hal 8 sah et HST ya Ss: Chi-Square Goodness of Fit Test, wt Get 1g aghast Ht Gert
+Sgitts fawn a axa 2, afk Chi-Square Test for Independence, it 4@ sitam @ fe Fat et Fetes
+aaca Uh-gR A cada €| Fe Wea independence of observations, vets def Ff apa 5 at
+pected frequencies, ait 4S sample size Ht Wat HTM SleM €I Ale THAT Ht WS Chi-Square
+Value critical value @ sift @ttt @, a null hypothesis aol atedicnn at feat Stat 2, free Herat
+FAM eel sey aoe Pree 3 | SAAT STANT SATA A TS TAHT site fers Kareea Fafa she asta
+
+Sister aca & fore Fase a apa
+
+Test for Homogeneity
+
+Chi-Square Goodness of Fit Test:
+
+en 1: A resesta
+igestive di s in an Ayurv:
+of ee a nek Pitta, and 25% Kapha.
+Shows the following:
+
+0 Vata: 50 patients
+
+© Pitta: 40 patients
+
+© Kapha: 30 patients
+
+is studying whether the distribution of patients with
+eda clinic follows the expected national proportions
+A sample of 120 patients from the clinic
+============================================================
+PAGE 533 of 785
+============================================================
+506 Non-Parametric Statistic th
+
+3. Chi-Square Calculation
+
+2
+a mete) = 1.67
+
+i 15
+es
+" = (0-18) ~ 167
+Summing the values:
+
+y= 1.67+ 1.67=3.34
+4. Degrees of Freedom
+,  d2-1)(2-1)=1
+—s«&..- Critical Value
+7 Ata=0.05, df1, the critical value is 3.841.
+ge 6. Conclusion _
+“a Since the c calculated x2 value (3.34) is less than the critical value (3.841), we fail tp
+reject the null hypothesis. Therefore, there is no statistically significant improvement
+in soit pain due to Pancakarma eh
+============================================================
+PAGE 534 of 785
+============================================================
+ethodology & Biostatistics
+ra 428 (Not Treated and Not Cured) Su
+; a Total number of observations (25)
+‘ ;-Number of cured patients (12)
+' 4,compare the pvalup to the Critical Value
+: ed eo is smaller than the chosen Significance level a=0.05, we reject the null
+
+-value is lar; = : ‘
+E. Ifthe p-vaiue 1 ger than o=0.05, we fail to reject the null hypothesis.
+| gep5t Conclusion
+, Ifthe calculated p-value from the Fisher's Exact Test is less than 0.05, we reject the
+pull hypothesis, concluding that there is a Significant association between the
+Ayurveda treatment and the cure rate.
+oak the p-value 1S greater than 0.05, we fail to reject the null hypothesis, suggesting
+there isno significant association between the treatment and the outcome.
+. Example Conclusion:
+Assume the p-value is calculated as 0.035. Since 0.035 is less than the significance level of
+0,05, we reject the null hypothesis.This indicates that the Ayurveda treatment had a
+
+significant effect on the disease outcome, leading to more patients being cured compared to
+thecontrol group.
+
+Comparison with the Chi-Square Test
+
+Fisher's Exact Test is used when sample sizes are small and when the Chi-Square test
+assumptions are not met. While Chi-Square is based on large sample approximations,
+Fisher's Exact Test gives an exact probability for small sample sizes, making it more
+Appropriate for 2x2 contingency tables with small expected frequencies.
+
+Fisher's Exact Test Um Biferata fate 2 fire sar7 <I Sniterg ahuace $ ste aay St
+WT aaa Ha os fre feet ara 2, GAH TA Fa sample size Bret sk Set 2x2
+“Ontingency table # #11 Chi-Square test frat, 2 test exact probability eM sat, Aras
+expected frequencies ara ATHett atftres adie Slat 21 Fe TAA clinical trials HRA
+
+Hapieh ater 2 wet Chi-Square test #1 ATATE HA AE eI
+
+Mtroduetion
+
+*  Itisa part of inferential statistics.
+Dehn Itis classified as a non-parametric test.
+The tion
+
+digg Nema test is a statistical pro
+Wages US dependent variable (with
+: 4 Specific event.
+
+ad
+
+cedure used to determine if there are differences on a
+two categories) for matched pairs of subjects before
+============================================================
+PAGE 535 of 785
+============================================================
+510 Non-Parametric Statistical Tests
+
+Illustration: Fisher's Exact Test for Ayurveda Treatment Outcome
+
+Let's consider an example where a researcher is investigating whether an Ayurveda treatment
+
+has an effect on disease outcomes. The treatment group and a control group (no treatment)
+are observed for whether they are "Cured" or "Not Cured."
+
+Data:
+
+The following contingency table summarizes the observed data:
+============================================================
+PAGE 536 of 785
+============================================================
+1 Methodolo, & Biostatistics
+duction
+jot?
+
+‘cher’ t Test is a statict;
+
+Fisher's Exac Statistical test used :
+
+We een two kin oti tO examine the gj gnificance of the
+
+| _aciation betw Inds of Classifications, specially when sam le sizes are small
+4550 ethe Chi-Square test, it doesn rely on| Sample sizes are small.
+
+Ae arge sample size agg ions and is idee
+W esected frequencies in some of the Contingency table's cel i Holoes than om
+pefinition
+Fisher's Exact Test assesses whether there
+egot cal variables. It is used in a 2x2 Contingen
+one variable are independent of the other. The tes
+pability of observing the data ass
+which provides an approximation.
+assumptions of Fisher's Exact Test
+
+1, Independence of Observations: Observations should be independent, meaning the
+value in one category doesn't affec
+
+tthe value in another.
+2. Categorical Data: The test applies to nominal or categorical data, where each
+variable is classified into exactly two categories.
+
+3. Small Sample Size: Fisher's Exact Test is preferred when sample sizes are small and
+when the expected frequency in any cell of the contingency table is less than 5.
+Conditions for Application
+
+* The data must be ina 2x2 contingency table.
+* The sample size is small, or the expected frequencies are too small for the Chi-Square
+
+1S a nonrandom association between two
+Cy table to determine if the proportions of
+t is "exact" because it calculates the exact
+uming the null hypothesis is true, unlike Chi-Square
+
+test to be valid.
+* The variables under investigation should be categorical.
+Formula (ase (eg) ;N=atb+c+d
+a c
+
+ore)
++
+Key Uses ofFisher'sExactTest °°
+
+Fisher's Exact Test is commonly used in clinical trials, epidemiology, and other fields
+ae test assumptions are violated due to
+a expected Sousa
+j Advantage provi an hice Bree rather than an approximation, making
+aes aa Test is computationally intensive for large sample sizes,
+
+Anditis typically limited to 2x2 contingency tables,
+
+———_—_—
+============================================================
+PAGE 537 of 785
+============================================================
+514 Non-Parametric Statistica) Tee
+Illustration 2: Evaluating the Effectiveness of Ayurveda Therapy
+A study was conducted to evaluate whether an Ayurveda therapy helped in reducin,
+
+g Streg
+among patients. Patients were surveyed before and after the therapy to assess if th ,
+
+ey felt
+"Improved" or "Not Improved." The results are tabulated below:
+After Treatment (Improved) _ | After Treatment (Not Improved) |
+—..!
+
+v i 30 |
+In this example, the McNemar test is particularly suited because the data comes from
+the same group of individuals measured at two different points in time—before and after
+treatment. The aim is to check whether there is a significant change in their opinions or
+behavior. This is a classic scenario where paired data are involved, and the McNemar test is
+used to determine whether there is any significant difference between these two dependent
+samples, especially when the data is nominal and dichotomous (favorable vs. not favorable)
+Step 1: Assumptions & Conditions
+
++ Dichotomous variables are present (Improved/Not Improved).
+
++ Paired samples are collected before and after treatment,
+
+ct
+
+ress levels of patients before and after the therapy.
+Mt levels of patients before and after the
+============================================================
+PAGE 538 of 785
+============================================================
+logy & Biostatistics
+
+aptions & conditions
+
+variables are dichotomous,
+ected before and after an event,
+the McNemar test is suitable,
+
+513
+
+no difference in opinion regarding the treatment.
+gnificant difference in opinion regarding the treatment.
+= p-value = 0.05
+============================================================
+PAGE 539 of 785
+============================================================
+512 Non-Parametric Statistical Te
+Sts
+
+Assumptions Made
+- Independence of observations: The observations must be independent of each
+
+other.
+Example: A subject's opinion about treatment should not influence the opinion of anothe;
+
+subject.
+- Homogeneity of variance: The groups should have similar variance levels ACrogg
+the categories being compared. 7
+- Non-Normality of data: The data does not follow a normal distribution.
+
+Conditions to Apply
++ Variables: One nominal variable with two categories (i.c., dichotomous variables),
+« Samples: Two paired samples.
+- Data Distribution: Non-normal data.
+¢ The data mustbe continuous.
+Uses of McNemar Test
+- Itis used to determine if there is a significant difference in the paired nominal data
+before and after an event or treatment.
+Formula for McNemar Test
+
+ip det (b-c)y
+ux, os ——
+
+bc
+Where:
+¢ b=frequency of subjects who changed from "favour" to "not favour"
+¢ c=frequency of subjects who changed from "not favour" to "favour"
+
+Steps to Apply McNemar Test
+1. Step 1: Check the assumptions and conditions required to apply the McNemar test.
+. Step 2: State the null hypothesis (H,) and the alternative hypothesis (H,).
+. Step 3: Decide the significance level (commonly denoted as «).
+. Step 4: Calculate the test statistic.
+. Step 5: Compare the test statistic with the critical value.
+6. Step 6: Interpret the results.
+Illustration 1;
+
+Evaluate whether treatment had an impact on the opinions of the sample before an
+treatment.
+
+ub WO N
+
+dafter the
+
+After Treatment (Not Favour)
+
+Before Treatment (Not Favour) let he
+============================================================
+PAGE 540 of 785
+============================================================
+rodology & Biostatistics
+ic Equvivalent:
+petric equivalent of the McNemar tse
+
+is the Paj
+emar Test: Used for nominal da © Paired t-test.
+
+‘ ta Cat . %
+neity of two related igen ete g
+S
+
+517
+
+ables) to test the marginal
+before-and-after, matched
+
+“ae HiRes aterm 8 rae sein Piet wea ararca
+MIs SIR Se ST ae fe fer sat 31 ae fasts =a a
+fey saa 2, AR Fs sample size Bear Ht sik Sar independent #11
+@ fee ct attra & FIA F als mech agra gan 2 ar a, ak saa
+SHAR WHT eT TIA aH fore hier rar 81 gees Fee continuous
+
+nsomnia (Before vs. After) A researcher wants to assess the
+reatment for insomnia by comparing patients' improvement
+ly measures whether each patient improved or not at two
+ent. The observed counts for 200 patients are:
+
+) A study is conducted to
+
+Ayurveda practitioners’
+out their preferred product
+luct B). The data for 150

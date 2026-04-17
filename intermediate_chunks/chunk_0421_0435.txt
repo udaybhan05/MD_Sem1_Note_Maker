@@ -1,0 +1,663 @@
+# CHUNK 29/53 — Pages 421 to 435
+
+============================================================
+PAGE 421 of 785
+============================================================
+396 Probability, Probability Distributions, Sampling Techniques, and Sample Size Determin,.,
+regions, hospitals) and then randomly selecting entire clusters for study. All individu,
+within the selected clusters are included in the sample. This method is often useq When
+populations are large and geographically dispersed.
+
+General Example: ‘ :
+
+Imagine a researcher conducting a survey on the quality of water ina Country. Insteag
+of testing water samples from every city, researcher randomly select a few Cities (clusters
+and test water from all neighborhoods in those cities. This reduces the cost and time needed
+to conduct the study.
+
+Ayurveda Research Example: eee
+
+For a national study on the usage of Ayurveda treatments for digestive disorders.
+researchers could divide the country into districts (clusters). They would then Tandomly
+
+select a few districts and study all Ayurveda practitioners and their patients within those
+districts. This method allows the researchers to study a large and diverse population
+efficiently.
+
+5. Multiphase Sampling
+
+Multiphase sampling involves collecting data in multiple phases, with each phase
+
+g Pp P
+
+gathering different types of data from the same sample. This method allows researchers to
+refine and build on information progressively. In level 1 X no. of participants are chosen &
+than from the sample X, Y No. of participants will be selected for next level and so on till
+tesearch goal is achieved.
+Ayurveda Research Example:
+
+Inan Ayurveda study, researchers might first survey a large group for general health
+data. In the second Phase, they could re-survey a subset for detailed Prakriti analysis
+focusing ondiet and lifestyle specifics.
+
+a Similarly in clinical study also this can be applied for example X no. of participa’
+xs how are dignosed with Rajayaksha & than from the sample X, Y No.
+Participants oi will be selected for next level based on the etiology and so on till research go!"
+
+Non-Random (Non-Probability) Sampling
+
+In Non-Random Sampling, indivi ~riteris
+meaning aaah 8, individuals are selected based on non-random crite"
+may PO bice individual has an equal chance of being selected. Although this metho?
+
+yt neta in veriain exploratory or qualitative studies where the #"""
+
+notto i ‘ f
+Kevin | findings to the entire population,
+
+hs Convenience Sampling
+
+2 Purposive (Judgmental) Sampling
+
+3; Quota Sampling
+
+4, Snowball Sampling {tng abet oieg
+============================================================
+PAGE 422 of 785
+============================================================
+b Methodology & Biostatistics 395
+
+i, Resetemati Random Sampling
+4 Jn systematic random sampling, individuals are selected at regular intervals from a
+ation list. For example, after randomly choosing a starting point, every 10th person is
+geleoted for the sample.
+General Example:
+{na library, researcher is tasked with selecting books for a survey. The library
+1s 1,000 books, and researcher decides to sample 100 of them. Researcher randomly
+the 5th book to start and then select every 10th book from that point onwards. This
+5 systematic and fair selection.
+veda Research Example:
+: an Ayurveda clinic, suppose there are 500 patient records. To select a sample of 50
+on lepa therapy for skin conditions, the researcher can choose every 10th patient
+rd after picking a random starting point. This provides an organized yet random way to
+asample without the need for a complete random draw.
+ified Random Sampling
+stratified random sampling, the population is divided into subgroups, or strata,
+specific characteristics (e.g., age, gender, disease severity). A random sample is
+from each stratum in proportion to its size in the population. This method ensures
+ion from all relevant subgroups, making it highly useful when dealing with
+
+ous populations.
+
+-a school survey on students’ eating habits. The student body is divided into
+d on grade levels (e.g., Ist-3rd, 4th-6th, etc.). The researcher selects a random
+dents from each grade level to ensure that all age groups are represented in the
+
+rch Example:
+study exploring the effects of a new Ayurveda formula for managing arthritis,
+ided into subgroups based on condition severity (mild, moderate, severe). A
+is then selected from each subgroup, ensuring the study includes a balanced
+nk spectrum of arthritis severity. This approach provides a more complete
+ent's effects across different severity levels.
+instance, in a study examining the impact of Ayurveda treatments on
+lation could be stratified based on these dosha, Random
+
+pha dosha, the popu
+be selected from each dosha group to ensure that all Ayurveda prakriti are
+
+ing involves dividing the population into clusters (e.g., geographical
+============================================================
+PAGE 423 of 785
+============================================================
+~~
+
+Probability, Probability Distributions, Sampling Techniques, and Sample Size Det
+individuals or groups are systematically included or excluded from the sample, |
+skewed results. In random sampling, no group is favored, and all indivi
+Opportunity to be part of the study.
+Removes:
++ Selection Bias: Ensures the sample isn't dominated by individual
+subgroups.
++ Researcher Bias: Eliminates the influence of the researcher's subjective
+or preference in choosing the sample. ;
+Example in Ayurveda: If a researcher is studying the effects of a specifi
+improving sleep, random sampling ensures that participants with diffe
+health conditions, and age groups are equally represented, preventing th
+skewed towards a particular demographic.
+2. Generalizability
+
+Since random sampling creates a representative sample, the results can be confidently
+generalized to the entire population. Generalizability refers to the abil
+
+findings from the sample to the broader population. Without random sampli
+that the sample may not reflect the diversi
+applicability of the results.
+
+400
+
+etm:
+™i ation
+
+€adin,
+luals have a, 84
+"equal
+
+S from SDecif
+
+JUdgmen,
+
+c Ayurveda herb on
+rent sleep Patter,
+€ sample from being
+
+ity to apply the
+ng, there is a risk
+ty and complexity of the population, limiting the
+
+Removes:
++ Population Bias: Ensures that findings from the sample can be extended to the entire
+population.
+
+Ecological Bias: Avoids overgeneralizing findings from one subgroup or
+
+environment to the entire population, ensuring results are applicable across different
+contexts.
+
+Example in Ayurveda: A clinical trial testin:
+random sampling can generalize the result
+the sample is drawn from different re
+3. Accuracy and Precision
+
+Random sampling enhances both accuracy (how close the results are to the true population
+values) and precision (the consistency of the results when repeated). Random sampling
+minimizes sampling error, which is the difference between the sample and the populatiot
+
+Because each member of the population has an equal chance of being selected, random
+characteristics of the sample closely mirror those of
+
+g anew Ayurveda remedy for arthritis that uses
+S to all patients suffering from arthritis, provided
+gions, age groups, and severities of the disease.
+
+sampling ensures that the
+population,
+Removes:
+
++ Sampling Bias:
+disproportionately
+results,
+
++ Measurement Bias:
+accurately,
+
+Reduces the risk that certain types of individuals a
+Tepresented in the sample, thereby improving the accuracy °
+
+eee Mis red
+Ensures that the Variability in the population is cap™
+reducing the chances of inconsistent results across repeated samples:
+
+A
+============================================================
+PAGE 424 of 785
+============================================================
+l
+
+ethodology & Biostatistics 399
+pot ean of Sampling Methods
+yom dom sampling offers numerous benefits, it is important to acknowledge the
+‘wel f ions of different sampling methods:
+ie simple Random Sampling may be impractical for large populations due to
+logistical constraints, as gathering data from a dispersed population can be time-
+consuming and expensive.
+
+‘4 Non-Random Sampling introduces potential biases and reduces the generalizability
+ofthe findings.
+Understanding these limitations allows researchers to make informed decisions when
+designing their studies, ensuring both feasibility and rigor.
+
+| Cons
+
+- Impractical for large populations
+- Can be time-consuming and costly
+
+Pros
+
+|. Ensures each individual has an equal chance of
+selection
+- Minimizes selection bias
+
+~ Easy to implement and less time-consuming - Can introduce bias if there is a hidden pattern in
+|| - Reduces bias in selection the population
+
+| - Ensures representation from all subgroups - Requires detailed population information
+- Increases precision of estimates - More complex and time-consuming
+
+. i oe | - Higher risk of sampling error if clusters are
+- Easy to implement not homogenous
+» Reduces costs and effort
+
+| - Useful for large, complex populations
+
+| - Can be complex and time-consuming
+|| - Higher potential for sampling bias at multiple
+| stages
+
+: : F | - High risk of selection bias
+~ Easy, quick, and inexpensive to conduct | - Results may not be generalizable
+- Ensures inclusion of relevant cases for specific || - Subject to researcher bias
+
+research questions - Not representative of the general population
+
+- Not random, leading to potential bias
+
+- Ensures representation from key subgroups
+nini - Results may not be generalizable
+
+= Quick and easy to
+
+| - High risk of bias due to non-random selection
+- Results are not generalizable
+
+sampling provides multiple advantages that strengthen the credibility,
+reliability of research findings. By minimizing biases, random sampling
+e sample truly reflects the population, Here are more points that elaborate on
+dom sampling, explaining how each merit addresses specific biases.
+
+sampling
+
+entation :
+‘reduces selection bias by ensuring that each member of the population
+
+ce of being selected. Selection bias occurs when certain
+============================================================
+PAGE 425 of 785
+============================================================
+|
+
+398 Probability, Probability Distributions, Sampling Techniques, and Sample giz. Det
+‘Thin
+
+3. Quota Sampling ' ay
+Quota sampling involves dividing the population into categories (¢.g., age, Di
+selecting individuals to meet a predetermined quota for each category. Unlike a ay
+sampling, individuals within each category are not selected randomly. aif
+General Example:
+Aresearcher conducting a political survey may decide to select 100 people, ensurin ,
+ample includes 50 men and 50 women. They will continue selecting people unti] e att
+ta for each group, regardless of. randomness. Y Megs
+a Research Example:
+lating the use of Ayurveda treatments across different age groups, a re
+nsure that the sample includes 25% of participants aged 20.4) a
+over 60. However, within each age group, participants are seed
+availability.
+
+searchers may rely on initial participants to ref
+s "snowball" approach helps the researc
+
+Random sampling 2"
+Tee aah at GI a a
+siftres farerta at sr!
+
+Safer Si Multistage"
+HT aA ret Bi Ee fA
+============================================================
+PAGE 426 of 785
+============================================================
+Methodology & Biostatistics
+
+opulation, random sampling enhances the relj
+earch findings. These benefits are Particularly ¢
+tment and interventions Must be tested and va
+pies public health applications,
+
+bo” reife Random Sampling = ay wart arch 8, 8 fe vada offre, tear
+arate, cleo, SU SRGH ha wn, uy a arian & foe aaa ch
+pling airart aa gu sf, Vera cht erat gare & itz
+pail STAT “4 Peal 8 Random Sampling wey a derat a) We Het 2, serra
+aa al 8 SCTE STH BT Uh ah 8, aM ae aPitata ace 8 fs alters Proad SyPey
+AAT ALE TF STAG BE a MGI STaT abr Sore, sero ce after MALI Brat 2,
+gandom Sampling FW 48 Hecayef 9
+
+: c ‘Size Computation
+Determining the appropriate sample size is fun
+
+403
+ability, validity, and applicability of
+titical in fields like Ayurveda, where
+lidated across diverse populations for
+
+ighly variable characteristics (e.g., age,
+ealth conditions, or lifestyle differences in Ayurveda trials), a larger sample is
+ Tequired to capture that diversity accurately. Low variability allows for a smaller
+sample size, as there is less variation to account for,
+2. Desired Confidence Level:
+Aconfidence level indicates how certain researchers are that the sample accurately
+reflects the population. A 95% confidence level, which is commonly used, means
+searchers are 95% confident that the sample results lie within the true population
+Parameters, Higher confidence levels require larger sample sizes because they
+, Teduce the margin of uncertainty,
+
+* Margin of Error:
+«etargin of error alsoknownasprecision)rferstohow losethesampleestnts
+Stothe true population value. A smaller margin of error increases the accuracy of the
+“sults but algo requires a larger sample size, For example, ifan Ayurveda clinical trial
+atts to ¢stimate the average reduction in cholesterol levels within:5 mg/dL, a larger
+
+P. *sizeisneeded compared toastudy accepting+!0mg/dL.
+
+”
+============================================================
+PAGE 427 of 785
+============================================================
+|
+
+402 Probability, Probability Distributions, Sampling Techniques, and Sample Size Determinati
+Removes: :
+- External Validity Bias: Ensures that the results can be applied to the Populatio, :
+large, not just the sample.
+- Internal Validity Bias: Ensures that the results reflect the true effect Of the
+intervention without being influenced by the way the participants were chosen,
+Example in Ayurveda: In a trial assessing the efficacy of an AyurvedaShodhanaprogra,,
+random sampling of participants from various backgrounds and health Condition,
+strengthens the study's validity. It shows that the results can be applied to a wide Tange o
+people, enhancing the trustworthiness of the conclusions.
+7. Supports Statistical Inference
+Random sampling provides the foundation for statistical inference, which ajj,,.
+researchers to make predictions or conclusions about a population based on the dat,
+collected from the sample. Since the sample is representative of the population, the regu,
+can be generalized using statistical methods like confidence intervals and hypothesj
+These techniques rely on the assumption that the sample was randomly selected.
+Removes:
+- Inferential Bias: Ensures that the statistical estimates (e.g., mean, variance)
+calculated from the sample are unbiased and can be generalized to the population,
+- Prediction Bias: Increases the accuracy of predictions made about the population
+based on the sample data.
+Example in Ayurveda: In a study measuring the impact of a new Ayurveda formulation on
+immune function, random sampling allows researchers to confidently infer that the
+improvements observed in the sample can be expected across the general population. The
+use of statistical tests further strengthens these inferences.
+8. Reduces Overfitting in Data Models
+
+In machine learning and statistical modeling, overfitting occurs when a model is too clos¢!)
+fitted to the specifics of the sample, making it less generalizable to the population. Rando”
+sampling reduces the likelihood of overfitting because it ensures that the sample is a
+and accurate representation of the population,
+Removes;
+
+S tests
+
+rather than a narrow or specific group.
+
+Overfitting Bias: Ensures that the model created from the data does not pesto
+exceptionally well on the sample but poorly on the overall population due aed
+too tailored to the sample's characteristics.
+
+Example in Ayurveda: When developing predicti vcs of AU!
+treatments, using a rando ping predictive models for the succ
+
+mily selected sample tures the ge”
+trends in the population r ple ensures that the model cap atti
+
+ather than overfitting to the peculiarities of a non-repres
+sample. This makes the model more reliable for future predictions.
+
+he oC Ee 5 ive 0
+By minimizing various forms of bias and ensuring that the sample is represental”
+============================================================
+PAGE 428 of 785
+============================================================
+Methodology & Biostatistics 401
+mple inAyurveda: When studying the effects of a herbal formulation for managing high
+i ure, random sampling ensures that the average blood pressure levels, age, and
+vie factors in the sample closely resemble those in the larger population, increasing the
+vy and reliability of the study's findings,
+
+ces Confounding Variables
+
+ding variables are extraneous factors that can affect the outcome of a study, leading
+ect conclusions about cause-and-effect relationships. Random sampling helps
+influence of confounding variables by distributing them evenly across the sample.
+sures that these factors do not disproportionately affect the results in one part of the
+
+ounding Bias: By balancing confounding factors (such as age, gender,
+yle) across groups, random sampling ensures that any differences observed are
+'y due to the intervention or variable being studied.
+
+Ayurveda: In a study comparing two Ayurveda treatments for digestive
+dom sampling ensures that factors such as diet, exercise, and stress levels are
+buted among the participants. This reduces the likelihood that these
+bles will affect the comparison between the two treatments.
+
+her Influence
+
+reduces researcher bias by removing the influence of personal
+scious biases in the selection process. When researchers handpick
+ntionally, they may choose individuals who fit certain expectations
+
+confirm their hypothesis.
+; studying the effects of an Ayurveda Shodhana
+
+d random sample improves the
+ults are not biased by the way
+============================================================
+PAGE 429 of 785
+============================================================
+_ Probability, Probability Distributions, Sampling Techniques, and Sample Size De,
+haa ada Mig,
+(1.96+0.84) 18. (2. 18.784 141.12
+
+SS al See
+£ 16 16 16 8.8)
+
+oportions between two groups, such as tl
+
+two different treatments.
+============================================================
+PAGE 430 of 785
+============================================================
+nodology & Biostatistics
+
+an also provi :
+he Provide estimates Of effect size based on similar studies.
+
+4%
+
+405
+
+ed to compare the means of
+sasigni : two groups (e.g., treatment trol) to
+asignificantdifference between thewy | Meshal Ao
+
+(M, be MY
+
+95% (Z= 1.96)
+============================================================
+PAGE 431 of 785
+============================================================
+404
+
+4.
+
+™~
+
+Probability, Probability Distributions, Sampling Techniques, and Sample Size Determing
+Power of the Study :
+Power refers to the study's ability to detect a true effect if it exists, typical}, 8
+80%. A higher power means that the sample size must be larger to detect small.
+differences between groups. In clinical trials, such as testing the effectivenes, et
+Ayurveda treatments, a higher power is essential to ensure the findings ,,
+acceptable and not due to random chance. e
+
+Study power is the probability that the study will detect an effect if ong
+exists. It is typically set at 80%, meaning there is an 80% chance of finding
+effect and a 20% chance ofa Type II error (failing to detect an effect when one CXigts
+
+The higher the power, the lower the risk of missing a true effect. Power is crucial 4
+clinical trials where missing small but important effects could have gj Bnifican
+consequences. For example, if an Ayurveda treatment is expected to have a small ba
+meaningful impact on reducing blood pressure, a higher power (e.g., 90%) Would
+require a larger sample size to detect this small effect reliably.
+
+In practice, the power of a study is influenced by several factors, including
+
+the sample size, effect size, significance level (alpha), and variability in the
+population. Researchers aim for 80% power as a minimum, but in critical Studies,
+such as those involving new medical treatments, 90% or more may be preferred,
+Effect Size :
+The effect size measures the magnitude of the difference between groups. If the
+effect size is large (¢.g., anew treatment reduces symptoms by a significant margin),
+asmaller sample size is sufficient. However, if the expected effect size is small (e.g,
+a subtle difference between two Ayurveda remedies), a larger sample is required to
+detect that effect with statistical significance.
+
+Effect size is a quantitative measure of the magnitude of the experimental
+effect. It indicates how strong the relationship is between the treatment and outcome
+In statistical analysis, the effect size helps determine how meaningful the results a
+in practical terms, beyond just statistical significance. A larger effect size means tht
+treatment has a more significant impact, which may reduce the required sample siz’
+For example, in clinical trials testing an Ayurveda treatment for pain relief, an eflet!
+size of 0.8 (large effect) indicates a stronger impact than an effect size of 0.2 (small
+effect). When the effect size is small, a larger sample is needed to detect the
+difference between the treatment and control groups.
+
+Common Effect Sizes:
+¢ Small Effect Size: 0.2
+* Medium Effect Size: 0.5
+¢ Large Effect Size: 0.8
+In cases where the effect size is unknown, researchers often assume a medi
+effect size (0.5) to ensure the study is adequately powered. However, pilot studies®
+
+ion
+
+truly
+a true
+============================================================
+PAGE 432 of 785
+============================================================
+nodology & Biostatistics ia
+
+timating the Proportion of Patients Experiencing Relief from Joint Pain
+eda Treatment
+
+proportion p=0.60
+argin of error =+5% (0.05)
+{confidence level = 95% (Z = 1.96)
+
+0,610.6) 3.8416.0.6.0.4 0,922
+
+0.0025  —  0,0025
+
+= 368.8
+
+participants are needed.
+the Proportion of Patients Who Will Respond to an Ayurveda
+
+=+3% (0.03)
+el=99% (Z=2.576)
+
+6.635776 .0.75 0.25 1.240596
+ee = = 1378.44
+Ce eae
+
+0.950184 _
+~ 0.0016
+
+e are a few strategies
+ample size. Below are
+
+i),
+============================================================
+PAGE 433 of 785
+============================================================
+408 Probability, Probability Distributions, Sampling Techniques, ang Sample Size '
+2 . Thy;
+Example 1: Estimating the Average Recovery Time after an Ayuryeg, Shoa,
+Treatment
++ Standard deviation =5 Sen "
+Desired margin of error=+1 day
+Desired confidence ievel = 95% (Z= 1.96)
+
+Det
+
+at,
+
+a,
+
+61.4656
+mma | = 245.86
+
+r an Ayurveda Therapy
+Hy
+============================================================
+PAGE 434 of 785
+============================================================
+thodology & Biostatistics sl
+~[1.7(1-0.7) + 0.5(1 - 0.5)] _ (2.8)2. [0.7.03 +0.5 0.5] 7.84. 0.46 _ 3.6064 =90,16
+(0.7-0.57 zt i eae 0.047"
+ely 90 participants are needed in each group.
+
+; Comparing Proportions of Patients Responding to Two Herbal
+: Herbal Remedy A
+Herbal Remedy B
+
+‘Tesponse proportions: p1=0.60, p2=0.40
+ence level = 95% (Z = 1.96)
+
+ETS as
+
+. Power=909 0(Z
+Steps:
+_ (196+ 128) .[0.75(1-0.75) + 0.55(1
+a (015-055)
+Thus, approximately 115 p:
+_ 3.Estimating a Population V
+Such as the average recovery
+Formula:
+
+‘ in a population,
+
+Where a
+
+© = population varianc
+
+e
+
+E = margin of error
+Z = critical value for th
+============================================================
+PAGE 435 of 785
+============================================================
+Probability, Probability Distributions, Sampling Techniques, and Sample
+
+Size Det
+ing
+» Ry 4
+
+ab
+stem
+population a sa rare eat % fore ae act ST gh
+
+1 apftres wrod a ree Bett Bi tat SARE aT TE ST Ss * ay
+Ah fea SRF wee he Ft a cera gg
+safes gintara etc 2 ty
+
+therapies are being tested for their effectivenesg ing
+sd difference in cholesterol reduction is 10 mn, ,,.°%
+ere meld
+L. You want a 95% confidence level and gqy, Thy
+ize for each group. Pov,
+nes of two groups undergoing different Ayury
+ed difference in recovery times is 5 days E;
+s, and you want a 95% confidence level with pe
+iene, h
+
+ariance in weight loss is 9 ky
+95% confidence level and 80",
+
+ent massage treatments for
+3 pain points, and the
+et Seironfidence ali
+
+s 8 mg/dL, wit!
+ize if you wanta

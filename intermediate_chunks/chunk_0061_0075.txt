@@ -1,0 +1,726 @@
+# CHUNK 5/53 — Pages 61 to 75
+
+============================================================
+PAGE 61 of 785
+============================================================
+38 ni Research Basic,
+1
+
+3. Aptopadesha (Authoritative Testimony) ' Ri f
+
+4. Yukti (Reasoning) a
+5. Upamana (Comparison) Hh i
+
+These Pramana serve as foundational tools for understanding, diagnosis, and treatment j,
+
+Ayurveda, providing a structured approach to knowledge acquisition and validation.
+
+1. Pratyaksha (Direct Perception)
+
+Pratyaksha refers to knowledge acquired through direct observation by utilizing the
+senses (indriya) and the mind (manas). In Ayurveda, this is considered the most primary an
+reliable source of knowledge as it involves first-hand experience.
+
+arafanisatat atasterada sem aera at fg: Waal a Peera! (.7.4%/ 20)
+
++ “Knowledge obtained through the proximity of atma, indriya, manas along with
+artha (objects of observation) is Pratyaksha.”
++ Example: Observing changes in the patient's skin color, pulse, and bodily function,
+through direct clinical examination.
+Application in Research: In research, Pratyaksha is applied during clinical observations
+where data is collected through sensory inputs such as changes in pulse, skin texture, and
+bodily fluids. This pramana forms the basis for empirical data collection in clinical trials and
+observational studies.
+
+y
+
+2. Anumana (Inference)
+
+Anumana is knowledge gained through inference, based on prior experience or
+reasoning. It involves logical deduction when direct observation is not possible. Anumana !s
+usually preceded by Pratyaksha.
+
+SAM GE cet Facts: || (afa.x/x)
+yeaa ffaa Fert arated afar Aga atest |
+We arcades SrareHerrArTay| Ssaisitotchel STA eaAG ATA: || (A.A_& 8 / 28-22)
+* “Anumana is inferential knowledge based on Yukti and past experiences.”
+* Types of Anumana;:
+© Past Events (Bhuta):Inferencing past actions, e.g., pregnancy from physical
+signs,
+© Present Events (Vartamana):Inferencing current events, e.g., inferring fire
+from smoke,
+
+O Future Events (Bhavishya);Inferencing future outcomes, e.g., predicting
+plant growth based on seed quality,
+============================================================
+PAGE 62 of 785
+============================================================
+Ecas of knowledge) are considered eal tools in Ayurveda through
+ae knowledge can be obtained. in Ayurveda, "Pariksha" is used
+============================================================
+PAGE 63 of 785
+============================================================
+36 ne Research Basics
+Ser eee Baier ea ar ae 23 & fare fara Stat @ errand Gerd Sure 1 gaa rears Ser Hire
+farat 3a adler atk wera (HaTeHs), ATA He wha TIE (Tones) Sf S, stale
+yeirreren Ser Praia arava F wap feae sire 8
+The details of data collection will be dealt in the later dedicated chapter.
+
+Once the data has been analyzed, it is essential to interpret the findings and draw
+meaningful conclusions. This step involves generalizing the results and determining their
+
+implications for the broader field.
+
+Data analysis must employ advanced statistical techniques, ensuring an accurate
+
+interpretation of the data.
+Quantitative Analysis: Commonly involves techniques like t-tests, ANOVA,
+regression analysis, and multivariate analysis. Software like SPSS, SAS, or R is
+commonly used for data analysis.
+
+Qualitative Analysis: Involves thematic analysis, coding, and use of software like NVivo
+for managing large volumes of qualitative data.
+
+The details Data Analysis will be dealt in the later dedicated chapter.
+
+The analysis of data must lead to conclusions that answer the research question and
+support or reject the hypothesis. Interpretation should include contextualization of results,
+comparison with existing literature, and critical reflection on the implications of
+
+findings.
+
+2ODee-
+============================================================
+PAGE 64 of 785
+============================================================
+Research Methodology & Biostatistics *
+lil haa ap apa
+amare, aie sit SIAM enftra S41 a wa fam, scan ait aqaer Fup ante sik
+
+geen wars 4 8 sre et grat rections 8, arg eee Pea ae aga A ae eter
+2, stares faeaeria sik werfires etal wx orenfta gen 2, aft ach afk falta spreat & mea a
+Shed 2, safe Soar Gerrers sreqas H seth eer 81 siqdera H, A wer aryHasA Ser eae
+uftsewat Prater, arfeca aren, achetra facto ait qerrcns see & fere sta rivera ser
+aaa 1 gra vat oats; seqeiera a ans wa a Uae ah orale a a age sara ge
+garftrendt oi fagaerttaat a giead ee a
+
+‘Dravya, Guna, Karma-Parikshana Paddhati, Aushadhi Yog Parikshana Paddhati
+
+The analysis of classical topics like Dravya, Guna, Karma Parikshana Paddhati, and
+Aushadhi-yog Parikshana Paddhati in the purview of research is discussed in Module 5,
+titled "Drug Research".
+
+Introduction
+
+In Ayurveda, Svastha Pariksha (examination of a healthy individual) and Atura
+Pariksha (examination of a diseased individual) form the foundation of clinical assessment,
+diagnosis, and research. These classical methods not only provide insight into the health
+status of an individual but also help in establishing baseline health parameters and
+understanding disease pathology. The examination methods mentioned in classical
+Ayurveda texts are highly structured and continue to be relevant in modern research,
+particularly in clinical trials, observational studies, and preventive medicine.
+
+Syastha Pariksha (Examination of a Healthy Individual)
+
+The goal of Svastha Pariksha is to assess the balance of dosha, dhatu, and agni, which
+are key indicators of an individual's health status. This examination focuses on identifying
+Prakriti (constitution) and maintaining the balance necessary for health promotion and
+disease prevention.
+
+Methods of Examination:
+1. Dosha Prakriti Assessment:
+© Understanding the individual's constitutional type (Vata, Pitta, or Kapha)
+helps in maintaining equilibrium and preventing disease.
+D, Agni Assessment:
+
+© Agni (digestive fire) plays a central role in health. Assessing Jatharagni
+
+( (digestive function) and Dhatvagni (metabolic function) is crucial for
+
+Laake understanding how well an individual assimilates nutrients and maintains
+metabolism.
+============================================================
+PAGE 65 of 785
+============================================================
+Research Basj.,
+
+hidden, or difficult concepts through
+
+* “Upamana helps in understanding subtle,
+comparison.”
+
+¢ Example: Comparing an
+shared characteristics.
+
+unknown plant species to aknown medicinal herb based o,
+
+studies or observational research, Upamana js
+data and new findings. It is often employed in
+d with traditional knowledge
+
+Application in Research: In comparative
+utilized to draw parallels between existing
+ethnobotanical research, where new plant species are compare
+to verify their medicinal properties.
+
+* Pratyaksha: Direct data collection using sensory observations is fundamental in
+empirical research. It enables researchers to gather information through hearing
+touch, sight, taste, and smell, making it applicable in clinical trials and observational
+studies.
+
+- Anumana: In research, Anumana helps in hypothesis generation and logica
+inference based on past experiences and reasoning. This Pramana is essential ii
+predicting outcomes and drawing inferences when direct observation is not possible
+
++ Aptopadesha: Literature reviews and referencing classical Ayurveda texts preven!
+duplication of research efforts. Aptopadesha is crucial in formulating hypotheses and
+ensuring that new studies are grounded in reliable, authoritative knowledge.
+
++ Yukti: Rational analysis of data through statistical methods helps researchers
+interpret results and test hypotheses. Yukti plays a key role in drawing logica!
+conclusions and identifying the limitations and future scope of research.
+
+¢ Upamana: In comparative research, Upamana enhances the understanding of nes
+findings by comparing them with well-known phenomena. This Pramana 's
+especially helpful in observational and literary research, enabling cross-comparisons
+
+for better analysis.
+
+Conclusion
+
+ai Pratyakshadi Pramana in Ayurveda provide a robust framework for validating an’
+acquiring knowledge, seamlessly integrating ancient wisdom with modern research
+methodologies. By utilizing the combined application of Pramana, researchers can achieve
+structured, evidence-based outcomes that are both scientifically rigorous and rooted 1
+
+classical Ayurveda principles. This ensures that Ayurveda research maintains its traditional
+integrity while meeting contemporary research standards.
+============================================================
+PAGE 66 of 785
+============================================================
+_ Resesirch Methodology & Biostatistics 39
+Application i in Research: Anumana is crucial in hypothesis formation and data analysis,
+
+“where results are inferred from trends or indirect observations. It is often used in clinical
+trials where direct observation of outcomes is not immediately visible, such as long-term
+ects ofa treatment.
+Aptopadesha (Authoritative Testimony)
+Aptopadesha refers to knowledge obtained from authoritative texts or experts, where the
+ce of information is considered trustworthy and reliable (Apta). These sources are free
+ias and grounded in experience and wisdom.
+
+: wean Peter: aise 8) ast Harcraciaaretted ATI |
+a , amet: fret: faggretvarearaey| ach, seated a SETA: ||
+"(4-A.88/8¢-88)
+
+_ “Apta refers to those free from doubts and attachment, whose words are considered
+the absolute truth.”
+
+Application in Research Literature reviews and the study of classical Ayurveda texts form
+the re of research based on Aptopadesha. When designing clinical protocols or
+
+: ing in both diagnosis and eee
+
+Seseata Tt marae | afeercoren at Hat: Fat: Ares FAT (FT_28/%)
+
+* “Yukti is the tool by which buddhi (intellect) perceives phenomena by considering
+____ yarious factors.”
+
+Example: A physician applies Yukti to decide on a treatment by considering a
+patient's doshic constitution, season, and disease stage.
+
+_ Application in Research: Yukti is essential for designing experiments, interpreting
+complex datasets, and drawing conclusions in multi-variable research. In Ayurveda, it is
+“used to derive personalized treatment plans based on multiple patient factors, forming the
+undation for applied therapeutic research.
+A ‘Upamana (Comparison)
+
+ Upamana is knowledge acquired through comparison with a well-known entity or
+phenomenon. It aids in understanding complex or obscure concepts by relating them to
+eae examples.
+============================================================
+PAGE 67 of 785
+============================================================
+Mi Research Basics
+1. Personalized Medicine: The examination of Prakriti and Vikriti provides
+personalized approach to healthcare, aligning with modern trends in personalized
+medicine and genomic studies.
+2. Clinical Trials: By applying the principles of Agni and Srotas assessment, modern
+research can evaluate the impact of Ayurveda treatments on metabolism, digestion,
+and circulatory health.
+3. Mental Health Research: Manas Pariksha is relevant to modern studies on mental
+health, offering a structured way to assess emotional and psychological well-being in
+clinical settings. d
+4. Preventive Healthcare: The DaSavidha Pariksha method allows for a
+thoroughexamination of both physical and mental resilience, enabling preventive
+healthcare strategies that are tailored to individual needs, helping reduce the risk of
+disease progression.
+Through these methodologies, Ayurveda research bridges traditional wisdom with modern
+scientific frameworks, providing a comprehensive and individualized approach to
+healthcare that is evidence-based and practical.
+
+aigde 4 care aden sik Wht aan Aarts qeaind Sik Fem & fou seta wecagel 2, si
+cates cht cares feata oie tet at wiser pt aaa F aera pec S| caer wlan wr sees atarle
+Ager Hl Sched HoT @, Fras caret Ht Gre sie Tt st Tepes |i St oT aah AeA When F
+seein, fafaaaten sit qufseatien Sef fatal & area a dara sriges sik Oh =
+MMe a Aaa Vi HI lat fea sa 1 a aghast snegfre sqaera Ff cafes Fafa, tarts
+adam, aries taRes SRE sik cares Gane & fou sieafres srafra 1 oui siraqdfes
+eital sk snatter anite stat or aaaa ik cater areca tere shestor at gtifaa He 2
+
+In Ayurveda, DaSavidha Parikshyabhava refers to the tenfold factors that must be
+examined and considered before initiating any therapeutic or clinical intervention. These ten
+factors form the foundation for making accurate diagnoses, ensuring the effectiveness of
+treatment, and achieving favorable outcomes. Carakasamhita (=.f8.8/70-79) provides
+detailed descriptions of these ten factors, which are also highly relevant from a modern
+research perspective.
+
+1. Karana (Cause or Agent)
+
+* Refers to the cause or agent responsible for initiating action. In the clinical context,
+the karana can be the physician or therapist responsible for diagnosing and treating
+the patient.
+
+* Clinical Application: The physician should possess all the essential qualities to
+perform their duties effectively, including knowledge, experience, and skill.
+============================================================
+PAGE 68 of 785
+============================================================
+al
+
+Research, Methodology & Biostatistics 43
+© Akriti Pariksha (General Appearance): Assesses overall health through body
+appearance and posture.
+
+2. Trividha Pariksha (Threefold Examination):
+
+©  Darsana (Inspection): Visual examination of the patient's overall appearance
+& specific factors such as discolouration.
+
+© SparSana (Palpation): Feeling for physical signs like tenderness or swelling.
+OQ  PraSna (Questioning): Inquiring about symptoms, history, and lifestyle.
+3. Dasavidha Pariksha (Tenfold Examination):
+
+© Amore detailed examination to assess the bala (strength) of the patient and
+the disease, providing a comprehensive understanding of the individual's
+physical and mental constitution.
+
+Prakriti : Assessing the individual's constitutional type.
+
+Vikriti : Examining the nature and extent of the disease.
+
+Sara : Assessing the quality and strength of the dhatus (tissues).
+Samhanana : Evaluating physical endurance and body structure.
+
+O20 0-6-6
+
+Pramana: Taking anthropometric measurements to assess balance and
+health.
+
+Satmya : Evaluating adaptability to diet, environment, and lifestyle.
+
+ce)
+
+Sattva: Assessing mental and emotional resilience.
+
+© AharaSakti : Evaluating digestive capacity to ensure proper metabolism of
+diet and medicines.
+
+© VyayamaSakti ; Assessing physical stamina and vitality.
+
+O Vaya : Considering age as it influences metabolism, strength, and treatment
+
+fe}
+
+plans.
+
+Additional Examination Methods
+
+Apart from these classical examination methods, Ayurveda includes Sixfold
+Examination (shadvidha Pariksha), which emphasizes the use of sensory organs and
+interrogation.
+
+The detailed approach of Syastha and AturaPariksha forms a solid foundation for
+clinical research and evidence-based Ayurveda. These methods provide measurable
+parameters for both preventive and therapeutic interventions, making Ayurveda's holistic
+
+approach relevant to modern healthcare, t
+============================================================
+PAGE 69 of 785
+============================================================
+42
+
+i
+i Research Basics
+
+. Srotas Assessment:
+
+© The state of srotas is evaluated to identify early signs of imbalance in ,
+healthy person.
+
+. Manas (Mental Health) Assessment:
+
+O The mental state, including Sattva, Rajas, and Tamas, is assessed for mental
+stability and emotional well-being, which are crucial for holistic health.
+
+. Nidra (Sleep) Assessment:
+
+©. The quality, duration, and regularity of sleep are evaluated, as proper sleep is
+one of the pillars ofhealth in Ayurveda.
+
+. Svara (Voice) Assessment:
+
+©. Thetone, clarity, and strength of voice are evaluated.
+
+. Varna (Complexion) Assessment:
+
+© Color, clarity, and luster of the skin are assessed as they reflect the health of
+the Agni and Rakta Dhatu.
+
+Atura Pariksha (Examination of a Diseased Individual)
+
+Atura Pariksha focuses on diagnosing the specific imbalance of dosas that causes
+
+disease, along with assessing the strength of the disease and the patient's vitality (bala). This
+helps in understanding the disease's pathology, prognosis, and the suitability of various
+treatments.
+
+Methods of Examination:
+
+1. Ashta Sthana Pariksha (Eightfold Examination):
+
+© Nadi Pariksha (Pulse Examination): Evaluates pulse to determine the
+
+imbalanced dosha.
+
+O Mala Pariksha (Stool Examination): Examines stool for digestion and
+elimination insights.
+
+© Mutra Pariksha (Urine Examination): Assesses urine for metabolic
+imbalances.
+
+O Jihyva Pariksha(Tongue Examination): Observes tongue color and coating for
+internal imbalances.
+
+© Sabda Pariksha (Speech and Voice): Assesses speech for signs of systemic
+illnesses.
+
+© Sparéa Pariksha (Touch/Palpation): Checks skin texture and temperature for
+local imbalances.
+
+© Drik Pariksha (Eye Examination): Evaluates eyes for vitality or signs of
+disease.
+============================================================
+PAGE 70 of 785
+============================================================
+logy & Biostatistics 47
+sh to Ayurveda studies, ensuring relevance, accuracy, and efficacy in both
+temporary settings.
+
+vader tra Soft Sh Apaiaa, Pra site sree alse % fore ga Hecayel Hest =r
+St ade fara ait wert svar afatarr wed 81 gail apreor, Ter (HON), AISA HI
+
+STAR MAIS H saR GI HEH meal V1 ge rial aor are sare wie HAHA
+gina at gfitara se 8, st oreafts argites am att anata sanfren gist ar
+
+In Ayurveda, Tadvidyasambhasha, Vadamarga, and Tantrayukti serve as crucial
+logical discourse, structured reasoning, and methodology in both clinical and
+| contexts. They provide a systematic framework for inquiry, ensuring clarity,
+
+and logical coherence in Ayurveda's traditional knowledge system, while also
+
+_ Tadvidyasambhasha refers to dialogues or discussions between experts (Tadvidya)
+
+theories, share knowledge, and critically analyze medical and philosophical
+. This practice is similar to modern-day peer review and collaborative research
+*s in academic settings.
+
+Vadamarga is a structured path of debate that Ayurveda uses to explore the truth,
+bts, and reach valid conclusions through logical discussions. Classical texts like
+mhita (4.f.8/27) outline various aspects of vadamarga that align with modern
+
+*h processes.
+
+is a table showing how Vadamarga components relate to modern research
+
+The initial query or problem
+to be addressed.
+============================================================
+PAGE 71 of 785
+============================================================
+46 Research Basics
+
+* Clinical Application: Understanding the time of the vom stage of disease, and
+age of the patient is crucial for deciding on the right intervention and treatment plan.
+
+9. Pravritti (Activity or Action Initiation)
+* The act of initiating the treatment or therapy. Pravritti refers to the therapeutic
+activity undertaken to achieve the desired outcome.
+* Clinical Application: This involves the therapeutic measures initiated by the
+physician, including medications, therapies, and lifestyle changes.
+10. Upaya (Method or Strategy)
+
++ The method or strategy applied to achieve the objective. It refers to the appropriate
+combination of physician, medicine, patient, and caregivers.
+
+* Clinical Application: The physician must ensure the right strategy and method of
+application of treatments, using the best possible means for curing the disease.
+
+Research Perspective on DaSavidha Parikshyabhava:
+
+The tenfold examination factors are not only clinically relevant but also provide a structured
+approach to Ayurveda research:
+
+1. Standardized Patient Assessment: By examining Karana, Desa, and Kala,
+researchers can ensure that studies are designed with standardized patient
+populations based on geographic, environmental, and temporal factors.
+
+2. Personalized Medicine in Research: Factors such as Prakriti and Vikriti highlight the
+importance of considering individual constitutions and disease states. This allows for
+more personalized and targeted research studies, aligning with the modern trend
+towards personalized medicine.
+
+3. Outcome Measurement: The clear identification of Karyaphala ensures that research
+outcomes are well-defined and measurable. The assessment of anubandha (long-
+term effects) is also crucial in determining the sustainability of health benefits and
+tracking the long-term effectiveness of treatments.
+
+4, Timing in Clinical Trials: Kala (time) provides a framework for understanding the
+influence of seasonality and timing in clinical trials, helping researchers optimize
+
+when to start interyentions and monitor disease progression in different stages and
+times.
+
+Methodology and Strategy: The examination of Upaya emphasizes the importance
+of choosing the correct method and strategy for treatment, which is applicable in
+designing therapeutic protocols in clinical research,
+
+The DaSavidha Parikshyabhava provides a systematic approach to understanding patient
+dynamics, treatment strategies, and health outcomes. Incorporating these classical
+principles into modern research methodologies allows for a more comprehensive, patient-
+============================================================
+PAGE 72 of 785
+============================================================
+"Research Methodology & Biostatistics 45
+Karana (Instrument or Means)
+
+fi
+
+Refers to the instruments or means by which the desired action is accomplished. In
+medical practice, this refers to medications or therapeutic tools.
+
+‘Clinical Application: The medicines, therapies, or instruments used by the physician
+must be of high quality and suitable for the treatment of the condition.
+
+8 ‘Karyayoni (Source of Action or Causative Factor)
+
+The source of action that undergoes modification to result in the desired outcome. In
+Ayurveda, this often refers to the imbalance of dhatus (tissues) that leads to disease.
+
+uss Clinical Application: This involves identifying the dhatu imbalance that leads to
+___ illness, providing a basis for targeted treatment.
+4, Karya (Objective or Action)
+° _ Refers to the final objective or action, which in the clinical sense is restoration of
+_ balance or dhatusamyam (equilibrium of the dhatus).
+; Clinical Application: The goal of treatment is to restore balance and relieve
+symptoms, ultimately achieving health and well-being.
+5. Karyaphala (Result of Action or Outcome)
+_-® The result or fruit of action. In clinical terms, this refers to the desired therapeutic
+outcome, such as relief from disease and the achievement of health.
+» Clinical Application: The final result is the satisfaction of the patient at the level of
+EE mind, body, and senses.
+6. Anubandha (Consequence or Association)
+‘+ The consequence or association that follows after the action. This could be either
+favorable or unfavorable.
+_ * Clinical Application: In treatment, anubandha refers to the long-term effects of the
+____ therapy, including both beneficial outcomes and potential side effects. Ensuring
+positive health outcomes after treatments the primary aim.
+1. DeSa (Place or Location)
+_ © Refers to the place or region. In a clinical sense, this refers to both the geographical
+region and the nature of the patient's body (prakriti).
+'* Clinical Application: The examination of deSa involves considering the region's
+i climate, the patient's constitution, and any other environmental factors influencing
+_ health.
+8. Kala (Time)
+‘ , * Refers to time or seasonal variation. In Ayurveda, time is a key factor influencing the
+disease process and recovery.
+============================================================
+PAGE 73 of 785
+============================================================
+50 Research Bas; tf
+
+Research Relevance of Tadvidyasambhasha,Vadamarga and Tantrayukti
+
+1. Structured Research Design: ij
+
+Vadamiarga and Tantrayukti provide structured frameworks for conducting research,
+following their logical steps, researchers ensure that all components of the tesearch—from
+question formation to conclusion—are methodologically sound and aligned with Ayurved,
+principles.
+2. Analytical Precision:
+
+Both Vadamarga and Tantrayukti stress the importance of hetu (causality) anq
+arthaprapti (derivation of meaning). These principles mirror modern statistical an
+analytical techniques used to infer relationships and causality in research.
+
+3. Peer Review and Collaboration:
+
+TadvidyaSambhasha promotes critical discussion and collaborative validation
+research findings, much like modern peer review systems. It ensures that hypotheses are
+scrutinized and refined before being widely accepted.
+
+4. Addressing Research Gaps:
+
+Tantrayukti's tools like Pirvapaksha (logical argument) and Atitavesana (review ©
+past work) ensure that research builds on existing knowledge while addressing gaps and
+unanswered questions, similar to the literature review and rationale for a new study.
+
+ore
+
+I Ayurvedayatarana — Descent of Knowledge of Ayurveda
+Fen Sassay a4 sorafanfsaed|
+isha ct ceenat aistryarearyt ||
+
+astragniented ¢ yp aearter chat
+(31.8,4,1/3-4)
+
+The verse illustrates the descent of Ayurveda through divine powers. Upon scienti!:
+
+analysis, this verse can be seen as a metaphor for the research methodology leading '°
+
+the development of various Siddhanta in Ayurveda.
+
+0 Bach character in the verse represents different stages or aspects of research, from the
+inception of an idea to its documentation and dissemination.
+============================================================
+PAGE 74 of 785
+============================================================
+Biostatistics 49°
+
+ukti refers to o the I Bical a or 7 eae ecitlae Bbisinjed to
+analyze concepts in Ayurveda. These are crucial not only for iiapehine
+nts but also for structuring Tesearch aii Gi |
+
+A summary or outline of the
+research study.
+
+Synopsis
+
+Dissertation/ The detailed presentation of the
+
+research findings.
+
+Formulating the key research questions.
+
+Explaining why the study is necessary
+based on prior arguments or data gaps.
+
+Need for Study
+
+Reviewing the literature to build
+on existing knowledge.
+
+These logical tools are applied
+_ to analyze and interpret data.
+
+Drawing the final conclusion
+from the data.
+
+: Presenting the research results for
+iy publication.
+Highlighting areas for further
+research and potential applications
+of the findings.
+
+Future Scope
+============================================================
+PAGE 75 of 785
+============================================================
+48
+
+Sam$aya (Doubt)
+
+Pratijiia
+(Hypothesis)
+Aitihya
+(Previous
+Knowledge)
+Hetu, Drishtanta,
+Upanaya
+(Causation,
+Example,
+Correlation)
+
+Research Hypothesis A
+
+Hypothesis
+
+Literature Review
+
+Materials and Methods
+
+Research Basics
+Formulating a hypothesis or
+
+identifying doubts to be
+resolved through research.
+
+The statement or prediction
+that is tested in research.
+
+Reviewing past work or
+knowledge to establish a
+research foundation.
+
+The tools, methods, and
+causative factors involved
+in the study.
+
+Visesa, Samavaya
+(Substance, Quality,
+Action, Generality,
+Specificity,
+Inherence)
+
+Pratyaksha,
+Anumana,
+Arthaprapti (Direct
+Observation,
+Inference,
+Derivation of
+Meaning)
+
+Siddhanta,
+Nigamana
+(Conclusion)
+
+Vakyadosha,
+Vakyaprasamsa
+(Errors, Praise of the
+
+Argument)
+
+Dravya, Guna,
+Karma, Samanya,
+
+Clinical Trials
+
+Data Analysis
+
+Fundamental principles
+applied in the trial to assess
+therapeutic effects.
+
+Tools used for analyzing
+the data collected during the
+trial.
+
+Conclusion
+
+The final conclusion drawn
+from the analysis.
+
+Errors and Publication
+
+Identifying errors in writing
+and discussion during the
+publication process.

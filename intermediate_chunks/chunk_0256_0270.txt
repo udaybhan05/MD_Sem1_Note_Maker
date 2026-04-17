@@ -1,0 +1,783 @@
+# CHUNK 18/53 — Pages 256 to 270
+
+============================================================
+PAGE 256 of 785
+============================================================
+" Methodology & Biostatistics a5
+g Outcome measures: Ayurveda parameters (e.g., dosha balancing) and modern
+clinical measures (e.g., biomarkers) must both be defined.
+d Statistical analysis: Appropriate statistical tests and analytical methods should be
+described.
+9 Chapter 4: Results
+The results chapter must be presented objectively, supported by statistical analysis where
+Oo Demographic data: Summarize participant demographics, including prakriti types,
+age, and gender.
+oO Primary and secondary outcomes: The outcomes of the research should be clearly
+stated, often supported by tables or figures.
+O Statistical significance: Report statistical analysis to indicate the significance of
+findings.
+10. Chapter 5: Discussion
+The discussion should analyze the results in the context of the literature review and -
+research objectives.
+O Interpretation of results: The results should be interpreted in relation to both
+Ayurveda principles and modern research.
+OG Clinical implications: Practical implications of the findings for both Ayurveda and
+modern medicine should be discussed.
+O Limitations: Any limitations in the methodology or data collection should be
+~ acknowledged.
+O Suggestions for future research: Areas where further research is required should be
+outlined.
+11. Chapter 6: Conclusion
+__ This chapter summarizes the key findings and their significance. Emphasis should be
+placed on how the research contributes to both Ayurveda theory and modern scientific
+
+LT}
+
+‘cited must be listed in a standardized format (e.g., APA, Vancouver). Ayurveda
+reviewed journals, and other academic references should be included.
+
+ould include supplementary materials, such as:
+naires or surveys used in the research.
+les or charts.
+
+nsent forms.
+============================================================
+PAGE 257 of 785
+============================================================
+232
+
+6. Chapter 1: Introduction
+
+The introduction must provide the context and rationale for the research, estab] isin
+why the study is significant in both the Ayurveda and modern contexts.
+
+oO
+
+Oo
+
+oO
+
+oO
+
+oO
+Oo
+
+7. Chapter 2: Literature Review
+
+The literature review should be comprehensive, covering both Ayurveda and modem
+scientific sources.
+
+|
+
+Oo
+
+i]
+
+Oo
+
+8. Chapter 3: Materials and Methods
+This chapter outlines the methodology in detail, ensuring that both Ayurveda at!
+
+Research Communicgs
+i
+
+Background of the study: Introduce the broader context of the Tesearch
+particularly from Ayurveda texts and modern scientific studies. ,
+Problem statement: The research problem should be precisely identified, Oftey
+reflecting a gap in current knowledge.
+
+Rationale: The need for the study must be justified, emphasizing its Contribution t,
+Ayurveda knowledge and modern healthcare.
+
+Research questions or hypotheses: Clearly define the research question a
+
+hypotheses to be tested.
+Objectives: The objectives should be specific and measurable.
+Structure of the dissertation: Provide a brief overview of the structure.
+
+Classical Ayurveda literature: Relevant Ayurveda texts (e.g., Carakasamhitg,
+
+Sushrutasamhita) should be reviewed, highlighting traditional understandings of the
+research topic.
+
+Contemporary scientific literature: A thorough review of modern scientific
+studies should also be conducted.
+
+Gap in the literature: The existing gap in both classical and contemporry
+knowledge should be clearly identified.
+
+Theoretical framework: A conceptual framework that bridges Ayurveda ani
+modern science should be developed.
+
+iff ea are properly es,
+============================================================
+PAGE 258 of 785
+============================================================
+my hodology & Biostatistics
+sbemcabtiel 231
+
+Resear
+
+uw doctoral level requires adherence to a
+gtructured format that presents research ina Precise, coherent, and academically rigorous
+‘anes For Ayurveda Tesearchers, the dissertation must reflect both the classical knowledge
+ofayurveda and modern scientific methodologies, ensuring a balance between traditional
+concepts and contemporary research practices. Below is the improved structure and content
+fu ahigh-quality dissertation.
+
+Thetitle page should include the following:
+
+O Title of the dissertation: The title should be clear, concise, and reflective of both
+
+Ayurveda and modern scientific aspects of the research,
+0 Researcher's name.
+0 Degree sought: For example, “Submitted in partial fulfi
+_ forthedegree of Doctor of Philosophy in Ayurveda.”
+
+O Institution name and date of submission.
+2.Acknowledgements
+
+In this section, formal gratitude is expressed to all those who contributed to the
+research, including supervisors, colleagues, and institutions that provided support. It is
+customary to remain concise and professional.
+
+Ilment of the requirements
+
+‘The abstract provides a condensed summary of the dissertation, typically around
+
+300-500 words. It should include:
+0 Background: A brief explanation of the research context, including references to
+both classical Ayurveda principles and modern gaps in knowledge.
+
+Key findings should be summarized.
+on: The overall significance and implications of the research should be
+
+hensive listing of all chapters, sections, and subsections with
+numbers ensures that the document can be easily navigated by the
+
+2s, and Abbreviations
+
+numbered list ofall figures used in the dissertation,
+Acorresponding list of tables.
+
+syiations: Clearly define any abbreviations used within the
+============================================================
+PAGE 259 of 785
+============================================================
+are |
+
+236 Research Communicas
+0
+[ Aspect lL Academic Protocol al Funding Proposal
+| Detail Extremely detailed regarding the Focuses on both the Methodology
+| Level research design, methodology, and || and the impact of the study, wit;
+i | analysis plans, often focusing on the an emphasis on how the Tesearch
+| scientific or technical aspects. aligns with the goals and |
+priorities of the funding body,
+Budget Typically, the budget is not as A detailed budget is essential,
+extensively detailed, unless it's part || including direct and indirect
+of a large-scale academic project. costs, personnel, materials, travel, |
+The focus is on the methodology and administrative expenses. The |
+and ethical considerations. budget must justify the financia|
+need to complete the project,
+Timeline || A detailed timeline (often via a The timeline should include
+Gantt chart) is required to illustrate || administrative tasks, reporting
+the flow of research phases but may || milestones, and deliverables for
+
+not need to include administrative the funding agency. It often
+milestones. includes specific deadlines for
+interim reports and project
+completion.
+
+focuses more on academic rigor, the || Strong emphasis is placed on the
+scientific validity of the methods, impact of the research: its societal
+and the contribution to knowledge || relevance, applicability, potential
+in the field. for innovation, and benefits for
+stakeholders or communities.
+
+Innovation is valued but often
+‘|| secondary to demonstrating sound
+|| scientific methods and rigorous
+validation.
+
+Innovation and originality are
+often a key focus. The proposal
+must convince the funding body
+that the project is novel and
+addresses a critical gap or
+opportunity.
+
+Proposal often require a_ risk
+
+assessment related to the
+
+|| feasibility and likelihood of the
+
+project being completed
+
+‘successfully, along with pote”
+financial risks.
+
+tial
+============================================================
+PAGE 260 of 785
+============================================================
+Methodology & Biostatistics :
+
+1 a y Table: Has a dummy table been included to outline how data will be
+organized and presented?
+
+d statistical Methods: Are the statistical analyses to be used clearly defined?
+6, Timeline
+g Gantt Chart: Does the synopsis include a Gantt chart that visually outlines the
+timeline for each phase of the study?
+. 1 Expected Outcomes
+Outcome Prediction: Are the expected outcomes based on both Ayurveda theory
+and scientific evidence?
+Budget
+_ oO Budget Breakdown: Is a detailed budget included, covering all major expenses
+suchas personnel, materials, and miscellaneous costs?
+9, Ethical Considerations
+O Informed Consent: Is the process for obtaining informed consent detailed?
+ue | Confidentiality: Is there a clear plan for maintaining participant confidentiality?
+
+OG Regulatory Approvals: Is mention made of necessary ethical and regulatory
+approvals?
+10. References
+O Comprehensive List: Are all sources, including Ayurveda texts and modern
+_ scientific papers, properly cited ina standardized format?
+
+Though academic protocols and funding proposals share some common elements,
+different purposes and target different audiences. Below is a comparison of their
+
+| Academic Protocol
+] ra |
+
+To outline the detailed methodology || To request financial support for a
+and structure of a research study for || research project by presenting its
+academic review and approval, feasibility, importance, and value
+F | toa funding agency.
+
+Funding Proposal
+
+Funding agencies, grant
+committees, private foundations, or
+government bodies.
+
+i
+
+marily academic reviewers,
+ervisors, thesis committees, or
+tutional ethics boards,
+============================================================
+PAGE 261 of 785
+============================================================
+234 ok Commuinigy
+
+14. Glossary (if applicable) i
+If necessary, a glossary should be provided to explain Ayurveda terms or Conca
+
+that may not be familiar to the reader. ,
+
+Asynopsis or research protocol is a critical document that outlines the entire research Process, fy
+the conceptualization of the study to its execution. For Ayurveda researchers, the Synopsis nea
+to balance traditional Ayurveda concepts with modern scientific rigor. Below is a checklis to
+ensure all essential components are included in the protocol.
+I. Title
+
+QO Specificity and Clarity: Is the title concise and reflective of both Ayurveda ang
+
+- modern scientific aspects of the research?
+
+O Relevance: Does it clearly convey the focus of the research?
+2. Introduction
+
+O Background: Does the introduction provide a comprehensive review of the
+
+Ayurveda and modern literature relevant to the topic?
+O Rationale: Is the need for the research clearly justified?
+O Problem Statement: Has the specific gap in knowledge been identified?
+
+3. Objectives
+O Primary and Secondary Objectives: Are the objectives clearly defined, specifit,
+and measurable (SMART)?
+4. Hypotheses
+O Testable Hypotheses: Are both the null and alternative hypotheses presented
+clearly?
+5. Methodology
+O Study Design: Is the design (RCT, observational study, etc.) clearly described?
+S g: Are the sampling methods, inclusion/exclusion criteria, and samp!
+on properly defined? —
+n; Are the Ayurveda treatments or interventions (c.g. het
+in detail?
+le, is there a randomization table that shows how
+ned to treatment groups?
+outcomes clearly stated, and
+
+e siz?
+
+bal
+============================================================
+PAGE 262 of 785
+============================================================
+& Biostatisti
+oe ze
+A, Study Design
+
+6.
+Oe of Study: The overall structure of the study, such as randomized
+
+controlled trial (RCT), crossover, parallel-group, open-label, double-blind
+or observational. ,
+
+o Study Phases: Classification of the trial phase (e.g., Phase I, II, II, IV).
+
+o Randomization: Description of how participants are randomized into
+different arms of the study (e.g, 1:1 ratio, stratified randomization).
+
+o Blinding: Explanation of blinding methods (e.g., single-blind, double-blind,
+or open-label).
+
+o Control Group: Description of the control group (e.g., placebo-controlled,
+active comparator).
+
+o ‘Treatment Arms: Description of each intervention arm, including drug
+doses, administration schedules, and duration of treatment.
+
+_o Endpoints: Clear definitions of primary and secondary endpoints, including
+efficacy and safety measures.
+
+| o Duration of Study: Expected time frame for each participant's involvement,
+including screening, intervention, and follow-up periods.
+
+o Flowchart or Diagram: A visual representation of the study design,
+showing the sequence of interventions, assessments, and follow-up.
+Study Population
+e Inclusion Criteria: Specific criteria participants must meet to be eligible
+(e.g., age range, disease condition, treatment history).
+© Exclusion Criteria: Criteria that would disqualify participants from the
+study (e.g., contraindications, comorbidities, concomitant medications).
+Study Procedures
+) Screening Procedures: Description of how participants are assessed for
+eligibility.
+Randomization and Blinding Procedures: Steps involved in assigning
+participants to different arms and maintaining blinding.
+entions; Detailed description of interventions, including drugs, doses,
+dministration routes, and timing.
+nitoring Procedures: Explanation of how participants will be monitored
+ehout the study (¢.g., safety checks, adherence assessments),
+» of Assessments; A table outlining when and how each assessment
+conducted (¢.g-, baseline, during intervention, follow-up).
+
+of
+============================================================
+PAGE 263 of 785
+============================================================
+238 Research Comrmunicatioy
+
+Comprehensive Clinical Protocol Format
+| 1. Title Page
+| Protocol Title
+
+o Protocol Number
+
+o Version Number and Date
+
+o Investigators and Institutions
+
+°
+
+o Sponsor Information
+o Study Location(s)
+2. Table of Contents
+o Detailed section headings with corresponding page numbers for easy
+_ havigation.
+3. Protocol Summary
+o Overview: Brief description of the study, including objectives, study design,
+interventions, and primary outcomes.
+o Study Population: Key inclusion/exclusion criteria.
+o Study Duration: Estimated timeline for patient enrollment, intervention,
+and follow-up.
+o Key Assessments: Major assessments, including efficacy and safety
+endpoints.
+4. Introduction
+o Background: Scientific rationale and medical need for the study, including
+relevant preclinical data and previous research.
+o Rationale: Explanation of why the study is necessary, based on existing
+literature or unmet clinical needs.
+o Study Drug/Device Information: A brief summary of the investigational
+
+product (IP), including mechanism of action and previous clinical o
+preclinical findings:
+============================================================
+PAGE 264 of 785
+============================================================
+aspect
+peliverabl
+
+thodo
+pose ME
+
+logy & Biostatistics
+
+Academic Protocol
+
+237
+
+Funding Proposal
+
+thesis, journal publications, or
+presentations.
+
+es || Academic deliverables are typically |
+
+Le
+Deliverables are typically more
+
+varied and may include reports,
+presentations to the funding
+agency, publications, or
+contributions to policy
+development.
+
+—)
+
+Ethical considerations (informed
+consent, confidentiality, regulatory
+approval) are central, especially if
+human or animal subjects are
+involved.
+
+While ethical approval is also
+necessary, funding proposal place
+a greater emphasis on how the
+research adheres to funding body
+guidelines and expectations,
+
+along with ethical standards.
+
+—__—_—_—————
+
+A synopsis/protocol checklist ensures that all essential elements of the research
+
+are thoroughly planned and described, from objectives and methodology to
+
+timelines and budgets. Understanding the difference between an academic protocol and a
+
+funding proposal is crucial, as each document targets different outcomes: one aims to gain
+
+academic approval, while the other seeks financial support by demonstrating the project's
+societal impact, feasibility, and innovation.
+
+— Rrifraues afta cess Stat 2 MT SSA GR Sr UR Teqd He 2, fas we ST
+SS, HAAS FH HET, Tela sik Genter Peas efter se 2) sa ls SH AIST cH WI A Ga ST
+ale, ot eae % recat feigait at eve Her eiehiftrs ws faega ears ceaast eter 2 fas
+1 oe, secs vitor, aie feast ar faean @ avin foe soa 21 efifte A ser SR
+fae gaara hersal Hh fearon ara sik Toa St sree Se Shel
+A att organs ar apraieaa ener dian 2) ae segs & fore ariaais wa A ae
+gape axa & fore fas geet Sarifach BT a Als aie Aft wa A Stara aes B fea
+
+inical protocol is a detailed plan that outlines the rationale, objectives,
+and operational aspects of a clinical trial, It serves as the blueprint for
+study, ensuring that it is performed consistently, safely, and in compliance
+ds and regulatory requirements. The protocol addresses all critical
+y. including study design, population, interventions, assessments, data
+ant safety. This comprehensive document ensures that the clinical trial
+and regulatory goals while safeguarding participant welfare.
+============================================================
+PAGE 265 of 785
+============================================================
+Research Communica
+10p
+
+242
+
+ry of Indian theses and dissertations maintained)
+k (INFLIBNET) Centre, under the Universi.
+Grants Commission (UGC) of India. It provides a platform for researchers to deposit th
+Ph.D. theses and make them accessible to the academic community worldwide. :
+repository aims to promote open access to research output and facilitate the sharing a
+
+knowledge.
+
+Key Features of Shodhganga:
+O Open Access: Researchers and students can access Ph.D. theses and dissertation,
+
+submitted by various universities across India, promoting free exchange of academic
+knowledge.
+O Diverse Disciplines: Shodhganga hosts theses from a wide array of academig
+disciplines, including Ayurveda, science, humanities, social sciences, and more.
+O Standardized Format: Theses are submitted in a standardized digital forma,
+making it easier to access and use for academic purposes.
+
+O Promotion of Research: It provides visibility to Indian research, allowing global
+
+academic communities to engage with and cite Indian scholars’ work.
+Importance:
+
+O Centralized Database: It serves as a central repository for all Ph.D. theses in India,
+streamlining the process for researchers to find relevant dissertations.
+
+O Plagiarism Detection: It supports academic integrity by helping prevent plagiarism
+through access to previously submitted theses.
+
+O Collaboration and Innovation: By making research freely available, Shodhgang:
+encourages collaboration and innovation in various fields, including Ayurveda an
+traditional medicine.
+
+Overall, Shodhganga plays a crucial role in enhancing the accessibility and disseminatio of
+Indian academic research, supporting students, scholars, and educators across the globe.
+
+Shodhganga is a digital reposito:
+the Information and Library Networ
+Cit
+
+n: A sister repository to Shodhganga, ShodhGangotri houses reseate
+
+and synopses of Ph.D. candidates. This platform provides insight ' .
+
+arch in various fields, including Ayurveda.
+
+Tesearchers understand the scope of upcoming research and r
+or areas for further study,
+
+), maintained by Gujarat Ay"
+ry | or Ayurveda research. Gujarat Ayurv’
+
+urve
+============================================================
+PAGE 266 of 785
+============================================================
+“- nodology & Biostatistics
+
+. ae Assurance in
+9 Site Monitoring: Plan for Monitoring study sites. inchia:
+visits and review of source dbctimente,: iia Frequency of
+
+9 Audit Trails: Record-keeping Procedures that trac
+ensuring that all modifications are documented,
+-o Protocol Deviations: Proced
+
+vis ures for identifying,
+reporting deviations from the protocol,
+
+_ 45. Study Monitoring and Reporting
+
+k changes in Study data,
+
+documenting, and
+
+ption of ongoing monitoring of study sites to ensure
+compliance with the protocol and regulatory requirements,
+
+o Progress Reports: How Study progress will b
+; including sponsors, regulatory bodies, and ethics
+e Final Report: Guidelines for
+including analysis of primary ani
+16. Administrative Considerations
+Roles and Responsibilities: Detailed responsibilities of the study team,
+including investigators, site staff, and study monitors.
+o Budget and Resource Allocation: Financial planning for the study,
+including budgeting for personnel, equipment, and other resources.
+
+Timelines and Milestones: Key dates for study initiation, participant
+enrollment, intervention completion, and data analysis.
+
+© reported to stakeholders,
+committees.
+
+preparing the final clinical study report,
+d secondary outcomes.
+
+List of all literature and studies cited in the protocol, supporting the rationale
+and methodology of the trial.
+
+sity
+
+Ritormed Consent Forms: Templates for obtaining participant consent.
+_ Case Report Forms (CRFs): Templates for collecting participant data.
+Additional Documents: Any other relevant documents (¢.g., lab manuals,
+
+_ questionnaires).
+
+9Qeor
+—$
+============================================================
+PAGE 267 of 785
+============================================================
+240 Research Communica:
+1p
+
+9. Safety Assessments en:
+
+o Adverse Event (AE) Reporting: Procedures for identifying, documen
+and reporting adverse events, including serious adverse events (SAEs),
+
+o Safety Monitoring: Frequency and type of safety checks, including Physica
+exams, laboratory tests, and vital signs monitoring.
+
+o Data and Safety Monitoring Board (DSMB): Compositio, any
+responsibilities of an independent board tasked with overseeing Patticipan
+safety.
+
+10. Efficacy Assessments
+
+o Primary Efficacy Endpoints: How the main efficacy outcomes Will be
+measured (e.g., clinical scores, biomarker levels).
+
+o Secondary Efficacy Endpoints: Additional outcomes related to treatmen
+effects, such as quality of life or functional improvement.
+
+o Assessment Tools: Description of validated scales or questionnaires used ;,
+assess outcomes (e.g., pain scales, mobility assessments).
+
+11. Statistical Considerations
+
+o Sample Size Calculation: Explanation of how the sample size ws
+
+determined to ensure adequate power to detect differences between groups,
+_ 0 Statistical Analysis Plan (SAP): Detailed plan for analyzing the data,
+including models and statistical tests to be used.
+_ © Interim Analysis: If applicable, description of any planned interim analyses
+and their role in decision-making (e.g., early stopping rules).
+12. Ethical Considerations
+
+o Informed Consent: Process for obtaining informed consent from
+participants, ensuring they understand the risks, benefits, and procedures.
+
+o Ethical Approval: Documentation of approval from Institutional Revie
+Boards (IRB) or Ethics Committees.
+
+o Participant Confidentiality: Measures to ensure the privacy of participan's
+
+data and adherence to data protection regulations (e.g., HIPAA, GDPR).
+
+. Data Management
+
+» Data Collection Methods: How data will be captured (e.g., paper form
+tronic data capture systems),
+
+fandling and Security: Procedures for data storage, backup.
+
+A ity and confidentiality of the data.
+
+feps taken to ensure the accuracy ™”
+
+g audits and checks.
+
+ting
+============================================================
+PAGE 268 of 785
+============================================================
+ethodology & Biostatistics
+- 245
+
+2 . Ensuring Credibility: Detailed scientific writing provides a record of how tdleats
+___ was done and what the results were. This makes it easier to verify findings. Peer
+
+review further validates the research, ensuring it is trustworthy and credible,
+Advancing Science:
+
+Y Building on Previous Work: By publishing their findings, researchers create
+a foundation for future projects. This accumulated knowl
+Ed making scientific advances.
+
+ters
+
+edge is crucial for
+
+y Encouraging Collaboration: Clear writing helps scientists from different
+fields work together, promoting interdisciplinary research and innovation.
+
+Education: Scientific literature is a valuable resource for students and professionals.
+
+= — them learn about new discoveries and methods, fostering critical thinking
+
+__ andeffective communication skills.
+
+* Securing Funding: Grant proposals need clear and compelling scientific writing.
+Researchers must effectively communicate the importance and feasibility of their
+projects to secure funding.
+
+2 Informing Policy: Policymakers rely on scientific literature to make informed
+decisions about public health, environmental protection, and other important issues.
+
+waa” written research helps shape effective policies.
+
+ae ‘Engaging the Public: Good scientific writing can be adapted for general audiences,
+| ‘increasing public awareness and understanding of science. This builds trust in
+atif rch and its impact on society.
+
+eres Seon aes Prenat 5 wore atom & Fre safer, wh Res eA
+exer were et #1 ae xara AY cet eyes Povo @, eh ae
+read erat ox arenes orqeiore a oT ogre athe err aH stoenfea we Hwa
+a eres ees terra Fok ai nr aoc ote Ao Rarer eT ae
+
+> of scientific writing is established, it is crucial to follow proper
+OTtd aM ) es
+( farity reproducibility and credibility in research publications.
+
+atific article requires adherence to specific guidelines to ensure clarity,
+a bility. Following established guidelines not only improves the
+============================================================
+PAGE 269 of 785
+============================================================
+oe eee eee eee nena
+
+Unit Outcomes: —
+e Understand the importance of scientific writing in research and
+
+ial for sharing research, spreading knowledge, and ‘“ ach
+ential for making sure that scientific work is lear ®
+nakers make informed decisions, ¢"2*" r
+ng of the world. It allows resent st
+pid on leach other's work, leadi"?
+============================================================
+PAGE 270 of 785
+============================================================
+cai & Biostatisti:
+Methodology istics 243
+
+yniversity is renowned for its focus on Ayurveda education and research, and the ARD
+ses a extensive collection of dissertations, theses, and scholar!
+
+Wo Siete ctor pacman 'y research projects from
+pe of the Ayurveda Research Database
+the ARD specifically caters to Ayurveda research and provides access to a wide range of
+topics, including:
+
+o Ayurveda clinical studies and treatments
+
+oO Research on medicinal plants and herbal formulations
+
+O Studies on Panchakarma therapies
+O Ayurveda pharmacology and toxicology
+
+O Preventive health strategies and Rasayana (rejuvenation therapies)
+Access to Dissertations and Theses
+The database contains a vast collection of M.D. (Ayurveda) and Ph.D. dissertations,
+making it an essential resource for postgraduate researchers, scholars, and professionals in
+
+the Ayurveda field. These research papers contribute to the understanding and scientific
+validation of traditional Ayurveda practices.
+
+Importance of ARB for Ayurveda Research
+The ARD is a crucial resource because:
+O It exclusively focuses on Ayurveda, unlike other repositories that cover multiple
+disciplines, providing a more specialized platform for Ayurveda scholars.
+O It contains both historical and contemporary research, bridging classical
+Ayurveda knowledge with modem scientific methods.
+ae It offers access to a wealth of institutional knowledge from one of India's most
+dpe prestigious Ayurveda universities, contributing to global Ayurveda research.
+Additional Resources in ARD
+art from theses and dissertations, ARD also includes other scholarly works such as
+reports and publications produced by the faculty and students of Gujarat Ayurved
+
+ara at Siren fata sik aie veel or de @, al etenfeiat at seer ieast fate
+farecroareh Sears eager & fore, SS Gers ANY Hr He NET soe Vl TET Se
+Fare hash seattcar 2 vite weave atte fratfeter entre ata Bi oad fle! Serta
+fea renrca, STATE gra eanfera, Paste wT | srgae HART Sia 8 site
+Sat 3 Wl Wale SR AMT Vator efter S| ARD siaatess sae
+(st arcafte aa a srgfie aati atta 8 sitgar 2
+
+Oo

@@ -1,0 +1,486 @@
+# CHUNK 2/53 — Pages 16 to 30
+
+============================================================
+PAGE 16 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 17 of 785
+============================================================
+XVI
+
+SCAN & REGISTER NOW!
+
+[LOCK
+
+1. Free Access to Key Answers for all unit-wise self-assessment tests, helping you
+reinforce your learning effectively.
+
+2. Detailed Solutions to Numerical Problems, along with video lectures that guide
+you step by step through the concepts (available at a nominal price).
+
+3. Exclusive Video Lectures on all topics related to the subject Research
+Methodology & Biostatistics with 24*7 access, available ata 25% discount.
+
+4. 25% Discount on Article Processing Fees for any 2 articles (where you are the
+primary author) published in the International Journal of Ayurveda360 — a
+bimonthly, peer-reviewed scientific journal on Ayurveda.
+
+o ISSN (Print): 3048-7382
+o ISSN (Online): 3048-7390
+How to Register:
+1. Scan the QR Code provided.
+2. Fill out the online form, selecting the relevant fields.
+
+3. Upload the invoice from your textbook purchase (the invoice should match the
+registered scholar's details).
+
+4, Once your registration is complete, you'll receive a unique username & password
+that gives you access to all your perks on www.ayurveda360.in,
+Need Help?
+
+For any queries, feel free to contact through whatsapp message on 7353940662 or mail to
+vaidyanandeesh@gmail.com.
+============================================================
+PAGE 18 of 785
+============================================================
+List of Abbreviations Used
+
+breviation Full Form
+ADI Adverse Drug Reaction |
+a Animal Ethics Committee
+All India Institute of Ayurveda
+
+Analysis of Variance
+
+Active Pharmaceutical Ingredient
+
+Ayurveda Pharmacopoeia of India
+
+AYUSH Research Portal
+
+Animal Research: Reporting of In Vivo Experiments
+
+Ayurveda, Siddha, and Unani
+
+AryaVaidya Pharmacy
+
+AryaVaidyaSala
+
+AVT Institute for Advanced Research
+
+Ayurveda, Yoga & Naturopathy, Unani, Siddha, Sowa-Rigpa.
+
+and Homoeopathy
+
+Basic Local Alignment Search Tool
+
+Crude Birth Rate
+
+Crude Death Rate
+
+Central Council for Research in Ayurveda Sciences
+
+Central Drugs Standard Control Organization
+
+Confidence Interval
+
+Controller General of Patents, Designs & Trade Marks
+
+Central Limit Theorem
+
+Co-Investigator
+
+Consolidated Standards of Reporting Trials
+
+Clinical Trials Registry - India
+
+Digital Helpline for Ayurveda Research Articles
+
+Deoxyribonucleic Acid
+xtra-Mural Research
+
+European Medicines Agency ©
+
+2
+wy
+RA
+SSC
+============================================================
+PAGE 19 of 785
+============================================================
+all fields of
+
+nd Plato to the
+continually
+de significant
+
+aa
+
+1 1ethodology
+. It provides
+questions
+============================================================
+PAGE 20 of 785
+============================================================
+XIX
+
+PI Principal Investigator
+BPC Peripheral PharmacovigilanceCentres
+Oo Stell Items for Systematic Reviews and
+PVP Plant Variety Protection
+Qc Quality Control
+QA Quality Assurance
+RCT Randomized Controlled Trials
+RR Relative Risk
+SAS Statistical Analysis System
+SBDD Structure-Based Drug Design
+SD Standard Deviation
+SE . Standard Error
+SMR Standardized Mortality Rate
+SOP Standard Operating Procedures
+SPARK Studentship Program for Ayurveda Research Ken
+SPSS Statistical Package for the Social Sciences
+SQUIRE Standards for Quality Improvement Reporting Excellence
+STROBE ee the Reporting of Observational Studies in
+TA/DA Travel Allowance/Dearness Allowance
+TFR Total Fertility Rate
+TKDL Traditional Knowledge Digital Library
+Transparent Reporting o i i i
+TREND a es ; p g of Evaluations with Nonrandomized
+United States Patent and Trademark Office
+World Health Organization
+WIPO World Intellectual Property Organization
+4.4, areata / AEA
+| afar. anette / frre
+============================================================
+PAGE 21 of 785
+============================================================
+Environmental Protection Agency
+
+EPA
+FTIR Fourier Transform Infrared Spectroscopy
+GACP Good Agricultural and Collection Practices
+GCP Good Clinical Practices
+GCG Gas Chromatography
+GCTM Global Centre for Traditional Medicine
+GLP "4 Good Laboratory Practices
+GMP | Good Manufacturing Practices
+
+Ba
+Ho Null Hypothesis
+H, Alternative Hypothesis
+HPLC High-Performance Liquid Chromatography
+HTS High-Throughput Screening
+
+fe}
+es
+ee
+
+HInternational Council for Harmonisation of Technical
+Requirements for Pharmaceuticals for Human Use
+
+Indian Council of Medical Research
+
+ICMR
+IEC Institutional Ethics Committee
+IND Investigational New Drug
+IPR Intellectual Property Rights \
+IRB Institutional Review Board \
+ITRA Institute of Teaching and Research in Ay irveda
+LC-MS Liquid Chromatography-Mass Spectrom: . u
+MMR Maternal Mortality Ratio ’
+NLP Natural Language Processing
+NGS Next-Generation Sequencing
+Meee National Institute of Pharmaceutical Education and Research
+National Library of Medicine
+Ci res National Medicinal Plants Board
+No Observed Adverse Effect Level
+National Pharmacovigilance Centre
+Organisation for Economie Co-operation and Development
+OR Odds Ratio
+PICOT Population, Intervention, Comparator, Outcome, Time
+============================================================
+PAGE 22 of 785
+============================================================
+a
+Se
+ON ee
+
+Module 2: Probability, Probability Distributions, Sampling
+Techniques, and Sample Size Determination
+
+Probability and Probability Distributions
+
+Sampling Techniques and Sample Size Determinations
+
+361-389
+390-414
+
+Module 3: Tests of Significance and Parametric Statistical Tests
+
+Testing of Hypothesis 416-431
+
+Module 4: Non-Parametric Statistical Tests
+
+Non-Parametric Methods
+Practical Guide to Applying Statistical Tests
+
+Module 5: Disease Frequency, Demography, and Vital Statistics
+
+Measures of Disease Frequency and Demography
+Correlation and Regression Analysis
+
+Module 6: Correlation and Regression Analysis
+============================================================
+PAGE 23 of 785
+============================================================
+SECTION 1 - RESEARCH METHODOLOGY
+; is Z ‘| Page
+a __| Number
+Introduction to Research & Anusandhana 2-6
+Module 1: Research Basics
+ise Introduction to Research Process & Literature Review 8-15
+Research Problem & Hypothesis 15-19
+Research Objectives & Research Design 19-36
+| 4 _ | Classical Methods of Research 37-79
+Evidence Based Medicine 80-82
+Module 2: Ethics and Regulatory Aspects in Research
+| 1 _| Basics of Ethics and Ethics Guidelines. Binns
+Institutional Ethics Committees
+National Pharmacovigilance Program 96-100
+| 4 _ | Scope and Importance of IPR and Patents 101-110
+Module 3: Research Types - Part 1
+
+Types of Research & Designs 112-118
+Survey & Interview 118-127
+Focus Group 127-132
+Analysis of Qualitative Research Methods 132-135
+
+Module 4: Research Types - Part 2
+Bias and Ways to Eliminate Bias
+
+145-151
+
+Randomized Controlled Trials (RCTs)
+Newer Study Designs
+
+Me
+
+152-158
+
+NS |
+
+Module 5: Research Types - Part 3
+
+|
+
+160-165
+166-193
+
+194-214
+
+Development of Tools
+it Tools:Uses & Terminologies
+
+Module 6: Research Communication
+
+215-223
+
+Dissertation Content and Structure
+Scientific Writing
+
+Publication Guidelines ,
+2
+
+Research Protocol Writing
+225-243
+
+Systematic Review & Meta-analysis 244-265
+
+Sool ha eae IZ a
+274-287
+Publication Ethics 288-290
+
+66-273
+8
+============================================================
+PAGE 24 of 785
+============================================================
+XxXI
+_e Quantitative Methods: These methods involve the collection of numerical data and
+the use of statistical analyses to identify patterns and test hypotheses. Common
+‘ techniques include surveys, experiments, and longitudinal studies.
+¢ Mixed Methods: Beyond the above two methods, a hybrid approach is often utilized
+in complex research settin;
+
+Embarking on a research journey requires curiosity, dedication, and a
+structured approach. The research process generally involves the following steps:
+e Identifying a Problem: Defining an area of interest or a specific issue that requires
+investigation.
+e Reviewing the Literature: Surveying existing research to understand prior findings
+and to identify gaps or unexplored areas.
+e Formulating Hypotheses: Proposing potential explanations or predictions that can be
+tested.
+e Designing the Study: Planning how to collect and analyze data in a systematic and
+ethical manner.
+° Collecting Data: Gathering information through various methods such as
+experiments, surveys, or observations.
+e Analyzing Data: Interpreting the data to draw meaningful conclusions and insights.
+e Reporting Findings: Presenting the results in a clear, concise, and transparent
+manner, often leading to further questions and research.
+sie at wiser fare, AIT, aie ep qorateaa sibairr ahi ArT Hee 2 Fae Baa Gat Me IA
+ay faery teers A et, fe ek eater Ht ae wc te AY feet ae a @ ake Sa
+aftercuard sarg src @1 a Te, saafera ait afte 6a 8 Sa wahia fen ara 21 sia H, Set sr
+area faxerset ait fread Fare sd @, fre He aie adie 6a 8 vega ear aren @, rae art ee
+
+% few au wart ai aurea sera etc 2
+
+This textbook on Research Methodology and Biostatistics is designed to equip
+students, academicians, and professionals with the necessary knowledge and skills to
+conduct effective research. It provides a comprehensive overview of the principles and
+practices that underlie scientific inquiry, blending theoretical insights with practical
+
+applications. As we enter into the definitions and concepts of research, it is essential to
+appreciate the profound impact that research methodology has on our understanding of the
+world. This foundation will not only support your academic endeavors but also empower
+you to contribute meaningfully to your chosen field.
+
+Let us embark on this thought provoking journey, where the pursuit of knowledge
+and the rigor of research methodology intersect, revealing new horizons of understanding
+and discovery. nee i ; ;
+
+es are gers ate aha ae aeeaAeARee % fergie isa @, St ST renal sit Bsract w
+aaifis aqaan A ateeansit #1 aa aitcaadt arekes arena ea & fore BETA HUA
+============================================================
+PAGE 25 of 785
+============================================================
+The term ‘research’ refers to the systematic pursuit of knowledge. It can be
+defined as the scientific and systematic pursuit of information related to a particular topic.
+The primary purpose of research is to discover answers to questions through the application
+of scientific methods. It helps us verify existing knowledge and challenges us to question
+phenomena that are not easily understood based on current data.Research is generally
+classified into two broad types: basic research, which seeks to expand existing knowledge
+without a particular application in mind, and applied research, which is aimed at solving
+
+specific practical problems.
+
+The terminology "Research" has been defined by various authors in multiple ways.
+While similarities exist, there is no single, comprehensive definition that fully encompasses
+the scope of research. Below are several notable definitions:
+
+* Earl Robert Babbie: “Research is a systematic inquiry to describe,
+explain, predict, and control the observed phenomena. It involves inductive and deductive
+methods.”
+
++ Rocco: “Research is a careful investigation or inquiry, especially through the search
+
+for new facts in any branch of knowledge.”
+
++ Redman and Mory: “Research is a movement, a movement from the known to the
+
+unknown.”
+
+¢ Creaswell: “Research is a systematic investigation to establish facts.”
+============================================================
+PAGE 26 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 27 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 28 of 785
+============================================================
+Research Methodology & Biostatistics 5
+ER ae | sig
+
+Ayurveda, a traditional system of medicine originating in India over thousands of
+years ago, has been an integral part of holistic health care. Focusing on balancing the body
+(shareera) and mind (manas), Ayurveda offers a unique approach to health and wellness.
+While Ayurveda has a rich literary and clinical history, rigorous scientific research is
+essential to further validate its principles, expand its therapeutic applications, and integrate
+its wisdom with contemporary medical practices. By undertaking systematic research,
+Ayurveda can contribute to global healthcare solutions, including antibiotic resistance and
+chronic disease management
+
+One of the primary reasons for conducting research in Ayurveda is to scientifically
+validate its principles and practices. Traditional Ayurveda texts, like the Samhita, contain a
+wealth of knowledge about the human body, diseases, and treatments. Systematic research
+can test the efficacy of Ayurveda treatments using contemporary methods, such as:
+
+e Randomized controlled trials
+
+e Observational studies
+
+© Meta-analyses
+
+Validating Ayurveda therapies will support their credibility and facilitate their
+
+acceptance in the global medical community. For instance, recent studies have demonstrated
+the efficacy of turmeric (Curcuma longa) in reducing inflammation, while Ashwagandha
+(Withania somnifera) has been shown to improve cognitive function. Such findings bridge
+the gap between ancient practices and contemporary medicine.
+
+Research can also help expand the therapeutic applications of Ayurveda. Many
+Ayurveda herbs and formulations show promise in treating various conditions, from chronic
+diseases to acute infections and inflammatory disorders. Comprehensive studies can help
+uncover new uses for traditional remedies, optimize dosages, and identify active
+
+compounds. This can enhance the therapeutic options available to healthcare providers and
+offer patients more effective treatments.
+
+The integration of Ayurveda with contemporary medicine necessitates research.
+Current healthcare increasingly moves towards personalized medicine, and Ayurveda's
+emphasis on individualized treatment plans aligns well with this trend. Research can help
+
+identify ways to integrate Ayurveda principles with contemporary medical practices,
+creating a more holistic approach to healthcare.
+============================================================
+PAGE 29 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 30 of 785
+============================================================
+Research Methodology & Biostatistics 3
+* Clifford Woody: “Research comprises defining and redefining problems,
+formulating hypotheses or suggested solutions, collecting, organizing, and
+evaluating data, making deductions, and reaching conclusions to determine whether
+
+they fit the formulated hypothesis.”
+
+* Martyn Shuttle worth: “In the broadest sense of the word, the definition of research
+includes any gathering of data, information, and facts for the advancement of
+knowledge.”
+
+Thus, it can be said as,
+
+"Research is a meticulous and systematic process of inquiry aimed at uncovering new
+facts, explaining phenomena, and advancing knowledge."
+
+Me Ue Siete Gevaert sit faftrad wiser e, racer Fea Sees Te deal Hr Sra, TeaTSAT
+ST Sfsearstt Sl Ted ATCT, STATA Pend Pepreral Sth Sd hl fae HET eV |
+
+While the English term 'research' has been defined in various ways, in the context of
+
+Ayurveda and traditional Indian knowledge systems, a similar concept is captured by the
+Sanskrit term 'Anusandhana.'
+
+BAA - Bree - SAA:
++ Saat (Prefix): 34, 44
+¥ 34: TAT (which means "according to" or "following")
+¥ 4: aR (which means "properly" )
+¢ 4d (Root): a (which means "to place" or "to establish")
+© ser (Suffix): a
+© ageesteq (Neuter word) : S4a-U is a neuter gender word in Sanskrit.
+Definition (af=rst)
+Recent author Acarya P.V. Sharma has defined aqdun (anusandhana) in his book
+“Ayurvediya Anusandhana Paddhati” (sraddta sade tala) as follows:
+HAH ROTATACS FATT TOTS: |
+adler Tara MATH STH FETA
+"The thorough examination of the cause-and-effect relationship (#ReRUTa)
+
+among substances (4), properties (71), and actions (#4), ultimately reaching a well-
+founded conclusion, is termed as Aqa-aM (anusandhana)."

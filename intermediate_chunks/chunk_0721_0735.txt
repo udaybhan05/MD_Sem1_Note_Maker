@@ -1,0 +1,473 @@
+# CHUNK 49/53 — Pages 721 to 735
+
+============================================================
+PAGE 721 of 785
+============================================================
+Research Methodology & Biostatistics 697
+
+3. Econometrics:
+
+Stata is widely used in health economics for cost-effectiveness analyses and modeling
+health expenditures. Medical researchers often use Stata to assess the economic
+impact of treatments or health interventions.
+
+4. Publication-Quality Graphics:
+
+Stata offers graphing capabilities that allow users to create complex visualizations such
+as scatter plots, histograms, and survival curves. These graphs can be easily
+customized to meet publication standards.
+
+Applications in Medical Research
+
+- Clinical Epidemiology: Stata is widely used in analyzing clinical trial data,
+particularly for time-to-event (survival) analysis and longitudinal data analysis.
+
+- Health Economics: Researchers use Stata to perform cost-effectiveness analysis of
+new treatments or healthcare interventions.
+
+- Public Health Research: Stata is frequently used in public health studies to assess
+the impact of social determinants of health, disease burden, and intervention
+efficac
+
+rview
+
+SAS (Statistical Analysis System) is a comprehensive software suite used for advanced
+analytics, business intelligence, data management, and predictive analytics. While
+traditionally used in corporate environments, it is also widely adopted in medical research
+for its effective datamanagement and analytical capabilities.
+
+Key Features
+
+1. Large-Scale Data Handling:
+SAS is particularly useful for managing and analyzing large, complex datasets. It can
+process millions of rows of data efficiently, making it suitable for big data
+
+applications in healthcare, such as analyzing patient records across multiple
+hospitals.
+
+2. Advanced Analytics:
+
+SAS offers advanced statistical techniques, including multivariate analysis, survival
+analysis, and generalized linear models. These tools are essential for analyzing
+clinical trial data and observational studies.
+============================================================
+PAGE 722 of 785
+============================================================
+: Adv, :
+Features aneements in the field of research in AYUSH and Safety Aspects
+Data Handling:
+can manage and manipul
+3 q ate
+analytics in genomics, fae “8 complex datasets, making it ideal for big data
+2. Statistical Modeling: Tmatics, and population health studies.
+
+nowned for its statisti :
+
+Mi trie-teries so modeling Capabilities. It allows for linear and non-linear
+
+tool for alized Blysis, classification, and clustering, making it an excellent
+
+or personalized medicine and epidemiology research.
+
+Customizable Data Visualization:
+
+on “a ly useful in visualizing trends in clinical data, such as patient responses
+iments Over time.
+
+in Medical Research
+
+¢ Studies: R is frequently used in bioinformatics to analyze gene expression
+
+d conduct genome-wide association studies (GWAS).
+
+Modeling: Researchers use R to build predictive models that forecast
+
+Outcomes, such as the likelihood of disease progression or response to
+
+ical Research: R is capable of handling the large datasets often used in
+to track disease trends and assess the impact of health interventions.
+
+ed statistical software package popular among economists,
+niologists. It offers both a graphical user interface and command-
+atile for users with varying levels of statistical expertise.
+
+g linear and logistic regression,
+ys to handle complex models
+makes it an and clinical epidemiology.
+2. Data Managem per
+Stata's data manageme ‘panel data, create complex
+variables, and m we particularly useful for
+longitudinal studie pes
+============================================================
+PAGE 723 of 785
+============================================================
+Short-term exposure assessment, typically occurring
+after a single or multiple doses within 24 hours, used
+to evaluate adverse effects.
+
+‘nce between groups or variables, tested
+ist the null hypothesis.
+
+© gained through reasoning and logical
+used when direct observation (Pratyaksa)
+============================================================
+PAGE 724 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 725 of 785
+============================================================
+699
+2 TAPhPad Prism, g
+wa WHE aiferala asa Aa SPSS, Grap |
+aiagaen a faatvansit kt oa Ap
+TAT 81 AE Ta 3 Rea : peas
+eecat SPSS 34 Hest Setha sik
+
+Sea fa
+farati wees atgdar Bae
+============================================================
+PAGE 726 of 785
+============================================================
+Quick Revision
+
+Ethical Feasibility
+
+Definition
+
+The assessment of whether a research problem or
+method can be pursued without causing undue harm
+or violating ethical standards.
+
+A type of IPR that protects products with specific
+Geographical Indication (GI) geographic origins that possess qualities or
+
+reputations unique to that location, such as specific |
+herbs used in Ayurveda.
+
+The study of the entire genome of an organism, |
+including all its genes, used to understand genetic ||
+variations, functions, and their influence on health |
+and disease. ||
+
+Genomics
+
+In drug research, a hit refers toa compound identified |
+in primary screening that shows activity against a ||
+biological target, serving as a starting point for ||
+further optimization.
+
+A statistical method used to determine whether |
+there is enough evidence to reject a null hypothesis |
+|| in favor of an alternative hypothesis.
+
+The number of new cases of a disease or condition
+occurring within a specific time period in a
+population.
+
+Incidence Wale | The rate at which new cases of a disease occur in a |
+population during a specified time period. ||
+The variable that researchers manipulate or control |
+Independent Varia ; ; 2 :
+to observe its effect on the dependent variable.
+
+The effect of two or more variables acting together in
+a statistical model, where the combined effect differs
+from the sum of their individual effects.
+
+Interaction Effect
+
+Legal protections granted to individuals or
+organizations for their intellectual creations, such as
+inventions, trademarks, and copyrights, ensuring
+exclusive rights to use and benefit from these
+creations,
+
+Intellectual Property Rights
+(IPR)
+============================================================
+PAGE 727 of 785
+============================================================
+Research Methodology & Biostatistics
+
+10:
+
+The total number of deaths in a population per 1 ‘
+individuals in a specific time period. 000
+
+A study where participants receive myyi
+treatments in sequence, allowing each participant i
+serve as their own control. u
+
+| A study design that observes a population a 3
+_|| specific point in time to examine the prevalence ofa
+|| condition or characteristic.
+
+The ratio of the non-working (dependent) population
+to the working-age population, used to understand
+e economic burden on the workforce.
+
+of research aimed at describing
+teristics, behaviors, or conditions of a specific
+ation or phenomenon without attempting to
+
+ait,
+
+ed to collect data about opinions,
+acteristics of a population through
+onnaires, often used in social
+
+ay
+
+new therapeutic agen!s
+ts, minerals, or synthete
+oratory and clinical trials
+============================================================
+PAGE 728 of 785
+============================================================
+| Definition
+
+Quick Revision
+
+Operators (AND, OR, NOT) used in database
+searches to refine and filter search results by
+specifying relationships between keywords.
+
+A retrospective study comparing individuals with a
+particular condition or disease (cases) to those
+without the condition (controls) to identify risk
+factors.
+
+A statistical principle stating that the distribution of
+sample means approaches a normal distribution as
+|the sample size increases, regardless of the
+population's distribution.
+
+A statistical test used to determine if there is a
+‘\|significant association between categorical
+
+|Long-term exposure assessment conducted over
+nths or years to determine cumulative toxicity or
+
+gs, or medical devices on human subjects,
+owing strict protocols and ethical guidelines.
+
+lation parameter is expected to
+confidence, typically 95%.
+
+t influences both the
+variables, potentially
+
+ms
+
+’
+============================================================
+PAGE 729 of 785
+============================================================
+A parametric test that measures the strength and
+direction of the linear relationship between two
+
+continuous variables.
+
+A medical approach that tailors treatments to
+individual patients based on their genetic
+environmental, and lifestyle factors to optimize
+therapeutic outcomes.
+
+Standards set for the purity, potency, and quality of
+
+_ || drugs, especially in traditional medicine systems like
+
+Ayurveda, ensuring the consistency and safety of
+edicinal products.
+
+[he science and activities related to detecting,
+sessing, and preventing adverse drug reactions to
+e the safe and effective use of medicines,
+
+property that grants rights to
+at varieties, allowing them to
+plants for commercial
+============================================================
+PAGE 730 of 785
+============================================================
+= Quick Revision
+
+A structured system established to monitor aa |
+report ADRs specifically for Ayurveda, Siddha, and
+Unani (ASU) drugs, ensuring their safe use.
+
+al
+
+A concept emphasizing the interconnectedness of
+organ systems regulated by neural, endocrine, and
+metabolic networks, crucial for understanding how
+drugs affect the entire body.
+
+-_|IA seale used to label variables without any
+|| quantitative value or order. Examples include blood
+types or gender categories.
+
+Statistical tests that do not assume a specific
+‘|| dist ribution for the data, making them suitable for
+jnal data or non-normally distributed datasets.
+nples include the Mann-Whitney U test and the
+-Wallis test.
+
+mmetrical, bell-shaped distribution where the
+median, ‘and mode coincide, commonly used
+stics to model real-world data.
+
+sumption that there is no effect or no
+en groups or variables, used as a
+1ypothesis testing.
+siation between exposure and an
+ermine how much more likely
+an exposed group compared
+
+in a specific order but
+============================================================
+PAGE 731 of 785
+============================================================
+Research Methodology & Biostatistics 705
+
+A measure of statistical dispersion, representing the |
+range between the 25th and 75th percentiles, used to
+describe variability.
+
+The process of chemically modifying identified hits
+to improve properties like potency, selectivity, and
+stability to develop them into viable drug candidates.
+
+em |
+Research focused on the critical analysis, |
+interpretation, and comparison of ancient texts,
+aiming to preserve traditional knowledge and correct
+discrepancies.
+
+|| Studies that involve repeated observations of the |
+same subjects over a period of time, used to track
+changes and developments.
+
+The number of maternal deaths per 100,000 live
+_|| births, used to assess maternal health and the
+| effectiveness of maternal care.
+
+lie a a dataset when it is arranged in
+ending order, dividing the data into
+
+e that combines the results of
+) derive more robust
+============================================================
+PAGE 732 of 785
+============================================================
+Quick Revision
+
+Definition
+Programs such as SPSS, R, and Stata used for
+statistical analysis and data visualization in research.
+
+Toxicity assessment conducted after repeated
+exposure over a short period, generally up to 28 days.
+
+A branch of statistics that deals with the analysis “]
+
+time-to-event data, commonly used in clinical trials
+to evaluate patient outcomes.
+
+A holistic approach to understanding the complex
+interactions within biological systems, focusing on
+entire networks of genes, proteins, and metabolic
+[pathways rather than individual targets.
+
+Pispecitic molecule, often a protein, within the body
+is associated with a disease or physiological
+which drugs aim to interact with for
+
+ermine whether they are statistically
+ch other.
+
+eda, created to prevent
+the rightful recognition of
+ns.
+============================================================
+PAGE 733 of 785
+============================================================
+Research Methodology & Biostatistics 709
+
+——__}
+
+Software systems designed to streamline and support
+the management of research activities, from grant
+proposal development to data management and
+publication. 4
+
+The number of observations or individuals included |
+in a sample, influencing the precision and accuracy
+of statistical estimates.
+
+The process of selecting a subset of individuals from
+a population to estimate characteristics of the whole
+| population.
+
+Mistakes made during manual transcription of
+_ || ancient texts, leading to variations and inaccuracies in
+'|| different versions of manuscripts.
+
+|| The ability of a diagnostic test to correctly identify
+dividuals with a disease (true positives).
+
+easure of the asymmetry of the probability
+bution of a real-valued random variable,
+hether data points tend to cluster more
+============================================================
+PAGE 734 of 785
+============================================================
+Quick Revision
+
+Definition
+
+The total number of cases of a disease present in a
+population at a given time, including both new and
+pre-existing cases.
+
+= 5
+
+A measure of the likelihood of a particular event
+occurring, expressed as a value between 0
+(impossible) and 1 (certain).
+
+The process of assigning study participants to
+different groups (e.g., treatment vs. control) purely
+by chance, reducing bias in experimental studies.
+
+; =a
+difference between the highest and lowest values
+dataset, providing a basic measure of variability.
+
+highest level of measurement that includes a true
+) point, allowing for meaningful comparisons of
+
+Examples include weight and height.
+
+in a regression model that quantify the
+p between independent and dependent
+Proving the expected change in the
+_ variable for each unit change in an
+
+ic pursuit of knowledge
+i cg verifying
+
+ring phenomena
+
+‘"
+============================================================
+PAGE 735 of 785
+============================================================
+1. Based on purpose or goal of the study
+
+IL. Based on Nature of Data
+
+Quantitative
+
+Im. Based on Manipulation of Variables

@@ -1,0 +1,693 @@
+# CHUNK 43/53 — Pages 631 to 645
+
+============================================================
+PAGE 631 of 785
+============================================================
+Instruments for
+actical Sessions
+
+Pharmaceutical Chemistry
+In pharmaceutical chemistry, various analytical instruments are employed to ensure
+
+that Active Pharmaceutical Ingredients (APIs) meet the required standards of purity
+potency, and quality. These instruments are crucial for both research and quality control in
+
+drug manufacturing.
+Common Lab Instruments for API Analysis
+============================================================
+PAGE 632 of 785
+============================================================
+S| ea |
+============================================================
+PAGE 633 of 785
+============================================================
+‘Research Methodology & Biostatistics 611
+
+enous (IV): Direct delivery into the bloodstream. Used for immediate
+
+effect (e.g., hydration, emergency medicine). The drug is administered via ay
+injection or infusion.
+
+atramuscular (IM): Injection into muscle tissue, allowing for gradua}
+
+; tion into the bloodstream. Used for vaccines, antibiotics, and long.
+
+therapy.
+
+s (SC): Injection beneath the skin (¢.g., insulin injections)
+
+e provides slow and sustained drug absorption. j
+
+Bypasses the digestive system, rapid onset of action (IV)
+
+ion (IM and SC). i
+
+es professional administration, invasive, risk of
+============================================================
+PAGE 634 of 785
+============================================================
+Advancements in the field of research in AYUSH and Safety Aspects
+
+ez .
+Paper Thin-L Col G High-
+“Layer Oloumn as
+ers Chromatog Chromatogra Chromatogra ede
+a raphy phy phy (GC)
+
+Chromatogra
+action) |
+a Complex non-
+S
+
+Small polar ral non- Larger Volatile volatile a
+compounds __ |] Volatile organic molecules organic compounds |
+compounds (proteins) compounds (drugs, |
+polymers)
+Visual (color UV light, Visual or UV/Vis, RID, ||
+bands) Staining Spectroscopy HD, MS MS
+Organic | FE,
+
+Compound Environmental
+purification testing, food
+
+analysis
+
+Compound
+analysis
+
+Pharmaceutical
+bioanalysis
+
+ee |
+
+Common Practical Considerations:
+
++ Solvent Choice: Select a solvent based on the Polarity and chemical nature of the
+mixtire to achieve optimal separation,
+
++ Temperature: Affects the Tate of movement and Tesolution of separated
+components.
+
+* FlowRate: Adjust flow rate to
+
+improve the efficiency of the separation.
+* Sample Size: Ensure appropri
+
+ate sample size to avoid overloading the system.
+
+Pharmacognosy is the study of medicinal plants and natural Products, focusing on
+their identification, prepara'
+
+tion, and properties. In the context of Ayurveda and
+experimental Tesearch, pharmacognosy bridges traditional knowledge with modern
+
+Scientific techniques, emphasizing the application of plant-based medicines.
+
+Oral Administration: ae
+° Definition: Drugs are taken via the mouth and absorbed primarily through
+the gastrointestinal tract.
+Forms: Tablets, capsules, liquids (syrups, decoctions), and powders
+(churna). In Ayurveda, oral administration is the primary route for
+formulations like Kwatha, Guggulu, and Asava-Arishta, ae
+Advantages: Non-invasive, easy to administer, suitable forself-medication,
+Be ctaces: May cause irritation to the gastrointestinal tract, slower
+absorption, first-pass metabolism in the liver, Palatability.
+============================================================
+PAGE 635 of 785
+============================================================
+Research Methodology & Biostatistics
+
+“y
+
+Cae 609
+Chromatography: Practical Application and Types
+. |
+Stationary || Mobile Detection || aint
+had Phase Phase panne Dye Method | Application
+Paper fealtilone Water, |] Small polar hago | Simple qualitative
+2 : 1] analys
+Chromatography fibers) ethanol compounds (ator) | (Pigments, inks
+Thin =
+Thin-Layer Solvent Small non- ‘ | Orga
+dsorbent ‘ UV light, || ganic
+Chromatography . ae (ethanol, volatile art : compound
+(TLC) a aa acetone) || compounds iodine vapors | ately
+ib ————=
+ee un Shee erttinds Spectroscopy || Compound
+Chromatography SAbathent solvent (proteins) Purification
+Flame | ——
+G Tain Ionization
+=~ olatile Detect Environmental
+inert etector ntal
+Chromatography (heliven) compounds (FID), Mass testing, food |
+(GQ) nikecreng (oils) Spectrometry chemistry |
+I (MS)
+Performance pasted | agua Non-volatile
+Liqui under organic UV/Vis, RID, || Pharmaceutical
+quid adsorbent ;
+Chromatography column high compounds MS analysis
+PLC) | i
+Gu eee Charged Tonic |} Ions and polar || Conductivity | Protein/nucleotide
+romatography resin solution molecules detectors separation
+5 Ligand- : ;
+Affinity coated Buffer || Biomolecules UV/Vis Enzyme, protein,
+Chromatography solid solution || (antibodies) detection antibody
+matrix purification
+
+Paper
+Chromatogra
+phy
+
+Coloumn
+Chromatogra
+
+phy
+
+Thin-Layer
+Chromatog
+raphy
+
+(TLC) ~
+
+Thin layer Solid
+(silica gel) adsorbent in a
+column
+
+Solvent (flows
+down column)
+
+(liquid or
+
+ol Performance
+Liquid
+
+on Me Chromatogr
+
+phy (HPLC)
+
+Coated column
+
+adsorbent)
+
+Inert gas (e.g.,
+helium)
+
+High-
+
+Packed column
+(solid adsorbent
+
+particles
+
+solid
+============================================================
+PAGE 636 of 785
+============================================================
+Ad :
+4 vancements in the field of research in AYUSH and Safety Aspects
+ciple: be.
+prin” «automated clinical analyz, : ‘
+ef operations. The eRricies ea 4 combination of manual and machine-
+jst ‘ aN active role j ari ading samples,
+ei 8 reagents, and entering data, while the sing’ i fe fa Gitta aR ea ey bhi tach
+oi pation and measurement. performs certain analytical steps s
+#", Manual Sample Loadin
+into the analyzer.
+t Handling: me
+2. Reagen ng: Reagents may need to be manually added by the technician
+before the analysis begins.
+
+3 Machine-Assisted Analysis: Once the Sample and reagents are in place, the analyzer
+automatically performs tasks like Mixing, incubation, and measurement.
+
+4, Measurement: The analyzer uses techniques such as photometry (light absorption)
+or electrochemical methods to measure the concentration of the analytes.
+
+5. Manual Data Entry: The technician often inputs or verifies the results manually,
+increasing the need for attention to detail.
+
+Advantages:
++ Cost-Effective: Semi-
+automated systems.
+
+8: The technician manually prepares and loads the sample
+
+automated systems are generally more affordable than fully
+
+Flexibility: Suitable for smaller laboratories and lower testing volumes, offering
+more flexibility in running a variety of tests,
++ Simple Maintenance: Easier to maintain and calibrate duc to their
+Disadvantages:
+* Increased Human Intervention: Requires more operator involvement, which can
+lead to a higher risk of human error.
+Lower Throughput: Limited efficiency in processing large sample volumes.
+Training Requirements: Requires more extensive operator training to handle
+manual steps.
+Example: Basic chemistry analyzers for measuring common markers like glucose, urea, and
+Teatinine.
+Tully Automated Clinical Analyzers
+of Action: :
+Fully automated clinical analyzers handle every step of the analysis process without
+intervention. These machines are equipped to manage large volumes of samples by
+atically loading, preparing, processing, and analyzing them, all while providing real-
+sults,
+1 i Sample Loading: aes are loaded into racks or carousels, and the
+; elects them for processing.
+Re ihng Reagents are stored within the analyzer, which dispenses
+
+ounts for each test automatically.
+
+simpler design.
+============================================================
+PAGE 637 of 785
+============================================================
+Research Methodology & Biostatistics 61
+. " 3
++ Appearance: Color, shape, and size of herbal materials.
+
+¢ Smell: Characteristic odors that can indicate the identity and
+of the herb.
+
+¢ Rasa: Taste
+
+¢ Texture: Evaluation of the surface and structure of drugs for
+control (e.g., roughness, smoothness).
+
+quality
+
+quality
+
++ APITesting:
+0 Definition: Testing the active pharmaceutical ingredient (API) in a drug to
+ensure it meets predefined standards.
+o Methods:
+* Physical Tests: Melting point, solubility, and crystal structure
+analysis.
+* Chemical Tests: pH, identification tests (e.g., color reactions,
+titration). f
+* Biological Tests: Efficacy studies using bioassays or animal models,
+
+Anesth ia
+
+designed to automa
+and hematological tests. These machines meas
+|, enzymes, and electrolytes in body fluids like bl
+to streamline the processes of samp!
+
+ieicey 2
+t
+sien?
+============================================================
+PAGE 638 of 785
+============================================================
+Advancements in the field of research in AYUSH and Safety Aspects
+
+* Agents such as ketamine, xylazine, or pentobarbital are injected,
+typically intramuscularly or intravenously.
+* Advantages: Effective for longer procedures, easy to administer.
+
+- Disadvantages: Fixed dosage, slower recovery, risk of overdose.
++ Euthanasia:
+
+o Chemical Euthanasia:
+
+S placed in a euthanasia chamber where CO2 is
+» Or the animal is injected with an overdose of an
+
+Ethical Guidelines: Humane methods must be followed, with minimal
+suffering to the animal. Approved by institutional animal committees
+
+Research
+
++ Rodents (Rats, Mice, Guinea Pigs):
+o Applications: Widely used for toxicology, pharmacology, genetics, and
+
+cancer research. Mice are commonly used in immunological and
+
+neurological Studies, while rats are favored for metabolic and cardiovascular
+research.
+
+Advantages: Short life cycles, easy to handle and breed, cost-effective.
+
+Care Requirements: Temperature control, Proper feeding, and regular
+health monitoring.
+
+* Rabbits:
+o Applications: Commonly used for vaccine development, antibody
+production, and ophthalmological studies.
+0 Advantages: Larger size allows for more complex surgical interventions.
+0 Care Requirements: Adequate space for movement, appropriate bedding,
+and diet.
+* Primates: BS, -
+o Applications: Used in advanced neurological and psychological researc
+; iological similarity to humans.
+due to their physiological similarity t
+0 Ethical Constdenitnt High ethical scrutiny, used only when necessary
+
+for specific human-related research.
+
+eect oerateston: evaluation of drugs based on appearance, smell, taste,
+° De on:
+
+and texture. a
+° Applications in Ayurveda:
+============================================================
+PAGE 639 of 785
+============================================================
+a
+
+Research Methodology & Biostatistics a
+Nephelometry is an analytical technique used to measure the amount of Ij
+
+scattered by particles suspended in a liquid. It is primarily employed for the quantificatig
+proteins and other macromolecules in biological fluids, especially in clinical biochem; ig
+laboratories. This technique is particularly useful for detecting antigen-antibody complexe,
+formed during immune reactions.
+
+Nof
+
+Principle:
+- Innephelometry, a beam of light (commonly from a laser or LED) is passed through a
+liquid sample.
+
+- If the sample contains particles (such as antigen-antibody complexes), these
+particles scatter the incoming light.
++ The intensity of the scattered light is measured at a specific angle (usually 90°)
+relative to the incident light beam.
++ The amount of scattered light is proportional to the concentration of particles presen
+inthe sample.
+Steps Involved in Nephelometry
+1. Sample Preparation:
+o Thesample (typically blood, serum, or urine) is mixed with specific reagents
+that form antigen-antibody complexes.
+2. LightSource:
+o Abeam oflightis passed through the prepared sample.
+3. Light Scattering:
+o Particles within the sample scatter the light as it passes through.
+4. Detection:
+o A photodetector placed at a 90° angle relative to the incoming light detects
+the scattered light.
+5. Analysis:
+o The intensity of the scattered light is measured and compared to a calibration
+curve, allowing the concentration of the analyte to be quantified.
+Applications of Nephelometry
+1. Protein Quantification:
+o Immunoglobulins (IgG, IgA, IgM): Used for assessing immune function.
+o .C-Reactive Protein (CRP): A marker for inflammation.
+o Complement Components (C3, C4): Part of the immune response.
+2. Autoimmune Diseases; _
+o Detects antibodies in diseases such as rheumatoid arthritis, systemic _—
+erythematosus (SLE), and other immune-related disorders.
+3. Kidney Function Tests:
+o Cystatin C: An alternative marker to creatinine for estimating glomerulat
+filtration rate (GFR).
+============================================================
+PAGE 640 of 785
+============================================================
+F a Advancements in the field of research in AYUSH and Safety Aspects
+Tests Performed by Clinical Analyzers coal
+een plectrolyte Testing: a ites ase of sodium, potassium, and chloride in body
+fluids.
++ Blood Glucose Testing: Monitors glucose levels for diabetes management.
+- Lipid Profile: Includes cholesterol, HDL, LDL, and triglycerides, helping assess
+cardiovascular risk,
+
++ Liver Function Tests: Measures liver enzymes such as ALT, AST, and bilirubin to
+assess liver health.
+
++ Kidney Function Tests: Evaluates kidney performance by measuring creatinine,
+urea, and estimated glomerular filtration rate (eGFR),
+Key Technologies in Fully Automated Analyzers
+1. Photometry: Measures the light absorption of a sample to quantify analyte
+concentration. Commonly used for glucose, protein, and enzyme tests.
+2. Electrochemistry: Uses electrodes to detect ion concentrations in electrolytes like
+sodium and potassium.
+pecific antigens or antibodies using labeled antibodies.
+ent assays (ELISA) are a common example, widely
+
+4. Turbidimetry and Nephelometry: Measures the scattering of light by particles in
+suspension, often used for protein assays or inflammation markers like CRP.
+
+Automated clinical analyzers Significantly enhance the efficiency, accuracy, and speed
+
+of laboratory tests, making them indispensable in modern medical laboratories. These
+
+systems reduce human error, standardize procedures, and allow high-throughput analysis,
+
+resulting in faster diagnosis and better patient care. Whether semi-automated or fully
+
+clinical testing,
+============================================================
+PAGE 641 of 785
+============================================================
+Research Methodology & Biostatistics
+
+2. Sample Processing: The machine performs all steps, including mixing, —
+and initiating the reaction autonomously. -
+3. Measurement and Analysis: The analyzer uses advanced detection techniques lik
+photometry, electrochemistry, turbidimetry, or immunoassays to quantify FE
+concentrations.
+4. Result Calculation: The system automatically calculates and displays results on
+screen or transmits them to a connected lab information system (LIS).
+5. High Throughput: Fully automated systems can run hundreds or even thousands of
+tests per hour with minimal human involvement, ensuring rapid turnaround times.
+Advantages:
++ Efficiency: High sample throughput makes these machines ideal for large labs or
+hospitals with high testing demands.
++ Accuracy and Precision: By automating nearly every step, these analyzers
+minimize human error and ensure consistent, accurate results.
+- Time-Saving: Reduces the workload for lab technicians, allowing them to focus on
+other critical tasks.
+Disadvantages:
+
+Higher Cost: Fully automated systems are significantly more expensive than semi-
+automated analyzers.
+
+Maintenance: These machines require regular calibration, maintenance, and, often,
+specialized technical support.
+
+Specialized Training: Operators must be trained to troubleshoot and maintain these
+complex systems.
+
+Example: Fully automated analyzers used in large hospitals for routine testing, including
+blood tests, liver function tests, and lipid profiles.
+Steps in the Automated Process
+
+ee
+
+Sample Identification: Samples are tagged with barcodes or RFID tags for
+automatic tracking within the analyzer.
+
+Sample Preparation: The analyzer can dilute or prepare the sample as needed,
+including splitting it into multiple aliquots for different tests. !
+Reagent Dispensing: Reagents are automatically added to the samples with precise
+measurements,
+
+Incubation and Reaction; Samples and reagents are mixed and incubated under |
+controlled conditions, allowing the reaction to proceed. ae
+Measurement: Depending on the test, the analyzer measures the result usimg
+techniques such as optical density, fluorescence, or electrochemical signals. a
+Data Processing: The machine calculates the result, compares it to reference ie a
+and flags any abnormal values. Results are stored electronically and can be printe
+sent directly to a lab information system. :
+============================================================
+PAGE 642 of 785
+============================================================
+afety Aspects
+uy 3H and Safety
+F Geld of research in AYUSE
+620 Advancements in the field of researc
+Principle:
+
+cific target
+i tect specific
+, + ELISA utilizes antibodies conjugated with an enzyme to de
+molecules (antigens or antibodies) h
+- Theenzyme catalyzes a reaction with a substrate, leading to a aes of the target
+The intensity of the color change is proportional to the concentra
+molecule and is Measured using a spectrophotometer.
+Steps Involved in ELISA
+1. Coating the Plate (Ca ‘
+f peer sction) or
+0 =A 96-well plate is coated with a specific antibody (for antigen dete
+specific antigen (for antibody detection).
+Blocking:
+
+Pture Phase):
+
+0 The unoccupied area:
+
+S of the plate are blocked using a blocking buffer to
+Prevent non-specific binding of proteins to the surface.
+2. Sample Addition:
+
+° The sample, such as blood
+
+Serum or urine, is added to the wells. The target
+antigen or antibody in the sample will bind to the immobilized antibody or
+antigen on the plate.
+3. Detection Antibody Addition:
+
+0 After washing off unbound substances, a detection antibody conjugated with
+an enzyme (e.g, HRP - Horseradish Peroxidase or AP - Alkaline
+Phosphatase) is added. This antibody specifically binds to the target
+molecule.
+
+4. Enzymatic Reaction (Substrate Addition):
+o Asubstrate, such as TMB (Tetramethylbenzidine), is added to react with the
+enzyme. The reaction produces a color change.
+5. Measurement:
+o The intensity of the color change is directly proportional to the quantity of the
+target molecule in the sample and is m
+
+easured using a Spectrophotometer,
+typically at450nm.
+Types of ELISA
+
+1. Direct ELISA:
+o The target antigen is directly bound to the plate and detected by
+labeled antibody,
+© Pros: Simple, fewer steps.
+0 Cons: Lower sensitivity compared to other types.
+2. Indirect ELISA:
+pea antibody binds to the target antigen, followed by a secondary
+enzyme-linked antibody that binds to the primary antibody,
+© Pros: Increased sensitivity due to amplification of the signal.
+
+an enzyme-
+============================================================
+PAGE 643 of 785
+============================================================
+'
+
+Research Methodology & Biostatistics 619
+3. Limited Particle Size Range:
+o Effective primarily for small particles (like proteins or immune complexes
+larger particles may require different techniques.
+4. Cost:
+o Nephelometry instruments are expensive and require regular maintenance to
+maintain accuracy.
+Difference Between Nephelometry and Turbidimetry
+« Nephelometry: Measures light scattering at an angle (typically 90°). It is More
+sensitive and better suited for detecting smaller particles in low concentrations.
++ Turbidimetry: Measures the reduction in light intensity directly transmitted through
+a sample due to scattering. It is often used for larger particles or more concentrated
+solutions.
+- Common Tests Using Nephelometry
+1. CRPTest: Measures levels of C-reactive protein, a marker of inflammation.
+2. Immunoglobulins: Quantifies levels of IgG, IgA, and IgM to assess immune
+function.
+3. Complement Proteins: Measures C3 and C4 levels, which are part of the immune
+response.
+4. Cystatin C: Evaluates kidney function as a more reliable marker than creatinine.
+5. Microalbumin Test: Detects early kidney damage, particularly in diabetic patients.
+
+);
+
+Definition: é SESS 8 en
+ELISA is a highly sensitive biochemical technique used to detect and quantify the
+presence of antigens (e.g., proteins, hormones) or antibodies in a sample. It is widely used 10
+
+diagnostics for testing infections, autoimmune diseases, and other conditions involv"?
+antigen-antibody interactions.
+============================================================
+PAGE 644 of 785
+============================================================
+Advancements in the field of research in AYUSH and — ae
+0 Microalbuminuria: An early marker for kidney damage, especially in
+diabetic patients,
+4. Infection and Inflammation:
+
+o Serum Amyloid A (SAA): Another inflammation marker, often used
+alongside CRP.
+5. Monitoring Treatment:
+
+° Nephelometry can quantify changes in protein levels over time, helping
+Onitor disease Progression or response to treatment in chronic conditions
+like autoimmune diseases,
+Types of Nephelometry
+i End-Point Nephelometry:
+
+o Measures the intensity of scattered light after the antigen-antibody reaction
+has reached equilibrium (end-point),
+
+0 Typically useq for tests where the reaction stabilizes after a certain time.
+2. Kinetic Nephelometry:
+
+° Continuously Measures the rate of formation of antigen-antibody complexes
+by Monitoring light Scattering over time.
+
+0 Useful for rapid testing and real-time monitoring of reactions.
+Advantages of Nephelometry
+
+1. High Sensitivity:
+o Capable of detecting
+particles,
+2. Specificity:
+
+o Ideal for specific antigen-antibody reactions in immunological assays.
+3. Speed:
+
+o Rapidresults, particularly when using kinetic nephelometry.
+4. Non-Destructive:
+
+o The sample remains intact, making the method suitable for small volumes of
+biological fluids.
+5. Quantitative:
+© Provides precise, quantitative data that can be compared to standard
+reference values.
+Limitations of Nephelometry
+|. Interference:
+° High concentrations of lipids or other particulate matter in samples can
+interfere with light scattering, leading to inaccurate results,
+> Calibration:
+q 9 ee. accurate calibration with standard solutions to ensure reliable
+quantification.
+
+very low concentrations of proteins or other small
+============================================================
+PAGE 645 of 785
+============================================================
+Research Methodology & Biostatistics 623
+
+2. Urine Analyzer: ,
+o Purpose: Measures various parameters in
+
+proteins, ketones, and other components.
+Technique: Urine strips are inserted into the analyzer, which automatically
+reads and interprets the chemical reactions, providing a quantitative analysis,
+3. ESR (Erythrocyte Sedimentation Rate) Analyzer:
+-o Purpose: Measures the rate at which red blood cells settle at the bottom of a
+tube over time, used to detect inflammation in the body.
+o Technique: A blood sample is placed in a special ESR tube, and the analyzer
+measures the sedimentation rate of the erythrocytes.
+4. Microscopic Examination of Urine:
+o Purpose: Identifies cellular and non-cellular components in urine, such as
+red blood cells, white blood cells, crystals, and bacteria.
+o Technique: After centrifugation, a urine sample is placed on a glass slide and
+examined under a microscope for detailed visual analysis of any
+abnormalities.
+
+urine, such as pH, glucose,
+
+0
+
+In the field of imaging sciences, advanced imaging techniques such as CT-Scan,
+MRI, and PET-Scan play a vital role in diagnosing and monitoring various medical
+conditions. Below is a brief overview of these imaging techniques.
+Imaging Techniques in Clinical Settings
+
+1. CT-Scan (Computed Tomography)
+
+o Purpose: Uses X-rays to create detailed cross-sectional images of the body,
+
+allowing for the visualization of bones, blood vessels, and soft tissues.
+
+o Technique: The patient lies on a table that slides through a large circular
+scanner, which takes multiple X-ray images from different angles. These
+images are then processed by a computer to produce detailed 3D images.
+Demonstration: Video films typically show the patient positioning, the
+ess, and how the images are generated.
+etic Resonance Imaging)
+strong magnetic fields and radio waves to generate detailed
+ans and tissues, especially useful for imaging the brain, spine, _

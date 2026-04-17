@@ -1,0 +1,534 @@
+# CHUNK 31/53 — Pages 451 to 465
+
+============================================================
+PAGE 451 of 785
+============================================================
+é 426 Tests of Significance and Parametric 8
+“ Consider a clinical trial testing a new drug to lower cholesterol. The nujj bype
+is that the drug has no effect on cholesterol levels, while the alternative tei Wy,
+F ; the drug does lower cholesterol. If the study has high power, it's more liken”
+v ll reduction in cholesterol if the drug works. Y tO dy
+
+Mey
+nple, a large study with hundreds of participants will have a higher
+: ae Ow
+ith only 20 participants. If the drug lowers cholesterol by only a small, tha,
+
+y is more likely to pick up on that effect and reject the null hypothesi, Oty
+
+rchers are testing a vaccine to prevent the spread of a new Viry
+vaccine does not reduce infection rates. The power of the i
+
+ec MN)
+tect a real difference in infection rates between the vaccinate St tej
+
+d ang op,
+
+size is large (e.g., thousands of participants), the Power
+y is more likely to detect small differences in infectig a
+hand, a small study may lack the power to dete .
+* is ‘
+
+ctive.
+
+ity ofa Statistical test to correctly rej
+bability that the test will notmiy
+============================================================
+PAGE 452 of 785
+============================================================
+Biostatistics
+is large (> a),
+, it fails
+to say that
+
+425
+itmeans the result could easily be explained by random
+
+to reject the null hypothesis. This means there's not
+any change is happening,
+
+means strong evidence against the null hypothesis, so there's an
+
+> means weak evidence against the null hypothesis, there isn't enough
+
+change.
+
+uc >in a Drug Trial
+
+hy is testing a new drug to lower blood pressure. The null
+has no effect, and the alternative hypothesis (H,) claims
+
+and analyzing the results, the researchers calculate a p-
+
+a p-value (a) etare
+uftors argfesrat & RT
+
+¢ el a fa &l p-value
+============================================================
+PAGE 453 of 785
+============================================================
+Tests of Significance and Parametyi, -
+
+e; To show that the observed results are not iis a
+9 ty
+
+uM
+
+ficanc
+
+nce: To show that the results have areal and meaningty 2 4
+Dace
+i‘
+
+significant finding without clinical significanc, 9
+versely, an intervention may show clinically a Vb,
+are not statistically significant, it may be aig
+ks or if the observed effect was due to chance, ial
+
+Ty due
+
+s whether this effect is meaningful in re,),
+” Oth
+
+particularly in fields like medicine, where Drag
+nite statistical results. By combining pe
+; inical significance, researchers and Ci
+
+{ he estimate of a populatiy
+how they connect.
+============================================================
+PAGE 454 of 785
+============================================================
+oy & Biostatistics
+
+g ea | Cale Whether an effect is likely to have occurred
+Be ee P valve. itis a mathematical assessment and does not take into
+world implications of the reg
+
+ult,
+oe .. the Practical importance of the effect ina clinical
+hether the observed effect ig large enough to be relevant to patient
+
+a small effects can be Statistically significant if the
+
+or example, a tiny reduction in blood pressure might be
+le study includes thousands of participants.
+
+gnitude of the effect must be large enough to produce
+atient's health or well-being. A small effect that is
+ot improve the patient's health in any meaningful way.
+
+mple sizes tend to make it easier to achieve
+nor effects. This is because larger samples
+it easier to detect even small differences.
+============================================================
+PAGE 455 of 785
+============================================================
+Tests of Significance and Parametric 8
+Atistia
+|
+
+atistical Significance
+Statistical significance refers to the likelihood that an observed effect o; , elati
+e to random chance. Researchers use a p-value to determine thi
+that the observed results occurred under the null hypothesi, » Which He vay
+no effect or no difference. In most scientific studies, 4 P-value vi Nal,
+
+or 5%) i is set. If the p-value i is equal to or less than 0.05, »
+
+Teg
+sear) Chers Sho, Ol
+S Tee
+
+Sy
+
+ls, ve "stip
+
+ale of 0.05 means that there is a 5% proba) ability 4,
+
+at
+€ Conclug, Ude
+sig ificant, meaning it is unlikely to ee oc
+
+tatistical significance tells us whether the ¢
+that the effect is large enough to matter ;
+significance comes into play.
+
+,
+
+:
+In eL Wo ‘
+
+valuating a new antihypertensive dry
+
+; 8; Tesearche,
+slic blood pressure, accompanied
+
+bya P-Value,
+
+it, the clinical relevance of a3 mn
+( f clinical Significance.
+
+importance of a treatmen
+20ugh to make a tangibi
+other words, an effec’
+
+the effect is too smal
+============================================================
+PAGE 456 of 785
+============================================================
+x Biostatistics
+compare performanc
+
+433
+and determine whether any observed differences
+to chance.
+
+e tests assume that
+
+Parame
+
+the data follows a normal distribution.
+Compare the average test scores of students from
+
+tric tests would work well here because student
+uly normally distributed.
+
+These tests make no assumptions about the distribution of
+May rank different restaurants based on customer reviews,
+‘particular distribution. Non-parametric tests would be
+trequire the data to fita normal distribution. nee
+Sts, parametric and non-parametric, differ primarily in
+lata.
+============================================================
+PAGE 457 of 785
+============================================================
+STATISTICAL TESTING:
+PARAMETRIC TESTS
+
+[UNIT |
+
+ee a
+
+nN
+
+Unit Outcomes:
+Understand and apply parametric tests: Z-test, t-test, F-test, and ANOVA.
+
+Differentiate between paired and unpaired t-tests.
+
+Assess key assumptions for parametric tests.
+
+Perform and accurately interpret the results of statistical tests.
+
+Apply and interpret repeated measures ANOVA for within-subject data.
+
+4
+
+Introduction to Statistical Tests
+Statistical tests provide a systematic way to analyze data and draw meaningfil
+conclusions about a population based on sample data. For example, a researcher may be
+tasked with determining whether a new training program has improved employee
+productivity. A statistical test would help determine if the data shows enough evidence to
+either accept or reject the idea that the training had a positive effect. The primary purpose of
+using statistical tests is to evaluate whether there is enough evidence to accept or reject a
+proposed hypothesis (such as, "The training program improved productivity"). Now that we
+. know statistical tests help make data-driven decisions, let's explore how they can be useful in
+different scenarios.
+
+Utility of Statistical Tests
+
+* To assess relationships: A researcher might study whether drinking coffee increas* _
+productivity at work. A statistical test would help assess whether there's a significat!
+relationship between the amount of coffee consumed (predictor variable) 2%
+productivity (outcome variable).
+
+* To compare groups: Imagine testing two groups of employees—one group works 57
+hours a day, and the other works 8 . Researcher wants to know if there’s®
+difference in productivity between the two groups. Statistical tests enable ®
+============================================================
+PAGE 458 of 785
+============================================================
+yethodology & Biostatistics 431
+pxam ple: Ina drug trial, if the 95% C] for the difference in blood pressure reductions
+the Hew drug and placebo is (2 mmHg, 10 mmHg), and 0 is not in the interval, this
+ESHDE the null hypothesis, indicating that the drug has a significant effect.
+
+esis testing, understanding the level of significance and p-value helps researchers
+whether to Teject the null hypothesis. These tools are vital in making evidence-
+isions, especially in fields like medicine. However, while statistical significance
+it's equally critical to assess clinical significance to ensure that results are
+{in real-world practice. Confidence intervals further enhance the interpretation
+garange oflikely values, giving a clearer picture of the effect being studied.
+
+a TELAT HY AAT Ie aut 8 fF ae mera null hypothesis I Bel al 8 Herr
+SUA AT F feo aa 8 Power at suite Beal aa Het HHT F sample
+8K significance level (a) mf | area: , FS sample ait aS WATE power >I
+4 St power Mea at 2 ah SR ait TAY STA HI THATCH
+1S Aa Statistical significance 4@ Haat fe BA 1G WATE HI HT HAM 2 A
+| significance 38 wa a areahrs fet a wredfiremar ar THe FTI el
+Is erectehtre ater H afattes ara wet wea B, He GeIla ge A Tela
+
+auft sraurund gtusatait a, fasts wy a farfercet Sa aai a, afaa
+============================================================
+PAGE 459 of 785
+============================================================
+Tic Sta 4:
+Parame:
+ificance and
+
+f Signi
+
+to)
+
+Tests
+
+"sticg Tey
+
+distri
+Ip ' b
+: d
+
+i an
+
+tr
+ing that ex:
+i [a “a
+Med tion
+hea re
+isc rmal
+ribution hs
+: the
+
+to
+
+on,
+SMe Value 4
+due to Bray
+============================================================
+PAGE 460 of 785
+============================================================
+P si odology & Biostatistics
+; qian tA STH S, St sampl =
+ee ane i le Sera Fac a fh population * ait  areies
+
+pS at Fac am b Be tS arasa hte
+
+potion a oi bul Ser ACR, non-parametic We TI es Ha
+ge Aegon sic ARG SRT A GN Be adler ast st Ber 3 va, sample size ,
+aiion distribution 3K Sta a strat 3a
+
+a ore Pele sem 81 sae aifereta alert
+WE aa Geo WI AE AHR He HAE FH Se Ser festa ashes, vaca site airéra
+
+uction
+, Thet-testis a part of inferential statistics,
+, Itisaparametric test.
+
+It is famously known as Student's t-test as the t-distribution was first published by
+Sir William Gosset under the pseudonym “Student”,
+
+tis a statistical test used to compare the means of two groups to determine whether
+a significant difference between them, assuming the data follows a normal
+
+: The weight ofa subject (40 kg) has nothing to do with the weight o f
+another subject in the sample.
+
+omogeneity of variance:
+
+The compared distributions should have the same variance within their respective
+roups of data points.
+
+ould be approximately normal, with a bell-shaped curve in
+
+he normality assumption is crucial. If the sample size is
+rem applies, meaning that the distribution of the
+ity regardless of the population distribution,
+; normally distributed because the t-test is
+(usually >30), the Central Limit
+ity.
+============================================================
+PAGE 461 of 785
+============================================================
+434
+
+Now that we've compared parametric and non-parametric tests, let's look at {
+that help us decide which test to apply. To choose the right test, we need to c
+like the type of data and sample size. Let's explore these factors one by one.
+
+he key factors
+Onsid
+
+er Factors
+
+= Data Type: Is the data numerical, categorical, or ordinal? For example, comparing te
+
+es (numerical data) requires different tests than comparing people's preferences for
+
+ployees' productivity data would allow for parametric
+
+might require non-parametric methods.
+
+»s: If comparing two types of diets, a researcher would select:
+
+1 researcher working with normally distributed dat
+
+irametric tests are suitable. For skewed data, like patient
+etric tests may be the better option.
+
+Test might be appropriate. If variance 8
+more useful.
+
+As appropriate, a researcher ©
+
+on describes in detail abou!
+============================================================
+PAGE 462 of 785
+============================================================
+: subtype of ONe-taileg
+
+: test that ch
+if one Stroup is less than the Othe
+
+Ensure independence of
+of data
+
+observations, homogeneity of
+
+»): No difference between the groups.
+esis (H,): A Significant difference exists between the
+============================================================
+PAGE 463 of 785
+============================================================
+> |
+
+438 Tests of Significance and Parametric Stat
+Sta ISticay
+
+Note: For paired samples, the test evaluates whether the mean difference bet
+
+observations (e.g., before and after treatment) is significantly different from ao Pig
+Formula for Independent Samples t-Test:
+Bere
+{=o
+m NN
+
+Explanation of Notations :
+
++ x, : Themeanofthe first sample (e.g. mean of Group 1)
+
++ xX, : Themean ofthe second sample (e.g. mean of Group 2).
+
++ s; : Thevariance ofthe first sample (variance is the square of the standard deviat;..
+
+sl.) =
+
++ s; :  Thevariance ofthe second sample.
+
++ n, :  Thesize ofthe first sample.
+
++ n, : Thesize ofthe second sample.
+
+- t : The t - statistic which will be compared to a critical value from t
+t-distribution table to assess the significance of the difference between the
+two group means.
+
+Note: For independent samples, we compare the means of two independent groups. The
+formula uses the pooled variance if we assume both groups have equal variances, or separate
+variances (Welch's t-test) when this assumption is not met.
+
+Variants of t-Tests
+
+Used when the researcher wants to know
+whether the two populations are different
+from each other, without specifying a
+direction.
+
+Testing if the proportion
+of smokers in a study
+India is equal to 30%.
+
+Two-Tailed
+t-Test
+
+Used when the researcher wants to know
+if one population differs from the other in a
+specific direction (greater than or less than).
+
+One-Tailed
+t-Test
+
+Testing if the propo"
+of smokers in a st He
+India is more than 3
+
+Right-Tailed
+t-Test
+
+A subtype of one-tailed test that checks if
+one group is greater than the other.
+============================================================
+PAGE 464 of 785
+============================================================
+i
+
+time points.
+
+Formula for Paired Samples t-Test:
+
+t
+
+q
+
+standard
+
+Fonmula for Paired Samples t-test : standard
+
+mean of differences
+deviation of differences //n
+
+an of the differenc
+nce betwee
+
+erences.
+
+_ yobs & Biostatistics 437
+synonyms Design |Description| Situation Depiction | Example
+"Within |Compares
+subjects" |two REREEE t ia i
+J difference in
+design |measureme HERBS the body
+nts taken i
+weight of a
+from the MRM group of
+=e : xX VS people before
+subjects at and after a
+different thitit specific diet?
+
+ad |
+Are the mean
+
+hittit weights of
+
+ERT T Tee siteren
+
+RERERE —Gistricis the
+VS same?
+
+hittit
+
+es between paired observations. For each subject, calculate
+n the two related measurements(e.g. difference
+
+f the differences between the apired observations. It
+
+.e.the number of subjects or pairs in the study)
+against a critical value from the t-distribution
+
+1 hypothesis.
+============================================================
+PAGE 465 of 785
+============================================================
+Tests of Significance and Parametric Statig
+Weal
+%

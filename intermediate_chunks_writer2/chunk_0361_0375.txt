@@ -1,0 +1,670 @@
+# CHUNK 25/30 — Pages 361 to 375
+
+============================================================
+PAGE 361 of 447
+============================================================
+jyariate Analysis of Categorical Data
+
+The most common test of significance f
+set the Pearson chi-square and likeli tip
+
+ihood Ratio
+‘The odds ratio is a ratio of odds 1,
+1ot the percentag,
+isthe probability of the event divided by the Drobebili ptr sili
+
+ity
+For example, the probability o of an event not occuring
+
+ie, 41
+
+Ifthe probability of success is 0.5, then probability of failure is 1-0.5 = 0.5 =
+= 05%
+
+odds of success = 05 =
+
+Uses of odds ratio-
+
+1. Determination of the effect size of a difference in two drug interventions.
+
+2. In epidemiological studies, the odds ratio is used to determine post hoc, if differ-
+ent groups has different out comes on a particular measure
+
+3. Odds ratio is helpful in clinical situations to be able to provide the patient with
+information on odds of one’s outcome verses another.
+
+4, Odds ratio are statistical tools used by clirucians often to make treatment dicision.
+5. Odds ratio provides an estimate (with confidence interval) for the relationship
+between two binary (yes/no) variables.
+9. Odds ratio are simple, yet powerful way to show statistical association in health.
+7. Odds ratio measure the direction of an association, Is it positive, negative or no
+8, The odds ratio is commonly used in
+(i) Survey research in epidemiology
+(ii) Case control studies,
+(iii) Cross sectional studies
+(iv) Cohort study designs
+
+Scanned with CamScanner
+============================================================
+PAGE 362 of 447
+============================================================
+356
+
+Bases of Research Methodology and Medica State for Ayuretic
+— Seton
+
+(¥) It gives clear and direct information to clinician about which treatme
+best odds of benefitting the patient
+
+Odds vs Odds Ri
+an. Lhe odds give an indication of the likelilhood of an event ie., to fin
+F an event to occur. An odds varies between 0 & 1 with 0 being compul:
+T being a certaini
+
+___ The odds ra
+
+likelihood of an event
+
+has the "Prag,
+
+the ropa
+S01 unt
+
+ives the ratio of the likelihood of an event happening
+not happening, Odds ratio varies betwen zero and infinity
+OLR. =1, No difference between groups experiencing an event
+
+OR > 1, group of interest is more likely to experinecne the event.
+
+OR <1, group of interest is less likely to expertence an event
+
+Erste
+&q,
+
+2)
+OR=75
+Ralative Risk-
+
+It's the risk of an event happening relative to its exposure ie. probabiliy of
+event occuring in exposed group verses non-exposed group.
+
+Pexposed
+Fimariboell
+
+ive risk
+
+Itis used in clinical research to find the risk of development of side effects ina
+‘group which recieves intervention than in a group not recieving intervention,
+eg.
+
+Side effects] No side efects
+
+Scanned with CamScanner
+============================================================
+PAGE 363 of 447
+============================================================
+nivariate Analysis of Categorical tyqy
+
+Risk difference.
+
+The differe
+rence
+
+between risk in exposed
+wed group
+
+nd non-expa
+‘Posed BroUp is called risk
+
+Non-exposed group
+
+The risk difference is betw,
+sudy, one recieving intervention and ot
+
+1 to +1 eg. If there are t
+
+WO groups in a clincial
+Ta placebo
+
+Side effects] No side efects
+
+Intervention a b ath
+
+[Placebo c d ord
+
+cts ina
+
+a a-c
+Risk difference = $5" >
+
+(@ IFR.D, = 0, it means both the group have identical effect with no difference in
+causing risk,
+(ii) IFR.D.>0, it means, intervention group increases risk of side effects
+(ii) IF .D.<0, it means, intervention group reduces the risk of side effects.
+General Formula for Odds Ratio, Releative Risk & Risk Difference-
+Event happen
+(Success)
+
+Experimental
+
+Scanned with CamScanner
+============================================================
+PAGE 364 of 447
+============================================================
+Basics of Research Methodology and Medical Statisties for Ayurvedic Se
+tt
+
+“S,- Participants experiencing event in interventional group
+S,, - Participants experiencing event in control group
+
+F,, - Participants_not experiencing event in interventional group
+F, - Participants not experiencing event in control group
+
+N, ~ Total number of participants in exposed group
+
+N,- Total number of participants in. control group
+
+Odds of event in exposed group
+
+i ids ratio=
+(9 dis ratio= Gags of event in control group
+
+S/F, _ Sy F.
+OR= 37-3.
+
+Risk of event in exposed group
+(i) Relative risk = — =
+Risk of event in control group
+SIN,
+
+RR= Exp
+
+(ii) Risk difference = Risk of event in exposed group - Risk of event in conti!
+
+RR=
+
+group
+
+Scanned with CamScanner
+============================================================
+PAGE 365 of 447
+============================================================
+Tests
+
+a.
+
+Parametric
+ae. Non Parametric
+Tees Direc To Test Comelton. To Tet Difference To Test Conan
++ 1 + 4
+Test = Pearsons Correlation “= Man whitney test + Spearman's Rank test
+ANOVA (Ftest) Cofficient = Wileoxan
+-2Tet z
+
+= Fischers extract test ete
+
+Selection of Satistical Test-
+Selection of statistical test depends on-
+(1) Type of information needed- ae
+rreatment groups (ie. ‘t’ test
+
+To compare observations made on two or more t
+
+‘heaion
+
+“To find relation between two sets of observations (Le. chi-square (1°)
+
+2s
+
+test applica-
+
+Scanned with CamScanner
+============================================================
+PAGE 366 of 447
+============================================================
+360 Basies of Research Methodology and Medical Statistics for Ayurvedic
+
+@) Type of data collected-
+For qualitative data- Chi square test
+For quantitative data- t’ test
+(3) Size of the sample-
+Sample size more than 30 - Z test
+
+Sample size less than 30 - t test.
+
+Parametric Tests-
+
+The statistical tests that are applicable to the data for which a specific
+distribution like normal distribution, binomial disrtibution, Poisson distribution
+assumed are called parametric tests. Theses are
+times qualitative data also.
+
+The important parametric tests are-
+1 Ztest
+2. ‘t test (Student's test)- Piared & Unpaired
+3. F test (ANOVA)/Analysis of variance
+(A) Z test/ Normality test/ Large sample test-
+‘Z? test is applicable for both quanitative
+as one sample test as well as two sample test.
+Assumptions-
+
+Probab
+
+applied for quantitative data an
+
+and qualitative data. Z test can be appli
+
+(@) The sample must be drawn independently from the same population
+(©) The sample size must be sufficiently large (more than 30)
+(@ Z test (one sample test for mean)-
+The Z test for mean has two application
+(@) To test the signi
+value of population(j.)
+
+I
+
+ificance of difference between a sample mean (z) and a known
+
+1k.
+
+Sample mean (%) - Population mean (a)
+zm
+S.E. of sample mean
+
+Scanned with CamScanner
+============================================================
+PAGE 367 of 447
+============================================================
+s Shan, pati Tests
+oS Prerequistes to apply Z test j
+
+for Mean.
+
+(a) The sample or samples must he
+Bases © Fandomly select
+(6) The data must be quantitative ol
+
+(© The varibable is assumed 19 faj., noiinali
+lormal di
+
+@ The sample size must be larger then 30. stibution in the population
+Bn rtion is known, Z-tex can still
+ler than 30. an Sul be applied even if sample size is
+»abiy _To determene the significance of Z vane the probabil
+can be following table, constructed on the basis tages ieee Dullty p-value is found from the
+1 some 1.6 20 = Bete
+(1.65) (1.96) ay (258)
+
+p: 0.10 0.05 0.02
+
+tests
+
+The probability of the sample estimate to lie on the left side or on the right side
+alone is called one-tailed test. Then the table value will be almost half or little higher than
+half value of two sided table values. If p value is obtained at 0.02 in ‘one tailed test, the
+significance level will half ie. 0.01
+
+Ewe want to know that one particular drug is better than other, it wll be‘one tailed
+k test. When we want to know the action ofa particular drugis different from that of another,
+it will be a two tailed test
+Exercise- pestis vitae!)
+ing to Harvard standard, the mean birth weight of new’ orns is reported as
+3S kg : n ae conducted by taking 49 deliveries at KVG medical college, mean
+eee, eee kg with a standard deviation of 0.7 kg, Tes statistically whether
+oo study group difers significantly with that of the Havard standard
+Sol.- .
+a lication-
+How to decide the test applica! .
+Sens up of 49 deliveries as taken into study,
+yan so ven which shows that data is quantitative,
+2. The mean & S. D. are st
+
+Scanned with CamScanner
+============================================================
+PAGE 368 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayu
+
+3. The sample size > 30
+
+4. For large samples, we assume that population may follow normal dist,
+which means approximately 95% of the observations may fall with in the interval ,,
+1.96 S.E.” and 99% of the observation may fall in the interval “mean + 2.58 § 5
+
+5.50 the test applicable is one-sample Z.- test (Normality Test)
+Now let us form Hypothesis
+H,-Mean weight of new born in sample study = Havard standard weight
+~ Mean weight of new born in sample study « Havard standard weight
+$, S.D.=0.7,N=49
+
+-a"
+
+Here calculated Z > 3, ie, test is significant at 1% level (highly significant) and then
+it is denoted as P<0.01
+
+Since Z test is highly significant the null hypothsis H, is rejected and alternate
+hypotheis H, is accepted. i.e., sample estimate is not equal to Havard standard.
+
+(ii) Z-test (One sample test for proportion%)-
+
+Qualitative data/Large sample-
+
+Observed difference
+(one sample%)
+
+=
+
+Z=
+
+Scanned with CamScanner
+============================================================
+PAGE 369 of 447
+============================================================
+ury,
+edi
+ie Sep,
+Olay,
+
+r™mal
+terval
+
+di
+tbo
+58 § pan
+
+eight
+veight
+
+t) and then
+
+alternate
+
+SE.
+
+p= Sample %
+
+qo 100-7
+
+N= Sample Size
+
+(i) Z-test (10 sample test fo,
+Qualitative data/arge sampie
+
+Observed difference | Re Ba
+> SD. (two sample mean) ~ :
+
+= Sample mean for Ist group
+Sample mean for 2nd group
+st sample S.D.
+
+$,=2nd sample S.D.
+
+N, = Ist sample size
+
+N,= 2nd sample size
+
+%
+
+Qualiltative data/Large sample
+
+z= Observed difference _ P.-P,
+SE. (twosample%) SE
+
+P, -P,
+
+ma Pax
+ n
+
+ate % in Ist group
+
+Mean).
+
+(iv) Z-Test (Two sample propartions)-
+
+Scanned with CamScanner
+============================================================
+PAGE 370 of 447
+============================================================
+Basics of Research Methodology and Medical Statistics for Ayurvedic se,
+
+1.96 SE. ic,»
+
+If distance in terms of S.E/ Z score falls within me
+the null hypothesis H, is rejected. 1
+
+‘acceptance (95% confidence interval), the
+from the mean at which H, is rejected is called level of significance. It is
+
+which indicates probability or relative frequency of occurence of the differ
+Greater the *Z’ value, lesser will be the ‘p”
+As per normal or sampling distribution only 5% of Z. values occur by
+yond mean + 1.96 S.E., p at 5% level is written as 0.05 and at 2.5% level as 0
+on. Z value at the significant level will be significantly different, higher or lover 1,
+
+hypothetical or theoritical (Population) value.
+
+(B)‘t’ Test/ Student's test-
+‘t test is a small sample test for equatlity of sample means but can be used evenit
+
+the sample size is lage. It was designed by W.S. Gosset whose pen name was Student
+Hence this test is also called as Student's test. It is also called small sample test for inde-
+pendent variables
+
+The ratio of observed difference between two means of small samples to the SE of
+difference gives the ‘t value. Gosset showed that the ratio follows differenct distribution
+called ‘t’ distribution. This ‘t’ corresponds to ‘2’ in large sample but the probability of
+‘occurence ‘p’ of this calculated value is determined by refference to ‘t’ table
+
+Fisher's table gives the highest obtained values of “t’ under different probability?
+in decimal fractions-0.10,0.05, 0.01,0.001 corresponding to the degree of freedom (di) s¢
+
+tially numbered
+Application of t’ Test-
+It is applied to find the significance of difference between two means &s-
+(1) Unpaired t-test
+(2) Paired t-test
+
+Scanned with CamScanner
+============================================================
+PAGE 371 of 447
+============================================================
+r Ayurved oad
+Scho poe
+a rteria for applying tteq¢-—
+
+6Sh ic, { Random samples
+sted The go op (@) Quantitative data
+
+6) Yaiables normally distribu
+(a Sample size less than 30
+
+(4) Unpaired *t test
+tt chance Dead ests apie 0
+S (eg, experimental group an io
+os Fara ent ger we seg
+foftwo samples, from the 55UMed thar qa Dis drawn fem
+rears he same popula i 0 rel creo
+
+erence in Unpa
+
+(i)Find difference between mea
+Gx)
+
+(@)Caleulate the S.E. of difference ber
+{@) Calculate ‘t’ value by
+
+ried Data:
+mS OF two samples
+
+twen two mean,
+
+used even if
+as Student
+est for inde-
+
+the S.E. of
+istributions :
+ability of ff __@)Determine the pooted degree of freedom
+
+[=n 5,2]
+rability ‘p”
+
+m (df) se~ /Compare calculated value with the table value at particular ‘df to find the level
+ee in two tailed test & in one tailed test. Compare values given under.
+
+010 & p=0.02
+higher, it is significant at 5% level ie., p < 0.05 and 1% level p < 0.01
+
+different formula for the computation of unpaired test.
+
+Scanned with CamScanner
+============================================================
+PAGE 372 of 447
+============================================================
+366
+Basics of Research Methodology and Medical Statistics for Ayurvedic Scholar,
+
+(a) t-test for equal sample size
+
+It“ caculated > table value at (2n-2) df the test is significant,
+
+(b) *t test for unequal size samples-
+
+fe ed MEME sh
+a, +n, | (n,-1)s,' + (n-1)s,
+
+7, ars
+-If ‘v calculated > tab value at (n,+n,-2) df, the test is significant.
+
+Exereise-(1) A study was conducted to see the anti-ementic effect of two treatment
+stically to see whether the difference
+
+regimens, the following result were obtained. Test sti
+noted in the episodes of vomiting is significant statistically and interpret
+
+Gro] Maodofecanen [Samples] Manan ofepinds] SD
+of vomits
+T | Bivedi ham TF 3 3
+| Exmetfiom koovalam | 13 4 2
+(Bilwa extract) |
+n, & n,= 13 (equal sample size)
+a8
+Xa 4
+5-3
+8-2
+ee
+ref SS = for = [ig=4
+aie 13 B
+t=4
+
+df= 2n-2=2% 13- 2=24
+
+P< 0.001 (significant at 0.1% level)
+So mull hypothesis is rejected and alternate hypothesis is accepted.
+
+Scanned with CamScanner
+============================================================
+PAGE 373 of 447
+============================================================
+Example (2) In @ study 0 assess thos
+sons the following data were obtained Test aan St” OF placenta and
+cord length of the 2 groups is significan, tt ically whether
+
+lio- 121
+
+6
+
+24
+
+Refer the t table value 5% (0.5) level ¢ d.f = 20
+
+t=2.09
+$0 t,, calculated > 2.09 at 5% level (p<0.05)
+
+Scanned with CamScanner
+============================================================
+PAGE 374 of 447
+============================================================
+368 Basics of Research Methodology and Medical Statistics for Ayurvedic Ser,
+
+Example-3
+
+“V testis statistically significant, there fore H,is rejected and His accepted:
+mean cord length in first sample (normal labour is not equal to mean cord length i
+sample (abnormal labour) Statistically.
+
+In a nutritional study, 13 children were given a usual diet plus vit A & D
+While the second comparable group of children was taking usual diet after 12 mo
+‘gain in weight in pounds was noted as given in table below. can we say the vit A and
+
+responsible for this difference?
+
+‘Children on vitramins
+
+Chindren on usual diet
+
+Group A Group B |
+xs x? xs |
+Wight in Pounds Wight in Pounds |
+5 25 T T |
+3 9 3 9
+
+4 16 2 4 |
+3 9 4 16
+2 4 2 4
+6 36 1 1
+3 9 3 9
+2 4 4 16
+3 » 3 9
+6 36 4 4
+7 49 2 4
+= 3 9
+3
+2X,=30
+
+Scanned with CamScanner
+============================================================
+PAGE 375 of 447
+============================================================
+Tests
+
+my
+
+5,- 1240-208
+ae?
+
+[2 GX)
+
+Ret ee
+900
+5,= Sara
+
+s,- 86-75
+
+s-vil
+‘S.D? (Combined)
+
+yas
+«Yn tm-2
+
+_ (er
+13+12-2
+43
+
+= J—=V1.87
+3 V1.8"
+
+SD=1.37
+
+SE=sp, [+++
+nom,
+
+fL,4
+SE= ‘a
+137 45 +7
+
+=137x Jog
+1*0.4=0.548
+= 0.548
+
+Scanned with CamScanner

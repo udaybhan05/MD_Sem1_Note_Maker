@@ -1,0 +1,365 @@
+# CHUNK 33/53 — Pages 481 to 495
+
+============================================================
+PAGE 481 of 785
+============================================================
+Tests of Significance and Parametric Stat
+Ast
+
+Deviation (SD) for ferargfest group: alt
+============================================================
+PAGE 482 of 785
+============================================================
+& Biostatistics
+e Test Statistic
+
+logy 455
+
+Squared Difference
+(1.6)? = 2.56
+(-0.4) = 0.16
+(3.6)? = 12.96
+
+(-1.4 = 1.96
+============================================================
+PAGE 483 of 785
+============================================================
+ficance and Parametric «
+f Signi
+Tests 0:
+
+tg I
+does not change the a e react hs
+H times (in
+drink reaction
+te measures the
+c
+researt
+im, 4
+this clai
+
+illig sagt
+e
+aims that its mew en gy drink. The data is as follow, i)
+* ener;
+ing the
+fter drinki
+aaa and i‘
+
+Reaction Time (Att
+fore) t)
+Time (Be
+_ Reaction
+
+310
+325
+315
+305
+320
+310
+300
+============================================================
+PAGE 484 of 785
+============================================================
+iostatisti
+ney 459
+
+Bethe sine cetvenes of a new workout program on
+i ae Starting th th sure the
+ed (in kg) by 6 clients, Afi Cog I Sd lama
+
+Weight lifted by the s
+
+€r 6 weeks of following the new program,
+ame clients again. The data is as follows:
+
+works on night shifts. The
+yee in both groups gets
+3
+============================================================
+PAGE 485 of 785
+============================================================
+a |
+
+458 Tests of Significance and Par F
+Note: lage Statistiog ‘
+-* One-Tailed Critical Values: Used when testing for an effect in one dites \
+whether one mean is greater than another).
+¢ Two-Tailed Critical Values: Used when testing for an effect in both dire,
+whether one mean is different from another, regardless of direction),
+Significance Levels (a):
++ 0.10 (One-Tailed) and 0.05 (Two-Tailed): Correspond to a 90% confidence
+one-tailed and 95% for two-tailed tests.
+: 0.05 (One-Tailed) and 0.025 (Two-Tailed): Correspond to a 95% Confiden,
+for one-tailed and 97.5% for two-tailed tests.
+0.01 (One-Tailed) and 0.005 (Two-Tailed): Correspond to a 99% ang g
+confidence level, respectively. OS
+
+ton (cy
+
+tions (
+e
+4
+
+leva, f
+
+ce ley,
+
+‘calorie intake of office workers should be 94
+lects data from 8 office workers about;
+============================================================
+PAGE 486 of 785
+============================================================
+* Blood pressure of
+_ patients ismeasured
+
+The average heart rate of
+two Stoups of patients (one
+Biven a placebo and the
+other a drug) is compared to
+See if there is a difference.
+Mean fecovery time of
+Patients treated with two
+different drugs is compared
+to See if there is a
+Significant difference
+between the treatments.
+
+Eg.,
+
+A study claims 70% of
+patients recover after a
+specific treatment. A sample
+of 100 patients is tested, and
+60 recover, to verify the
+claim.
+
+The proportion of patients
+experiencing side effects
+from two different drugs is
+compared to see if one drug
+has more side effects than
+the other.
+
+sjeizohc eal ‘dll
+p dp)
+n
+p= sample proportion
+p= population proportion
+============================================================
+PAGE 487 of 785
+============================================================
+> |
+
+Tests of Significance and Parametric Stati
+Sta Sticg i
+: SG,
+
+462
+2. Homogeneity of variance: :
+©. The variances of the two groups being compared should be equal,
+
+3. Normality of data:
+
+o The sample data should follow a normal distribution. For large sample «
+the normality assumption becomes less critical due to the Centray
+“Inj
+
+Theorem. i
+
+Conditions to Apply Z-Test
++ Sample Size: Large, typically more than 30.
+« Variance: Known.
+
+e Standard Deviation: Known.
+* Data Distribution: Normal, or the sample size must be large enough for the Cent
+ral
+
+Limit Theorem to apply.
+
+Central Limit Theorem (CLT)
+
+¢ The CLT states that as the sample size becomes larger, the distribution of sample mez,
+approaches anormal distribution, regardless of the population distribution's shape, ;
+
+¢ Sample sizes equal to or greater than 30 are considered sufficient for the CLT to predie
+the population characteristics accurately.
+
+¢ The Z-test's reliability depends on the CLT.
+
+Uses of Z-Test
+1. Toevaluate whether the means of two populations are different.
+2. TheZ-test can be applied to one sample, two samples, or proportions.
+
+3. Itis particularly useful when testing hypotheses about means or proportions in lax
+samples where population variances are known.
+
+Types of Z-Tests & Test Formulae
+
+TYPES OF Z-TEST
+Two Samples Z Test
+
+Z Test for
+Proportions
+
+Tt is used to check u
+difference in propottio® z
++ Itcan either be sed
+proport jon 9
+proportions.
+
+One-Sample Z Test
+
+Used to compare a sample mean] * Compares the means of two independent samples.
+with aknown population meanora|* _Itcanbe “within subjects” or “between subjects” design.
+
+>
+=
+
+==
+
+ttt . ttttt
+
+ti Hitt
+Hitt Hitt
+
+fie ate ate ate ate ate
+============================================================
+PAGE 488 of 785
+============================================================
+slogy & Biostatistics a
+practitioner is investigating whethe, wak
+performance. A group of students jg ene
+
+2 wane for 4 weeks. The Students’ performance is measured based on their
+
+rv erall engagement in class, using a 10-point seale (1 =
+ace, 10= excellent performance),
+
+ing up during warned improves
+Ouraged to follow the practice of
+
+f each student is recorded before they start waking up in werqga and again
+outine.
+
+includes the following performance scores (out of 10) for each student:
+
+_ Class Performance (Before) Class Performance (After)
+============================================================
+PAGE 489 of 785
+============================================================
+Tests of Significance and Parametric Stat
+tical,
+
+cu late Test Statistic
+Me 28 minutes.
+30 minutes.
+============================================================
+PAGE 490 of 785
+============================================================
+dology & Biostatistics 465
+
+mple of 64 orders has a mean processing
+t the claim that the average processing
+============================================================
+PAGE 491 of 785
+============================================================
+464 lee of Significance and Parametric Star
+
+° Alternative Hypothesis (H,): A significant difference exists between the gr dia,
+3. Set Significance Level (a value): Commonly 0.05. Ug
+4. Calculate Test Statistic:
+
+a y
+
+est Statistic with the Critical Value or p-value:
+
+values: For a two-tailed test, the critical Z value ata5% Significa
+
+ora one-tailed test, it is 1.645. mele
+ation with p-value: If the p-value is less than the chose
+teject the null hypothesis.
+
+eject or accept the null hypothesis based on the comparison,
+
+mple Z-Test: General Non-Medical Example (One-
+
+1 Significance leg
+
+Tailed)
+
+10p claims that the mean delivery time for medicines isley
+ation of 30 minutes. A sample of 49 orders has ame,
+
+noug : evidence to support the shop's claim?
+
+eater than or equal to!)
+
+than 120 minutes.
+============================================================
+PAGE 492 of 785
+============================================================
+odology & Biostatistics
+nificance Level
+
+cance level: a=0.05,
+ate Test Statistic
+
+Proportion : p= 0, 60
+proportion(under H,): ‘Py =0.50
+
+- [el =Ps) .. 0501050) _ [0.25 _o 95
+
+100 i
+
+Be eciin PB 0.60-0.50 _0.10_
+Basan 005s
+
+tailed Z-test at a=0.05 is 1.645.
+ic with Critical Value
+============================================================
+PAGE 493 of 785
+============================================================
+Tests of Significance and Parametric
+: Calculate Test Statistic “tistical
+mple Mean Difference: d=15 mg/dL (mean difference in cholesterot je, |
+tandard Deviation: ley
+============================================================
+PAGE 494 of 785
+============================================================
+ology & Biostatisticg
+
+467
+ulate Test Statistic
+
+two-tailed Z-test at a= 0.05 is + 1.96.
+
+, Statistic with Critical Value
+
+e reject the null hypothesis,
+
+sterol is not known. The
+rogram is 15 mg/dL, and the
+ugh evidence to support that
+============================================================
+PAGE 495 of 785
+============================================================
+Tests of Significance and Parametric Statistiog
+Assumptions —
+Th 2 sizen 200 is large enough (greater than 30) p
+: he sample =
+Proportions. ; for using a z-test for proportions are satisfied since n(p,)> 1 J
+The conditions for
+‘n(1-p,)>10.
+
+Tes
+
+Piya Ttest fo,
+
+(H,): in:
+
+is (H,): The true proportion of patients ex
+s) 5
+%. Hy: p # 0.70.
+
+Petiencing

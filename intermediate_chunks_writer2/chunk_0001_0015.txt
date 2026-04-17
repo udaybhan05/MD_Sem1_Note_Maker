@@ -1,0 +1,908 @@
+# CHUNK 1/30 — Pages 1 to 15
+
+============================================================
+PAGE 1 of 447
+============================================================
+BASICS OF
+RESEARCH METHODOLOGY.
+AND MEDICAL STATISTICS
+
+FOR AYURVEDIC SCHOLARS
+
+Dr. Bilal AhmadiWanil
+I haheenyAhmad)Mir
+
+Scanned with CamScanner
+============================================================
+PAGE 2 of 447
+============================================================
+Chapter 1
+
+Chapter-2
+General Guidelines and Steps in Research Process
+Chapter-3
+Preparation of the Research Proposal/protocol
+Chapter-4
+Scientific Writing & Publication Guidelines
+Chapter 5
+Classical Methods of Research
+Chapter 6
+Comparison Between Methods of Research
+Chapter 7
+Different Fields of Research in Ayurveda
+Chapter - 8
+Literary Research 124-138
+Chapter 9
+Drug Research 139-166
+Chapter 10
+167-178
+
+Safety Aspects
+Chapter -11
+
+Introduction to Latest Trends in Drug Discovery and Drug Development
+Chapter-12
+
+179-188
+
+Clinical Research 189-224
+
+Chapter 13
+225-229
+
+Pharmacovigilance for ASU Drugs
+Chapter- 14
+230-235
+
+Introduction to Bioinformatics
+
+Scanned with CamScanner
+============================================================
+PAGE 3 of 447
+============================================================
+Chap
+
+slectual Property Right (IPR)
+Intellectual
+
+day,
+Chapter ~
+‘germ Chapter-2 é
+2s,
+ea Chapter-3 ‘es
+Seales of Measurement
+ecapplaincl Chapter-4 my,
+easures of Central Tendency
+Me 1
+or Meas| e : Mea
+Measure of Variability or Mea: ion or Measure Of Scattering ony
+Probability
+— Chapter-7 Usa
+Normal Distribution
+Chapter -8 Ban
+Fundamentals of Testing of Hypoth
+Chapter -9
+Univariate Analysis of Categorical Data
+Chapter 10 :
+Parametric Tests aa
+Chapter-11
+eo? Non Parametric Tests sma
+e Chapter 12 )
+° Correlation & Regression Analysis 3040
+Se Chapter-13
+Sampling and Sample Size C ‘omputation for Ayurvedic Research 403-413
+
+Chapter-14
+
+Vital Statistics and Demography
+
+Chapter 15
+Statistical Software
+Appendices
+
+Previous § xamination P,
+
+REE E
+
+‘pers
+
+Scanned with CamScanner
+============================================================
+PAGE 4 of 447
+============================================================
+Introduction to Research
+
+1. Definition of Research-
+1. According toWHO-
+
+“Research is a quest for knowledge through diligent search, or investigation or experi-
+‘mentation aimed at discovery and inter-relationship of new knowledge”
+>
+
+Research in common parlance refers to “Search for organised knowledge”
+3. Research is a scientific and systematic search for pertinent information on a specific
+topic.
+
+4. Research isa careful investigation and enquiry specially through search for new factsin
+any branch of knowledge.
+5. Research isa movement from the known to the unknown.
+
+6. Research is searching for existing phenomenon and putting it in the scientific and logical
+manner.
+
+7. Researchis systematized investigation to gain knowledge about the phenomenon and
+problems,
+8. According to Clifford Woody-
+
+“Research comprises defining and redefining problems, formulating hypothesis or sug-
+gested solutions, collecting, organising and evaluating data, making deductions and reaching con-
+
+clusions, and at last carefully testing the conclusions to determine whether they fit the formulating
+hypothesis”.
+
+9. Research is an original contribution to the existing stock of knowledge making for its
+advancement.
+
+10. Accordng to P.V. Young-
+“Research may also be defined as the scientific undertaking which by means of logical and
+
+systematized methods, aims to discover new facts or re-establish and verify old facts and to
+
+analyze their sequences, inter relationships, casual explanations and the natural terms which gov-
+em them.
+
+Scanned with CamScanner
+============================================================
+PAGE 5 of 447
+============================================================
+esearch Methodology and Medical Statistics
+ics of Research Meth ie for Ayurve
+
+Fs mucmaetindiey <
+‘edefinitions that- research aimsat finding o ha
+car fromall above defi t finding ou :
+
+1e old facts (revalidation).
+
+acisg
+"Gy
+bedescribed as an active, syste
+
+Ba
+
+tisck
+
+h
+Jor verification of
+
+tio
+
+matic process of ingy
+11, Research may al
+ut with the intention of
++ Describing
+Understanding and explaining
++ Predicting
+
+Types of Research-
+Usually there are two types of research-
+
+(@) _ Pure/Basic research
+
+)
+(i) Pure/Basic Research-
+
+Applied/ Descriptive resarch
+
+itisa scientific research aimed to improve
+
+understanding or prediction of atures. p
+z orate |
+phenomenon.
+Basicresearch advances ndamental knowledge about the word. It generatesney |
+principles and theories which become basis for applied research ides,
+Basic or Pure research is exploratory in nature and is conducted wit
+
+KplOrEtOey hout any prac
+end-use in mind. Its driven by gut instinct, interest, curoisi
+
+orintention, It simply
+advance knowledge and explain relationship between variables. Pure researchisalgy fi
+Exploratory research or Fundamental research is
+r) Example-
+, (a) Einstein's theory of relativity
+° 4 (b) Newton's contributions etc
+® (©) Basi principles of Ayurveda like Panchamahabhuta, Tridosha, Prakruti, Agni, Am
+Srotasa etc.
+
+(4) various sidhanta like
+Paramaoushadhama
+
+"sarvada sarva bhavanam vrudhi karanam......", "langhanana
+"etc.
+
+(ii) Applied/ Descriptive Research-
+
+Applied researchis.a type of,
+ee : se hi “Pe of research which uses scientife theories to develop techni
+g ves(0 intervene and alter natural or other phenomenon,
+i ee 'Plive type ofresearch which tends to solve: specificand
+sa. onducted having a predetermined goal in mind. Alypa
+
+shinny tichis based on a theory then scentifiomethodsaea
+“Us often based on pure research, ae
+
+Applied research,
+tical questions or prob
+about a phenomenon i
+‘0proveit. Applied resea
+
+Introdue
+
+(a
+@)
+©
+@
+©
+©
+@
+
+(hy
+@
+
+orwa
+
+proce
+
+facts
+
+tion,
+
+Scanned with CamScanner
+============================================================
+PAGE 6 of 447
+============================================================
+nto Research
+
+Diabetes/Cancer etc : ; ze ee
+
+* in curing
+
+niderstanding concept of ‘ama’ and its role in autoimmune diseases
+Role of prakruti in diagnosis, prognosis and personalized medicine. ete
+Characteristics/Qualities of Good Research-
+Characteristics/ Qualities of a good research are as-
+1, Systematic - Use of valid procedures and principles
+2.Reproducibility - Designed flawlessly with clear procedures , so that others cam test
+
+3. Controlled procedures: Keeping as many as variables constant.
+
+4. Emperical and objective- Depend on direct observation and not on what you think
+
+to happen.
+
+5, Courage- Don't be affaid of what you might find,
+
+6. Logical- Research should be guided by the rules of logical reasoning and logical
+ss of induction and deduction.
+
+7. Patience- Rushing your research could jeopardize your findings, so be patient.
+
+8. Analytical and critical - Dig deep into the idea you are researching oF investigating
+
+in depth
+9, Aceuracy- Choose perfect methodology to conduct a careful and thorough investiga-
+
+10. Orignality- All the work should be your own
+
+L1_ Reporting.- Research should be carefully recorded and reported.
+
+Motivation in Research-
+
+| Desire to wet a research degree along with its consequential benefits,
+> Desire to face the challange in solving the unsolved problems.
+
++ Desire to get intellectual joy of doing some creative work
+
+4, Desire to be of service to society.
+
+5, Desire to get respectability.
+
+Scanned with CamScanner
+============================================================
+PAGE 7 of 447
+============================================================
+Jf Research Methodology and Meg
+Basics of
+
+Jic research, in addition to thea
+ofAvurvedicre
+
+ess of Ayurveda
+1 World wide suce
+
+Gina
+pomaion lures ina emai and sen mane
+4, For verification of the remedies mentioned in crete for haley dea, 1
+% the limitation of Ayurvedic Science as well as herbal drugs 2.1
+5 Toknow the lim oat
+es ch Student-
+1 The research student should bea scholar and logical thinker Re
+2. He/she shouldbe imaginative with highest integrity thats witing yo P= oho va
+3. He/she should be sincere to his work neue
+4. He’she should keep an optimistic approach ce
+According to Charaka the qualities ofa physcian/medical researcher areas - } and medicine
+©) ro faerat frgr eftereee fire | 79
+fi | fanctions)
+wed weqomeres 3 areata (a. a. 9/21) oe
+1, fae-Knowledge/full knowledge of scriptures F ‘ae
+2. Farr—Reasoning 9.31
+3. faara—faste faa Scientific knowledge (faa fireuzrert: oR) (Shuld pe
+: < te
+4. #if-Memory/calculative knowledge (sista aataferttera Fea a) Fe
+e 5. aera (Fates 8 act teAT) Repeated observation and experimentation 2.¢
+e 6.frm-(Fafren a5) Practical application pte
+J i A researcher (3H) having these qualities treat all the curable diseases, spon
+1 () Rar aft: anfgheercarea. feferera:| Itis the fou
+. a - 41
+Sores 1 (3. % 9/22) =
+Ira a — Complete knowledge of the scriptures De
+~ Pure mind Th
+15 aK 21 ~ Repeated observation (rem), sh
+An
+‘ving practical approach
+
+“@ $1 ETI ~ Capability to get suecess
+~ Company of renowned/Leamed seholars
+
+Scanned with CamScanner
+============================================================
+PAGE 8 of 447
+============================================================
+to Research,
+
+(iiiy ere —
+cachet spr tft
+afm (a.F8.8/86) ‘ave aire Ferree srrairore evinces sigan eae
+
+1, rehererensgrren — arr
+: : as Frja. ar Wt (Having complete knowledge of sriptures)
+‘geen fre il sea mr cat aTe (Having practical knowledge of
+
+treatment procedures)
+3. atei-Skillfull
+4. itei- Having purity
+
+‘farreeren— aii
+aA Faftieen a arpera sH aA are (Capable of treating the disease
+
+successflly)
+6. sR fatten § seep see a - .
+and medicine needed for the treatment) re
+
+7. wafgataeae an feat A eae B ge (Best integrity of sense organs and motor
+functions)
+
+8. wepfaaret—atr wai ah A sepa TA Te (Capable of understanding the nature of
+disease and the diseased person)
+
+9. afrafteren—sera ee deat & suai aA are BHA ATM, TAG THT Fs ws TT
+(Shuld have the proper knowledge of disease and its complications and its management)
+
+Steps used in Solving Research Problems-
+
+g the problem.
++ information about the problem from books, scientific journals and com-
+
+puter data.
++5. Form a hypothesis-A hypothesisisa suggested solution toa problem. Hypothesis is
+
+a proposed explanation | based on limited evidence, used as starting point for further investigation.
+
+It is the foundation of future study. E
+4. Test the hypothesis-One way to test the hypothesis is to doan. ‘experiment.
+
+5. Report the results-Scientists report their work in sceientific journals.
+
+Deffinition of the term Anusandhana-
+The terms Anusandhan (arate), Gaveshana: (rae), ‘Anveshana (3779), Paryeshana
+
+(aaa), Shodha (zit), are the synonyms ofthe word Research.
+
+Anusandhana (33507)
+cone eo TERA
+
+Scanned with CamScanner
+============================================================
+PAGE 9 of 447
+============================================================
+haanes of Kescarett Methodology andl Medical S
+
+ee
+
+si gre: ts aR (ira Fre ay
+
+ovaing t0P
+
+rhe study of cause and effect relationship betwe
+
+en dravya,
+rough * arifiable examin
+
+un
+arrival at final
+
+ions and Karma af
+
+Conclusion; 4
+
+must than 7
+fo follow i] search a sol
+a- Appropriate knowledge a
+So 3gUF means “To follow the appropriate knowledge™ @
+‘Thus to ink the interrupted ancient thoughts and to read jn between the bs
+hei »
+Anusandhana mess ca
+wa = Ht ar
+aaa wea
+a
+ard aru Hat Al Fae Hi BSA sees 21 ;
+Anusandhana can be defined as the establishment of cause-effect Telationship fg J
+servation or clinical trials. ca probes fi
+Anusandhanaisalso the establishment of cause-effect realtionship (ayn ay
+on the basis of modern parameters. ey
+fa / Synonyms of Anusandhana-
+1. ra 3. 7a
+4.709
+1, Anveshana (34901)-
+34-1 7 -Contineous
+WI FBH-Desire
+Desire to search
+mm = eRe aw ang sacha cam
+\ ofath
+nveshana can also be defined as-
+34 Contineous
+27"=Probing
+SoAnveshana is defin . -
+als . “T2Sto find the hidden facts on the basis of observa samag
+
+Scanned with CamScanner
+============================================================
+PAGE 10 of 447
+============================================================
+Introduction to Research
+"2 Payeshana (ea
+
+uft-From all dimensions
+Rte: to search, to achieve. Probi
+
+Parveshana is defined as a
+
+3. Gaveshana (ram)- é 8
+
+() RE: Fz: eau (seem)
+
+‘¥24- Sense organs
+
+UH Probing
+
+Gaveshana is defined as to search or to achieve with the help of sense organs.
+
+(iy Tene TR.
+
+Cow
+
+UH1-Probing
+Just as a shapherd probes for di
+probes for the hidden facts.
+
+4. Shodha/yira—
+Shodha is the process of revalidating the old facts on the basis of modern parameters.
+
+ippeared cows in the forest, similarly a researcher
+
+5. Khoja/ara-
+
+Khoja is defined as to find the truth about any fact or phenomenon.
+
+Sau wipe a at SI ae Ba B-
+
+(i) Sts Tea
+
+(i) sere a
+
+‘ais is OH and and gH is aa
+
+In other words we can say-
+
+(i) Gris observation/investigation/experimentation
+
+(ii) 7ere aT is discovery of new facts or re-establishment of old factsi-e., establishment
+ofa theory or solution toa problem.
+
+(wri-arm ae 1 fafa)
+
+The other terms used for Research in Ayurveda -
+
+aris earching nud 3
+ened to know the facts or to get the required information (Ashtanga
+
+samagraha)
+
+Scanned with CamScanner
+============================================================
+PAGE 11 of 447
+============================================================
+research Methodology and Medical Stat
+8 —hana- Searching,
+
+itho
+
+Experimentation o
+
+in the field of Ayurveda
+Need of Research in the field of Ay
+
+trodue
+
+1
+krama aft
+
+tives of Ayurvedic Re
+
+re
+
+Aims and Obj
+
++ Research aims at finding out new facts or varifying old facts, Whichis directedig :
+Aims of Ayurvedic Research-
+1 Desire of absolute knowledge-#el faa :
+2. Desire of better standard of living @9™
+3, Finding out the new facts or varification of the old facts,
+4. To follow the appropriate knowledge |
+Objectives of the Ayurvedic Research-
+1 Maintenance ofhealth and treatment of diseases the main objective ofa yung
+ergarea fren ater tare sats (1.31/43)
+2. Toinvestigat basic principles ofAyuveda and explain in modern temninology
+3. To study and understand specialities of Ayurveda and their utility
+i 4. To conduct clinical trials with integral approach considering Ayurvedic and modem should |
+e parameters,
+>! 5. To establish Ayurvedic mamagement in epidemics,
+6, To establish critical management of diseases.
+Tofind solutions for current problems like autoimmune diseases, sound & ipollaan
+etc
+& To study aetiology, pathogenesis of new diseases like AIDS, chickengunia, dengel
+find out Ayurvedic management cum
+
+9. To study the cause and eff
+fAyurvedic c
+
+relationship (r=R™ Bea) for the proper under
+
+oncepts,
+
+Inunderstanding Ayuvedi
+
+‘ence, some points may need eloboration, because mii)
+on or less clarification (STAT, 3A, Mate), some ms)
+) All these points can be made clear and understood by ineliga!
+techniques of expositions (77a) or scientific presentation
+
+times topics either have short d
+
+aise doubts (afereef
+
+Persons
+
+descript
+even
+
+With the help of
+
+Scanned with CamScanner
+============================================================
+PAGE 12 of 447
+============================================================
+re (sierafany
+
+right perspec
+
+12. To establish in
+
+Portance o
+krama after panchkarma a eh
+
+pathya-apathya in Ayurvedic treatment e g samsarjana
+
+13. Development of
+
+ew diagnostic tools:
+14. To study pt ace
+
+ae hey dy ph macologics Action of dif
+
+experimental pharmacology (animal study) by ry
+
+Aims & Objectives of
+
+‘and operative techniques.
+
+ferent Ayurvedic formulations withthe help of
+dio isotope ete
+
+Ayurvedic Drug Research-
+1. To standardize Ayurvedic raw drugs,
+
+2. To standaridize drug dose administration time.
+3. To standardize drug manufacturing process
+4. To standardize final products.
+5. To identify and standardize the contraversial (aera) drugs in Ayurveda.
+6. To formulate new drugs from Ayurvedic texts and prove their efficacy
+Aims & Objectives of Ayuvedic Literary Research-
+1. Collection of critical revised edition of available manuscript.
+2. Cataloguing of original manuscripts related to Ayuveda,
+3. Classification of the available ancient original sanskrit literature related to Ayuveda,
+4. The traditional facts and theories canbe re-examined and re-evaluated. Their validity
+should be re-established scientifically,
+5. To put forth practical applications of basic principles.
+Aims & Objectives of Clinical Research in Ayuryeda-
+1. To assess the results of different types of Ayuvedic treatements givenin classical texts.
+2. To search aetiological factors with Ayuvedic perspective for various diseases.
+aluation of Ayuvedic therapies on the basis of their effects and side effects
+
+3.B
+
+4, Conducting clinical trials with integral approach considering Ayurveda as well as mod-
+
+em parameters.
+
+Scanned with CamScanner
+============================================================
+PAGE 13 of 447
+============================================================
+General Guidelines ang
+
+Steps in Research Proce,
+
+|
+t
+|
+Methods of Rese:
+
+Research methods are the tools of research activity, Res ch methods may_
+salthse mos or ehnigues that reused fo-condicton fresh ay OMe
+i those methods which are used by the researcher duri B the course of studying hie,
+at h methods. Sea
+
+problem are termed as rese
+Research methods can be put into folhwoing three groups-
+|. The first goup of methods are concerned with the collection of data These may
+will beused where the data already available are not sufficient to arrive at the equired sol
+‘Are used for establish,
+
+2, The second group consists of those statistical techniques which
+ing relationship between the data and the unknown,
+3. The third group consists of those methods which are used to evaluate the accuracy
+results obtained
+There are mainly two types of methods which are commonly practicedin researches
+The two methods are basic approaches for searching out the facts-
+|. Inductivemethods 2. Deductive method.
+1. Inductive Method-
+
+The research worker starts his activity from the whole and arrives at the part, or staring
+m the total view ofa thing and reaching at its constituent. unit.
+Inductive appro:
+
+ach is concerned with the generation of new theory emerging frome
+husually use research question to narrow the scope ofthe study Thea
+n exploring new phenomenon or looking at previously researched phentt
+
+it perspective,
+
+Inductive approac
+usually focussed on
+enon froma differer
+
+Inductive approach
+cessitates th
+
+: rs ine
+aregenerally associated with qualitative research. Thisape ont
+is to begin with a completely open mind without any
+
+“calm is to generate a new theory based on the dat
+
+he research
+What will be found, T
+
+General Guide
+
+Gather
+(Speci
+2. Dee
+
+The de
+at testn
+
+others have de
+hypothesis tha
+
+Dedus
+emphasis is g
+
+Theo
+(Gen
+Eg
+Maje
+Min
+Con
+ie.
+Re
+Res
+understood
+
+steps that a
+logic behin
+
+wi
+consider t
+using a pai
+are capabl
+
+Scanned with CamScanner
+============================================================
+PAGE 14 of 447
+============================================================
+idelines and Steps in Research P;
+
+Gather data” Wea’
+
+> Look fi
+for patt
+(Specific level of focus) A
+
+NS —» Develop theory
+
+(Analysis) (General level of focus)
+
+2. Deductive Method.
+
+The deductive method of
+dof reser
+
+med at test archis reverse
+aimed at t thethcoron 1a esarcis reverse or oppo inductive approach, whi
+
+ly begins with a hypothesis. The researcher
+
+others have done, reads wl .
+
+i reads existing, \
+
+hypothesis that emer se theories, ts igs
+a
+
+Deductive approachis
+
+‘i movement froma more °
+eanphasisia gieldigeaad nent from a more general level to a more specific one. The
+
+ee creer Many scientific researches are of deductive type
+; size — Analyze data» Hypothesis supported or not
+
+co level of focus) (Analysis) (Special level of focus)
+g
+
+Major premise-All the dravya are panchabhautika -A
+
+Minor premise-Guduch isa dravya- B
+
+Conclusion-A-B=C
+
+i.e., Guduch is panchbhautika
+
+Research Methodology-
+Research methodology isa way to systematically solve the research problem. {t may be
+
+lerstood asa science of studying how research is done scientifically, Init westudy the various.
+
+und
++ in studying his research problem along with the
+
+steps that are generally adopted by a researcher
+logic behind them.
+
+When we talk of res
+1 logic behind the methods we use in con
+technique and why we
+ed either by the researcher himself or by others.
+
+dology gives the student the necessary training in-
+
+search methodology we not only talk of the: research methods but also
+text of research study and explain why we are
+
+consider the
+arenot using others, so that reaearch results
+
+using a particular method of
+are capable of being evaluat
+The study of research metho
+
+«. Gathering material and arranging them,
+tion in the field work when required,
+
+ii, Participat
+i, Trainingin techniques for the collection of data ap)
+
+iv. use of statistics, questionnaries and controlled experimel
+
+evidence, sorting it out and interpretting it. ne
+v. Inrecording evidence, sorting it out and interpretting it,
+
+ypropriate to particular problems,
+sntation and v. in recording
+
+Scanned with CamScanner
+============================================================
+PAGE 15 of 447
+============================================================
+ch Methodology and Medical S¢
+
+ics of
+
+Bas
+
+nce of Resea
+
+for A;
+Ur ve¢
+ch Methodology. Seda,
+Imports Jedge of research mehtodology provides good tr
+
+ng Gem
+1, The kn ables him to do better research. It helps him to develon ges 10 =
+h worker and ene fn erve the field objectively “eilina ig
+ain ‘mind’ to observe ‘
+ora ‘Bent of ; Jpful in various fields such as scientific research, 8oVvernmey ; task to|
+2 I ise mmunity development and social work where Persons are
+adoinist es ieckuate and use research results for action, el
+oie > look at things in life objectively,
+5 It provides tools t0 |
+4. It helps the consumer of research results to evaluate them and enables him ro
+rational decisions |
+Steps of Research Process- |
+Research process consists of series of actions or steps necessary to fective |
+out research and the desired sequencing of these steps. Nycam |
+The steps which should be followed in conducting research are as follows.
+1. Selection or formulating the research problem
+2. Literature review crite
+3. Formulation of hypothesis
+4. Defining general and specific objectives =a
+le
+5. Research design preparation. pr
+6. Sample design determination
+7. Collection of data whe
+8. Execution of the project
+a ana
+9. Hypothesis testing pro
+10. Preparation of the report or thesis, me
+1. Selection of Research Problem and Defining it-
+A research Problem, in general, refers to some difficulty which a researcher expet-
+oni ih cortex of ether a theoritical or practical situation and wants to obtain esti
+ion for the same. Thare are t gar
+"the same. Thare are two types of research problems-
+|. The problem which relate to states of nature id
+The proble ; :
+ae Problem which relate to relationship between the variables. : hit
+ne basic things whic in ea i g 3
+es "hich should be kept in mind while selecting a problem a8 |
+') The particular Tesearch mu: S
+tiely new con,
+
+St add in the knowledge. If it is not going oprovie™ E
+Study should be able to varify the old knowledge.
+
+cept, at least the
+
+Scanned with CamScanner

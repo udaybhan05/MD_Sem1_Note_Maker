@@ -1,0 +1,502 @@
+# CHUNK 24/53 — Pages 346 to 360
+
+============================================================
+PAGE 346 of 785
+============================================================
+lology & Biostatistics 321
+Head echt 81 saree & fore, sitrwal qualitative Sera Arata arate
+RO isp He ee Z, wafs quantitative Ser careea Afera FAA ara Gerrers
+Ferg sueitn fear ST aap A iser at ea Ka a vega HA % fre aferansit,
+ms 8 Te HecAye et €1 Line graphs a bar charts #1 SeAHT BAEK trends
+fear sat 2, fra a datasets et agri ara Bt area 21 Ser yeqa HA
+frat & fae descriptive, inferential, a1 regression analysis methods
+HAH, Sera career giles sik fateacen Pola aa F errs ah
+
+analysis, and interpretation of data are crucial steps in the research
+w data to be transformed into actionable insights. Each presentation
+» graphical, or diagrammatic—offers unique strengths depending
+nd the objectives of the research. By carefully choosing the right
+researchers can effectively communicate their findings, while
+ughtful interpretation help to ensure that these findings lead to
+advancements.
+============================================================
+PAGE 347 of 785
+============================================================
+i |
+
+320 Fundamentals of Stati Stcg
+2. Inferential Analysis
+Inferential analysis uses statistical methods to make generalizations a}
+
+larger population based on a sample. It helps researchers determine wheth
+results observed in the sample are likely to apply to the entire population.
+
+Out a
+€F the
+
+Example: In a clinical trial testing a new diabetes medication, inferential analysig
+i might be used to determine whether the medication significantly lowers blood Sugar
+levels compared to a placebo. Through hypothesis testing, researchers can conclude
+whether the effect is statistically significant or a result of random chance.
+Regression Analysis
+Regression analysis is used to explore relationships between variables, fo;
+_ instance, it can help researchers understand how one variable (e.g., diet or exercise)
+_ affects another variable (e.g., blood pressure or cholesterol levels).
+
+Example: A regression analysis might be conducted to explore how factors like age,
+weight, and cholesterol levels influence the risk of developing heart disease. This
+___ helps predict the likelihood of disease based on individual risk factors. Details of data
+____ analysis techniques and tools are explained in coming chapters.
+
+by
+
+isa alyzed, researchers need to interpret the results to provide meaningfil
+interpretation involves explaining the significance of the findings.
+
+align with existing research, and offering recommendations for
+ture studies. —
+
+lyzing data from a clinical trial, researchers may conclude that
+
+'y improves survival rates for patients with advanced-stage cance!
+
+es critical insights into the efficacy of the treatment and guides
+
+le, in qualitative research, data interpretation focuses °”
+terns in non-numerical data. For example, interviews with
+urgery might reveal common emotional challenges, which ‘”
+patient care and support systems. For instance, patients ™
+of isolation or anxiety during recovery, leading '
+
+1 support programs, such as counseling services or pect supp?
+ng patient well-being, -_
+sn erat ie Fata ae 3 re see Aa art
+ve AI quantitative % wa 4 arfigna fee ot aepaT &, at ga TAK
+Mt HT AOA HLA @ AT STC WI A ATT ST Ta Bl Qualitative 3214 af“
+4  fearfa Stef te —erearerras Srftat entre at, wate quantitative 8e#™
+
+— |
+============================================================
+PAGE 348 of 785
+============================================================
+Research Methodology & Biostatistics : 325
+
+maa Spe SN CoH Tacael wyfter ura & aif a Ser a orale aa SF ae sraatoll aa
+seam ier STH SAI aries We Hd Z| Nominal Beet aaa Aa Sa 2, TH Sa aH
+faire Afra A rfiga Src, Fa cH wenn, fret feet sere ar spA AMT la! FAH BTS, Ordinal
+eral Sal Hl Us fasts son A te aa 2, FA hat ea, ares ae tat & Sha staat Bt Ars a3
+afte fereqa ferrets & fer, Interval Beat SaaA Sten 8, Sh at & Sta Ga Stata Tar er 2,
+3a aferaa 4 aM, etetifes geet eH areafaes yx fig wat alati Gad Bik, Ratio Sha a act
+Gea HAT ME HLT @ sles UH Te Ys fig sft ater 2, st eeeaisit wi Sar & sta aqua
+Faas FA 8, SS so A Sas! gt ah ara Sheil ar eile Fi ww fale cama 2, Shae
+risa een? Sah ads wr a aia, faveata sit caren feat Ta
+
+After understanding how data can be measured through different scales, it is important to
+
+iia Can have fractional values
+nd Can be any measurable value
+el Can vary continuously
+
+an only take specific, distinct values. They are
+
+a7
+
+day is a discrete variable because you can't
+============================================================
+PAGE 349 of 785
+============================================================
+SY
+
+324
+
+Examples:
+
+q + Temperature measured in Celsius or Fahrenheit. The difference between 29°¢ a
+
+30°C is the same as between 30°C and 40°C, but 0°C does not mean "a
+temperature."
+
++ IQscores in psychological assessments. The difference between IQ scores of 100 a,
+
+110 is the same as between 110 and 120, but an IQ of 0 is not an absencg P
+
+intelligence.
+
+: Interval Data Examples
+_ Temperature (Celsius/Fahrenheit)
+
+Fundamentals of Statisg
+es
+
+Measurement
+
+Environmental
+
+Psychological
+
+Educational
+
+have a true zero. Ratio scales, on the other hand, not only provide meaningful intervals but
+rporate an absolute zero, making them the most versatile for data measurement.
+
+ight, and dosage of medications are examples of rati0 sat
+of 80 kg is twice as much as 40 kg, and a blood pressu* of!
+
+Measurement
+
+Medical j
+
+inf
+
+| plays a unique role in research, with nominal scales ai i
+scales allowing for detailed, numerical analysis. 1" ac
+
+the data at hand, ensuring that researchers ca” ace
+
+id
+============================================================
+PAGE 350 of 785
+============================================================
+lethodology & Biostatistics 323
+
+nominal because they simply name or label the type of insurance without
+
+plying any rank or order,
+
+od type classification (A, B, AB, O) is anominal scale. One type is not "better" or
+an
+
+Sociological
+Demographic
+
+¢ is useful for categorizing data without any inherent order, there
+d to go beyond simple classification. This is where the ordinal scale
+ot only categorizes data but also ranks them ina specific order.
+
+sU rvey asking patients to rate their pain on a scale of "none," "mild,"
+
+ere." While "severe" pain is clearly more than "moderate," we
+I, Stage II, Stage III, Stage IV) is an ordinal scale. While
+ced than Stage III, the gap between the stages isn't
+
+Sociological
+
+cales provide an order, they lack precise distance between
+addresses this by offering consistent and measurable
+‘or more detailed data analysis,
+
+only ranks data but also ensures that the intervals between
+d measurable. However, the interval scale lacks a true zero point,
+ply the absence of the variable.
+============================================================
+PAGE 351 of 785
+============================================================
+a |
+
+328
+
+Type of Variable
+
+Confounding Variable
+
+Fundamentals of Stati
+ey
+
+Example
+
+Age in a cholesterol study
+Confounding Variable
+
+Diet in a weight loss Study
+
+To account for confounding factors, researchers often rely on controlled ya
+These are the factors that are kept constant throughout the study, ensuring that any ch,
+lependent variable are due to the independent variable.
+
+Controlled Variables
+: trolled variable (also known as a control variable) is a factor that Tesearche,
+
+ent it from affecting the dependent variable. By controlling cert
+} late the effect of the independent variable on the dependey
+
+Table,
+AN ges i
+
+might control for variables like diet, exercise, an
+'t influence the outcome.
+
+_ Example
+
+in a cholesterol study
+============================================================
+PAGE 352 of 785
+============================================================
+h Methodology & Biostatistics 327
+11.2. Independent Variables
+es The independent variable is the factor that researchers manipulate or control to
+4 e its effect on the dependent variable. It is the "cause" in the cause-and-effect
+ionship, determining the changes observed in the dependent variable.
+
+onyms: Predictor variable, Manipulated variable, Input variable
+
+‘The dosage of the drug administered in a cholesterol-lowering study is the
+independent variable. Researchers can control and vary the dosage to see how it
+
+cholesterol levels.
+nastudy examining different teaching methods, the independent variable might be
+
+r e type of teaching method used (e.g., traditional lecture vs. interactive learning) to
+serve its effect on student performance.
+
+Example
+
+Dosage of drug administered
+
+Type of diet in a weight loss study
+
+ble is that variable which influences both the dependent and
+_a false impression of the relationship between them. In
+bles can lead to incorrect conclusions if not properly
+
+overlooked but play a crucial role in research
+alse association between the independent and
+conclusions. Properly identifying and controlling
+cts are truly due to the independent variable.
+
+dosage, age could be a confounding
+higher cholesterol levels, which could
+Ir,
+
+n weight loss, diet can be a confounding
+same amount, differing diets could
+============================================================
+PAGE 353 of 785
+============================================================
+>|
+
+326 Fundamental, of
+A ae als Of Ss
+* The number of surgeries a patient has undergone 1s discrete because it', coun
+whole numbers (e.g., 1,2, or 3 surgeries). edi
+
+Description
+
+Countable in whole numbers
+
+Countable in integers
+
+It is crucial to understand whether variables are continuous or discrete, ag ti
+determines the appropriate statistical methods. Continuous variables can take a wide ran,
+of values, while discrete ones are restricted to specific numbers.Both require differs
+approaches when analyzing data.
+
+In scientific research, particularly in fields like medicine, identifying q,
+understanding dependent and independent variables is key to properly designiy
+experiments and analyzing results. These variables represent the cause-and-efizy
+relationships that researchers aim to explore, and they help in distinguishing between what
+_ being controlled and what is being measured.
+
+endent Variables
+
+pendent variable is the outcome or response that researchers measure ina
+"dependent" because its value depends on the influence of ott
+the independent variable(s). In medical research, the depend!
+the effect ofa treatment, intervention, or condition ona patient.
+
+amount of weight lost over time is the depend
+
+is . . 0
+various independent factors, like the type of diet
+
+Example
+
+Cholesterol level after treatme!
+
+Weight loss after a diet progta™
+============================================================
+PAGE 354 of 785
+============================================================
+hodology & Biostatistics
+
+Sel apfe & sree ue fhe wea at seers # <infsa ren on ae BI
+el AR a aefispea Ss A wy a Ser vega Hell 2, stan Ba ae & fre sage
+S s Sel wt He F nfs sett &, st as Set Az six continuous
+rae Set 81 Geet at, Discrete series Tra Ser fagait at arate frac
+Te Se SAT TT Sra Haase eae
+============================================================
+PAGE 355 of 785
+============================================================
+330 :
+ati
+
+Independent variables % ata % daa a facpa at Hehe €, fared mete Peart Paral a
+tect 21 Controlled variables #t fer var aren & aif ae Basia Fae ST A FH By my
+3aa Independent variables % HN EI % @| $4 variables amt are eas Bt are, Ne
+
+Batre Ba aati, aster Ber fareetoor ake Sta weit a Sares & fore sreaktres recaph g, be
+
+Data in statistics can be represented in various forms. Understanding how me
+
+organized is crucial for applying appropriate statistical methods. i
+
+1, Simple Series
+
+‘ _Asimple series consists of raw data listed in its original form without BTOUping
+rganizing into intervals. It shows individual values clearly and is typically useq vie
+
+slood pressure readings are grouped into rangesl
+and so on. ;
+
+TPpwicns
+
+Ht StL
+
+ontiu™
+
+/ 10 patients can be grouped into dis?
+============================================================
+PAGE 356 of 785
+============================================================
+Research Methodology & Biostatistics 329
+3. Confounding Variable:
+
+© Patients' diet could influence blood sugar levels regardless of the
+medication. For example, a high-sugar diet might raise blood sugar levels,
+affecting the study results. Researchers need to control or account for this to
+get accurate results.
+
+. Controlled Variable:
+‘© The physical activity levels of the patients. If physical activity affects blood
+
+sugar levels, researchers would want to keep it constant across all patient
+groups to ensure it doesn't interfere with the study's outcome.
+
+Description Example
+
+The variable that is
+manipulated or controlled.
+
+Dosage of diabetes
+medication
+
+The outcome or response
+
+Blood sugar levels
+measured in the experiment.
+
+after treatment
+
+xternal factor that affects
+1 the independent and
+lependent variables.
+
+Diet affecting blood
+sugar levels
+
+dentification and control of confounding
+esearch, where patient outcomes can be
+
+7 wet fare mm, dt Dependent 3k
+============================================================
+PAGE 357 of 785
+============================================================
+an
+
+334 Fundamental, ee
+Advantages: "ti
+¢ Easy to compute and understand.
+* Takes all values into account, making it a representative measure for datase
+a symmetric distribution. ts
+_ Disadvantages:
+eavily influenced by outliers, making it less reliable for skewed distribys;
+n not be applied to categorical data. om
+
+Wit
+
+he age of 10 research subjects as (in years): 24, 25,27, 24, 25,29, 24,94 >,
+ervations & divide by total number of observations. a
+ms: 24+25 +274+244254+29+24+24+28+28=258
+
+= 10 Rr aceses:
+
+afi
+36
+48
+
+52
+144
+230
+
+Ra = 5
+============================================================
+PAGE 358 of 785
+============================================================
+Methodology & Biostatistics 333
+ion of trends, supporting decisions about treatments or understanding the overall
+
+f a patient population. Now, let's explore how these simple tools can significantly
+data interpretation.
+three most common measures of central tendency are Mean, Median, and
+
+(also known as the average) is the most widely used measure of central tendency.
+
+hmetic Mean: The simple average of values.
+etric Mean: The n” root of the product of the values (useful for rates of
+
+ple average of a dataset. It is calculated by summing all the values in the
+by the total number of values.
+
+dividual value in the dataset,
+‘of observations.
+
+mean is sensitive to outliers (extreme values) because every value in
+ntributes equally to the mean,
+
+nced point around which the data tends to cluster, making ita central
+symmetrical distributions.
+
+most all fields of research where a general trend or central value is required.
+ly useful in economics, social sciences, and daily life statistics like income,
+============================================================
+PAGE 359 of 785
+============================================================
+Measures of Central
+
+values tend to cluster. These measures provide insight into patterns and
+eful for decision-making in medical and research fields. Let
+routine example.
+
+ician managing patients in a busy hospital setting. Every day, 40%
+different symptoms, ages, and medical histories. One day, the 20!"
+alth of the patients — not just individually, but collective!
+ssure, others have low, and many fall somewhe*"
+ere most of the patients’ numbers fall, allow"? io
+
+at
+met! ;
+view ol
+
+data individually, a question arises:
+point or an overall trend in their health
+a becomes apparent, enabling a broade
+
+; ‘
+idency is applied. Just as finding @ comm
+
+easures of central tendency—like
+1 any set of numbers. These tools en4
+
+ple th?
+============================================================
+PAGE 360 of 785
+============================================================
+337
+
+ly the data should be arranged in ascending order:
+4,55, 68,68 ;
+ations, n is 11, whichis odd.
+
+Resize +
+
+18): 24,35, 47, 19,26, 39, 44, 48, 39, 28:
+e arranged in ascending order:

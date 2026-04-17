@@ -1,0 +1,716 @@
+# CHUNK 11/53 — Pages 151 to 165
+
+============================================================
+PAGE 151 of 785
+============================================================
+128 Research Types Pay 1
+Characteristics of Focus Groups
+1. Small Group Size:
+Focus groups typically consist of 6-12 participants. This size allows for meaningfiy|
+interaction while ensuring that everyone has the opportunity to contribute.
+2. Moderated Discussion:
+A skilled moderator facilitates the discussion, asking open-ended questions and
+guiding the conversation to ensure all participants share their thoughts. The
+moderator also manages group dynamics, preventing dominant personalities from
+monopolizing the conversation and encouraging quieter members to speak up.
+3. Interactive:
+The group format allows participants to interact with one another. They can agree or
+disagree, build on each other's ideas, or challenge viewpoints, leading to a richer and
+more dynamic discussion.
+4. Qualitative Data:
+Focus groups collect qualitative, rather than quantitative, data. The goal is to explore
+the “why” behind opinions and behaviors, providing deeper insights into the
+participants! perspectives.
+5. Flexibility:
+Focus groups allow for flexibility in the discussion. While there is a set of planned
+questions, the moderator can explore new themes or topics that emerge organically
+during the conversation.
+Scope of Focus Groups
+
+Focus groups are most effective when:
+
+Exploratory Research is Needed:
+
+When researchers want to explore new ideas or concepts and are unsure of the
+potential outcomes. Focus groups help generate hypotheses, which can later be
+tested through quantitative methods.
+Understanding Group Dynamics;
+
+When the goal is to understand how individuals influence each other's opinions or
+behavior in a group setting, This is especially useful in marketing or social science
+research where peer influence is important,
+
+Collecting In-Depth Qualitative Data:
+If the research question involves understanding the “why” behind opinions of
+
+decisions, focus groups provide a more nuanced understanding than surveys of
+structured interviews.
+============================================================
+PAGE 152 of 785
+============================================================
+Research Methodology & Biostatistics ie
+2. Active Listening:
+
+The interviewer should listen carefully to the respondent's answers, showing interest
+through body language (in face-to-face interviews) or verbal prompts (in phone or
+online interviews). Active listening also allows the interviewer to pick up on points
+that require follow-up.
+
+3. Probing for Depth:
+
+In qualitative interviews, probing is crucial for gaining deeper insights. Interviewers
+should ask follow-up questions to encourage respondents to elaborate on their initial
+answers.
+
+4. Avoiding Leading Questions:
+
+It's essential that interviewers avoid asking leading or biased questions that might
+influence the respondent's answer. Neutral phrasing encourages more honest and
+authentic responses.
+
+5. Recording and Note-Taking:
+
+With the respondent's permission, interviews can be recorded (especially in online or
+face-to-face settings). This ensures that no data is lost and allows the interviewer to
+focus fully on the conversation rather than note-taking.
+
+Interviews are one of the most effective and versatile methods for collecting rich,
+detailed data. With various formats—including structured, semi-structured, and
+unstructured—interviews can be adapted to fit the research context and objectives. Whether
+conducted face-to-face, over the phone, or online, interviews allow researchers to gain
+deeper insights into respondents' thoughts, behaviors, and experiences.
+
+A focus group is a qualitative research method that involves gathering a small group
+ofpeople (typically 6-12 participants) to discuss specific topics or questions in an interactive
+setting. These discussions are guided by a skilled moderator, whose role is to facilitate
+conversation, encourage participation, and ensure that the group stays focused on the
+Tesearch objectives. Focus groups are primarily used in exploratory research to uncover
+Opinions, attitudes, behaviors, and insights that may not emerge in one-on-one interviews or
+Surveys.
+
+Unlike surveys, which are structured and typically quantitative, focus groups aim to
+collect qualitative data through group interaction, Participants often respond to open-ended
+questions, engage with each other's ideas, and provide more nuanced answers. The group
+Setting encourages participants to express their thoughts freely, often leading to spontaneous
+insights that may not surface ina structured survey or individual interview.
+============================================================
+PAGE 153 of 785
+============================================================
+126
+
+Research Types Part |
+Example:
+In academic research, a professor might conduct online interviews with internationa]
+students to understand their challenges in adapting to a new educational system. The
+convenience of online interviews enables the professor to speak with students from
+multiple countries.
+
+. Email Interviews
+
+An email interview involves the respondent answering a series of written questions
+at their own pace, with responses sent back via email. This format is often used when
+real-time communication isn't necessary, or when the respondent requires more time
+to formulate their answers.
+
+Advantages:
+
+O Respondent Flexibility: Respondents have the flexibility to answer
+questions at their convenience and in more detail, providing thoughtful
+responses.
+
+O No Scheduling Conflicts: Unlike real-time interviews, there's no need to
+coordinate availability for both parties, making email interviews easier to
+arrange.
+
+Disadvantages:
+
+O Lack of Interaction: Email interviews lack real-time interaction, which
+means there's no opportunity for the interviewer to ask follow-up questions
+immediately.
+
+O Delayed Responses: Email interviews can take longer to complete due to the
+asynchronous nature of communication.
+
+Example:
+
+A researcher conducting research on vaccination trends may use email interviews to
+gather insights from multiple pharmacies. The pharmacies have time to reflect on
+
+their answers and provide detailed responses, which can later be quoted in the
+researcher's report.
+
+Interviewing Techniques and Best Practices
+
+Regardless of the type of interview, there are several techniques that interviewers can use to
+ensure they gather high-quality data:
+
+1. Building Rapport:
+
+Establishing a good rapport with the respondent is essential to making them feel
+comfortable and open in their responses. A friendly, respectful, and non-judgmental
+tone encourages honesty.
+============================================================
+PAGE 154 of 785
+============================================================
+Research Methodology & Biostatistics :
+
+Probing for More Detail: If a participant's response is vague or unclear, the
+moderator may ask follow-up questions to probe for more detailed answers.
+
+Maintaining Neutrality: The moderator must remain neutral throughout the
+discussion, avoiding any indication of agreement or disagreement with participants’
+responses.
+
+Encouraging Interaction: While the moderator guides the conversation, they
+
+should also encourage participants to respond to each other, fostering a lively and
+interactive discussion.
+
+Steps to Conducting a Focus Group
+
+Conducting a focus group involves several key steps to ensure that the session runs smoothly
+and yields valuable data:
+
+a
+
+Defining Objectives:
+
+Clearly define the research objectives. What are you trying to learn from the focus
+group? What specific topics or questions need to be addressed?
+
+Recruiting Participants:
+
+Identify and recruit participants who fit the target demographic for the study.
+Recruitment can be done through phone calls, emails, or social media platforms.
+Preparing Discussion Guide:
+
+Develop a discussion guide that outlines the key topics and questions to be covered
+during the session. This guide helps the moderator stay on track while allowing for
+flexibility.
+
+Setting Up the Environment:
+
+For in-person focus groups, ensure that the physical environment is comfortable,
+with seating arranged in a way that facilitates open communication. For online focus
+groups, ensure that all participants are familiar with the technology and that there are
+no connectivity issues.
+
+- Conducting the Session:
+
+During the session, the moderator introduces the topic, asks questions, encourages
+participation, and keeps the conversation focused on the objectives, The session is
+
+usually recorded for later analysis.
+
+_ Analyzing the Data:
+
+After the focus group, the data is transcribed and analyzed, Researchers look for
+
+_ patterns, themes, and insights that emerge from the discussion,
+
+Reporting the Findings:
+The final step is to compile the findings into a report, summarizing the key insights
+============================================================
+PAGE 155 of 785
+============================================================
+130
+
+Research Types Part |
+
+Challenges of Focus Groups
+
+Despite their advantages, focus groups also have several limitations that researchers
+
+need to consider:
+
+Ae
+
+Groupthink:
+
+Groupthink occurs when participants stick to the dominant opinion in the group,
+suppressing their own thoughts or ideas. This can lead to biased or incomplete data,
+as some participants may feel pressure to agree with others.
+
+Dominant Participants:
+
+In some cases, one or two individuals may dominate the discussion, overshadowing
+quieter participants who may have valuable insights. A skilled moderator is essential
+for managing group dynamics and ensuring everyone's voice is heard.
+
+Limited Generalizability:
+
+Focus groups usually involve a small number of participants, which limits the ability
+to generalize findings to a broader population. While focus groups provide deep
+insights, the results are not statistically representative of the larger population.
+
+Logistical Complexity:
+
+Organizing focus groups can be logistically challenging. Researchers must recruit
+participants, arrange a suitable venue (or virtual platform), and schedule a time that
+works for all participants. In addition, it can be difficult to ensure that the group is
+diverse and representative.
+
+. Moderator Bias:
+
+The role of the moderator is critical to the success of a focus group. However, if the
+moderator inadvertently leads the conversation or influences participants’ responses,
+itcan introduce bias into the data.
+
+The success of a focus group largely depends on the moderator. An effective
+
+moderator is skilled at facilitating discussion, managing group dynamics, and ensuring that
+the conversation remains productive and focused.
+
+Key responsibilities of the moderator include:
+
+* Asking Open-Ended Questions: Open-ended questions encourage participants t0
+
+elaborate on their answers, providing deeper insights.
+
+Managing Group Dynamics; The moderator must ensure that all participants hav¢
+the opportunity to speak, preventing dominant individuals from monopolizing th¢
+conversation,
+============================================================
+PAGE 156 of 785
+============================================================
+Research Methodology & Biostatistics 109
+
+Testing New Products, Concepts, or Services:
+
+In product development, companies often use focus groups to gather feedback on
+new products, services, or advertisements before they go to market. The interactive
+nature of focus groups allows researchers to observe real-time reactions and
+discussions among participants.
+
+Benefits of Focus Groups
+
+Focus groups offer several unique advantages compared to other research methods,
+
+especially when the objective is to explore complex topics or gain deep insights into
+consumer behavior, patient experiences, or user satisfaction.
+
+gy
+
+" may feel more willing to ope?
+
+Rich, In-Depth Data:
+
+Focus groups allow for the collection of detailed qualitative data. The open-ended
+nature of the discussions enables participants to explain their thoughts and feelings in
+their own words, providing deeper insights into their motivations, beliefs, and
+behaviors.
+
+Group Interaction:
+
+One of the key strengths of focus groups is the interaction between participants.
+Group dynamics often lead to richer discussions, as participants build on each other's
+ideas, challenge opinions, or offer contrasting perspectives. This interaction often
+results in the generation of new insights that wouldn't emerge in one-on-one
+
+interviews.
+Flexibility and Adaptability:
+While the moderator has a set of topics or questions to cover, the flexibility of focus
+
+groups allows for the exploration of new ideas that emerge during the discussion. If
+
+an unexpected issue or theme arises, the moderator can pursue it, adding depth and
+
+breadth to the research findings.
+
+Efficiency:
+
+jvidual interviews, focus groups can be more time-efficient.
+are gathered in a single session, making focus groups a
+collect rich data from several participants simultaneously.
+
+Compared to ind
+Multiple perspectives
+relatively quick way to
+
+Social Context:
+
+occur in a social setting, participants often feel more comfortable
+This is particularly useful for sensitive topics, where participants
+up when they see that others share similar experiences
+
+Since focus groups
+sharing their views.
+
+Or opinions.
+============================================================
+PAGE 157 of 785
+============================================================
+134 Research Types Part |
+
+© 5. Reporting
+© Descriptive Summaries: Providing detailed descriptions of the theme
+supported by direct quotes from participants. This adds richness and depth ‘
+the findings.
+
+» Example: Including quotes like "I feel overwhelmed balancing m
+: va att H 43 y
+job and studies" to illustrate the theme of "time managemen
+challenges."
+
+« Visual Representations: Using visual aids like charts, diagrams, ang
+mind maps to represent the relationships between themes.
+
+© Contextualization: Placing the findings within the broader context of
+existing research and theory. Discuss how the findings confirm, contradict, or
+expand upon previous studies.
+
+» Example: Comparing your findings on student stress with existing
+literature on the topic to show how your study contributes new
+insights.
+
+Examples of Qualitative Data Analysis Methods
+1. Thematic Analysis
+O Amethod for identifying, analyzing, and reporting patterns (themes) within
+data. It minimally organizes and describes your data set in (rich) detail.
+O Example: Analyzing interview data to find themes about students’
+experiences with remote learning.
+
+2. Content Analysis
+O A systematic coding and categorizing approach used for exploring larg¢
+amounts of textual information to determine trends and patterns of words
+used, their frequency, their relationships, and the structures and discourses of
+communication.
+© Example: Examining social media posts to understand doctor's sentiment 0”
+anew NCISM Policy.
+3. Narrative Analysis
+
+fe) Focuses on the stories people tell and how these stories are constructed. It
+examines the context and structure of narratives to understand the meaninz
+making process,
+
+(e) Example: Analyzing patient stories t T
+| ug A
+0 unde stand their ourmey thro
+============================================================
+PAGE 158 of 785
+============================================================
+Research Methodology & Biostatistics
+2. Coding
+
+133
+
+© Initial Coding: It is breaking down of the data into manageable segments
+and assign codes to each segment. Codes are labels that describe the content
+ormeaning of the segments.
+
+« Example: If studying student stress, codes might include "academic
+pressure," "time management," "family expectations," etc.
+
+© Focused Coding: Refineing and consolidating codes. Some initial codes
+may be combined or discarded if they are not relevant.
+
+= Example: Combining "academic pressure" and "exam stress" into a
+single code if they are frequently mentioned together.
+
+3. Theme Development
+
+© Identifying Themes: Includes grouping similar codes together to form
+broader themes. Themes represent patterns in the data that are significant to
+the research question.
+
+= Example: Grouping "academic pressure,” "time management,"and
+"family expectations" under a broader theme of "sources of student
+stress."
+
+© Reviewing Themes: Ensures that themes accurately reflect the data. This
+may involve revisiting the data to verify that the themes are comprehensive
+and consistent.
+
+© Defining and Naming Themes: Clearly defining what each theme
+represents and give them descriptive names.
+
+« Example: "Academic Challenges" for themes related to schoolwork
+stressors.
+
+4. Data Interpretation
+
+© Analyzing Relationships: Exploring how themes and codes relate to each
+other. Identify any patterns, connections, or differences within the data.
+
+« Example: Examining how "time management" issues vary between
+students with part-time jobs and those without.
+
+© Drawing Conclusions: Synthesizing the themes and their relationships to
+answer the research question. Highlighting key findings and their
+implications.
+
+» Example: Concluding that time management is a significant factor in
+student stress, particularly for those balancing work and study.
+============================================================
+PAGE 159 of 785
+============================================================
+132 f Research Types Part |
+from the focus group. This report helps inform decision-making, whether in Produc,
+development, marketing strategies, or policy creation.
+
+Focus groups are a powerful tool for gathering rich, qualitative data that provides deepe
+insights into people's opinions, attitudes, and behaviors. They are especially usefy| ff
+exploratory research, product development, and understanding group dynamics. By
+facilitating interactive discussions in a small group setting, focus groups offer a unique
+perspective that cannot be captured through individual interviews or surveys alone.
+
+However, focus groups also come with challenges, such as managing groupthink
+dealing with dominant personalities, and ensuring that the findings are generalizable, To
+maximize the value ofa focus group, researchers must carefully plan the session, recruit the
+right participants, and employ skilled moderators who can guide the discussion while
+allowing natural conversation to flow.
+
+adem HOR Us AUTH BIS Seat a TA aft ate Fale @, fare Sex woh Fait ame §
+Saas ae fafa fava ee orrart wH FET a ga aftr a sea al TESTS TTS FT, BIH
+seq Sak SA, TART HEM, Se aS HEM, FIRTTT HEA ai aRomat at Rafer per afte 3)
+saan sea aoa, faeries, zig-aaaaet a defanriers at Aad &, Hl ala & Seay
+Saale ee Bl ores atte Ser fergetor & fer ferret, ifn, frsa—aepra Hk are i A
+sa crea Brat sat 2 aie artes Peat Rare ar ae! $et4, Uh HET Ser He fats Ts,
+afaa, aqeh_ceiefra ar areca 6a Bee ara ETA shee SI FAH aati, Brena Gg, fred ws
+sister gn sal ar rarer Pear ara 2 Bare WAH TUM Sel CHA HUA |
+
+Analysing qualitative research data involves a series of systematic steps to ensure
+that the data is interpreted accurately and meaningfully. The goal is to identify patterns.
+themes, and insights that can answer the research questions.
+
+Steps in Qualitative Data Analysis
+1. Data Preparation
+© Transcription: It involves converting audio or video recordings °
+interviews, focus groups, and observations into written text. This step
+ensures that the data is ina format suitable for analysis.
+° Data Familiarization; It includes reading through the transcriptio"™
+multiple times to become thoroughly familiar with the content.
+
+I
+============================================================
+PAGE 160 of 785
+============================================================
+Bias in Research trials:
+
+Bias in research can significantly impact the v li¢
+Understanding these concepts is crucial for designing
+results accurately.
+
+1. Selection Bias
+
+Oo Definition: Selection bias oceurs when there yo a
+
+samples.
+O Stage of Trial: Design/Participant Selection
+
+O Example: If participants are allowed to self-select into treatment
+those who believe strongly in the intervention may choose the treatment g
+
+creating a skewed sample. ble
+
+O Impact: This bias can limit the generalizability of the findings, as the sap ma
+not represent the broader population. :
+
+2. Allocation Bias
+
+O Definition: Allocation bias is similar to selection bias but specifically refers to
+imbalances in how participants are assigned to intervention groups, often due to
+improper randomization techniques,
+
+O Stage of Trial: Design/Randomization
+
+O Example: Ifa trial uses predictable patterns (like assigning every other participant to
+the treatment group), researchers might subconsciously assign healthier participants
+
+to one group, skewing results,
+============================================================
+PAGE 161 of 785
+============================================================
+d controlled
+============================================================
+PAGE 162 of 785
+============================================================
+Research Methodology & Biostatistics 135
+4. Grounded Theory
+© Amethod in which theory is developed inductively from a corpus of data. It
+involves continuous interplay between data collection and analysis.
+© Example: Developing a theory on teacher resilience based on interview data
+with teachers.
+5. Discourse Analysis
+© Examines how language is used in texts and contexts. It looks at how
+discourse is shaped by relationships between participants, and how it
+influences social interactions.
+© Example: Analyzing political speeches on healthcare to understand how
+language shapes public opinion.
+Qualitative data analysis is a meticulous process that involves coding, theme
+development, and interpretation to draw meaningful insights from data. Each method offers
+
+unigue strengths and can be chosen based on the research question and data type. By
+systematically applying these methods, researchers can uncover deep understanding of
+
+complex phenomena.
+
+-20Qoe
+============================================================
+PAGE 163 of 785
+============================================================
+140 Research Types Pay:
+OO Example: A pharmaceutical company sponsoring a trial may influence the thd
+design to highlight positive outcomes or suppress unfavorable data. :
+
+1 Impact: Funding bias can compromise the objectivity of the research, leading ,
+results that may not accurately represent the intervention's true efficacy or safety.
+
+am Randomization
+CO Purpose: Prevents selection and allocation biases by assigning participants ,
+
+groups randomly, ensuring baseline comparability.
+C Implementation: Techniques like stratified or block randomization can furthe
+improve balance, especially when controlling for specific participant characteristics
+
+2. Blinding (Masking)
+
+O Purpose: Reduces performance, detection, and observer biases by concealing groy
+assignments from participants, researchers, and assessors.
+
+OO Implementation: Single, double, or triple blinding can be applied depending on th
+study's needs, with double blinding often being the gold standard to maintai
+impartiality.
+
+3. Use of Control Groups
+
+1 Purpose: Minimizes performance and observer biases by providin
+
+comparison, isolating the effect of the intervention.
+may be placebo-based, active (using a standar
+the ethical and practical considerations of th
+
+g a baseline fo
+
+O Implementation: Control groups
+treatment), or historical, depending on
+
+trial.
+4, Audit Trail and Transparent Reporting
+0 Purpose: Reduces reporting and confirmation biases by clearly documenting the
+study process, decisions, and results.
+O Implementation: Maintaining an audit trail and following guideline
+CONSORT for transparent reporting can help provide a complete and accural
+picture of the findings.
+
+s such 4
+
+5. Structured Data Collection Tools
+
+Oo Purpose: Limits observer and recall biases by standardizing data coll
+ensuring that subjective interpretations do not influence data.
+
+Oo a cdlccpaigen Using validated measurement tools, structured interviews. an
+electronic data capture can help reduce inconsistencies in data collection.
+
+ection,
+============================================================
+PAGE 164 of 785
+============================================================
+8. Observer Bi Bias
+o Definition: O O
+
+Example: Ifa an assessor knows <
+areca teak for signs (
+
+Histitative outcomes, compromising | th
+9. Recall Bias
+
+O Definition: Recall bias occurs when
+experiences differently based on the
+nce:
+
+rye
+
+O Impact: This type of bias can “nee
+assessments of changes over time.
+10. Funding Bias
+
+O Definition: Funding bias occurs when the outcomes or cor
+
+influenced by the interests of the funding source, often seen
+research.
+
+QO Stage of Trial: Design, Analysis, or Publication
+============================================================
+PAGE 165 of 785
+============================================================
+ON
+
+Research Types Par, 5
+
+haracteristics between groups, making it
+e to the intervention or Pre-existing
+
+138
+oO Impact: This can lead to unequal baseline ¢
+difficult to determine if outcomes are du
+differences.
+3. Performance Bias
+re is a difference in the care o,
+
+CO Definition: Performance bias occurs when the:
+attention provided to participants in different groups, apart from the intervention
+
+itself.
+
+O Stage of Trial: Intervention/Implementation
+rs know which group P
+
+unintentionally provide more support to the treatment group,
+CO Impact: This type of bias can falsely attribute changes in outcomes to the
+
+intervention rather than the differential treatment provided.
+
+articipants are in, they may
+
+O Example: If researche ;
+influencing outcomes,
+
+4. Detection Bias
+when outcome assessors are aware of group
+
+CO Definition: Detection bias arises
+record outcomes.
+
+assignments, potentially influencing
+
+O Stage of Trial: Measurement/Outcome Assessment
+O Example: A clinician assessing pain relief in a drug trial might record more
+favorable results for participants they know are receiving the new drug, based on
+
+their expectations.
+Impact: Detection bias can result in inflated or deflated outcome measures,
+affecting the perceived effectiveness of the intervention.
+
+how they evaluate or
+
+5. Attrition Bias
+
+O Definition: Attrition e rate of
+dropouts between groups,
+intervention.
+
+O Stage of Trial: F ollow-Up/Retention
+
+Example: If participants in the control group experienc
+
+at a higher rate, the remaining group may appear healthi
+
+actually is.
+
+O Impact: This bias can lead to over- or underestimation of treatment effects,
+
+especially ifthe dropouts are not accounted for in the analysis.
+
+bias occurs when there is a systematic difference in th
+especially when reasons for dropping out are related to the
+
+e fewer benefits and drop out
+er or more successful than it
+
+6. Reporting Bias
+1 Definition: Reporting bias occurs when certain outcomes or results are selectively
+reported, often based on the direction or significance of findings.
+
+Stage of Trial: Analysis and Publication

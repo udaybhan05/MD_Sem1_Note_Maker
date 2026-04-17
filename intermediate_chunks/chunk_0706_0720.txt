@@ -1,0 +1,631 @@
+# CHUNK 48/53 — Pages 706 to 720
+
+============================================================
+PAGE 706 of 785
+============================================================
+682 i. Advancements in the field of research in AYUSH and Safety Aspects
+researen articles, including original studies, Systematic reviews, and case studies, that are
+
+organized ma user-friendly manner and can be searched using keywords, authors,
+publication year, and journal. Additionally, DHARA provides an index of Ayurveda terms to
+help users find articles on specific topics. The main objective of DHARA is to promote the
+
+growth and development of Ayurveda by providing a single source of information on
+Ayurveda research articles.
+
+In Figure 1, the home page of DHARA is displayed (accessed on February 10, 2024).
+It indicates that, as of the accessed date, the database has over 9000 articles from more than
+940 journals. Additionally, it provides a breakdown of this information. You can search for
+any keywords of interest using the search bar provided.
+
+The simplest way to search for information in DHARA is to simply type a keyword in
+the search field. The search field is prominently displayed on all pages and will retrieve all
+relevant information related to the keyword. The search results are displayed as article titles
+with author names, sorted by date of publication. On the right side, a search summary is
+provided, indicating the number of articles available for the search, with a breakdown of
+titles, abstracts, and access to paid or free full texts, as illustrated in Figure 2.
+
+l
+
+‘pe | Noowa | Outeh tan | Pa Come Resources
+
+DASA 0 an orien exten of wrcies on here Bake © “eseRN rman meee
+
+(Dag Stings Summary $0 per page, Strid by Pub Dune
+Resuite: 1-10 OF 54
+Seectar 0
+
+C4, Chock of Sama Varga on Madhumeta in Aion Rats
+Suresh. Damoaar Jost, K.D. Gode, BK. Chakravarty
+
+<2 Ritect of waking (aerctic sotone exercise) on chy ckogeas variants ith specu! reterence to Prameha (aabetes meine) as pee Prakt
+‘Suatena Thea, Sangertca Getter, 3X Thar, Gina Singh
+Are Tt arwary Bit) Mea
+HARA ID DOI Ptened © 77040463
+Mews o
+
+8, Aantal sty of Naga Coane eee
+_ Figure No. 2 : Keyword search on DHARA —
+
+Overall, DHARA is a valuable resource for anyone who is interested in Ayurveda, as
+rovides a centralized source of information on Ayurveda research articles and promotes
+growth and development of Ayurveda.
+============================================================
+PAGE 707 of 785
+============================================================
+Research Methodology & Biostatistics 681
+
+cafeerra soar Prenfed oe at durant agra #1 stuf Salsas sik ongde F dope,
+Seer arora Fecha sper ste Teta sil HTH HUA H ca eT
+
+tics and Ayurveda
+
+Databases are essential in bioinformatics for storing and organizing large amounts of
+biological data. They allow researchers to retrieve relevant information quickly ang
+efficiently. Here are some key databases used in both contemporary bioinformatics anq
+Ayurveda research:
+
+DHARA (Digital Helpline for Ayurveda Research Articles):
+
+DHARA (Digital Helpline for Ayurveda Research Articles) is a free online platform
+that offers a centralized database of research articles on Ayurveda. It is the first
+comprehensive indexing service for research articles in this field. The project was taken up
+by the AVT Institute for Advanced Research (AVTAR), the research wing of The Ayurveda
+Trust, with financial assistance from the Central Council for Research in Ayurveda Sciences
+(CCRAS). The implementation of DHARA is being carried out by the AVP (AryaVaidya
+Pharmacy) Research Foundation (previously known as the AVT Institute for Advanced
+Research), which is the research wing of The Ayurveda Trust and AVP Group of Institutions
+
+located in Coimbatore, Tamil Nadu, India.
+i _ The aim of DHARA is to provide easy access to high-quality information on
+rveda for researchers, practitioners, and students. The platform offers a wide range of
+
+A de at
+============================================================
+PAGE 708 of 785
+============================================================
+686 om ; Advancements in the field of research in AYUSH and Safety Aspects
+
+Boolean operators (AND, OR, NOT) enable precise and targeted searches by specifying
+relationships between keywords, thus refining search results in databases like PubMed and
+AYUSH Research Portal." The three most commonly used Boolean terms are:
+
+1. AND: The AND operator is used to combine two or more terms and return results that
+contain all of the specified terms. For example, searching for "prameha AND
+treatment" would return results that contain both "prameha" and "treatment".
+
+2. OR: The OR operator is used to combine two or more terms and return results that
+contain at least one of the specified terms. For example, searching for "prameha OR
+treatment" would return results that contain either "prameha" or "treatment", or both.
+
+3. NOT: The NOT operator is used to exclude results that contain a specified term. For
+example, searching for "prameha NOT treatment" would return results that contain
+"prameha" but not "treatment".
+
+Boolean terms can also be combined to create more complex search queries. For
+example, searching for "(prameha AND treatment) OR (prameha AND research)" would
+return results that contain either "prameha" and "treatment", or "prameha" and "research".
+
+By using Boolean terms, users can perform more precise searches, and retrieve more
+
+relevant results, saving time and improving the accuracy of their research. Boolean terms are
+
+| supported by many search engines, including PubMed, Google Scholar, AYUSH Research
+Portal and many others.
+
+A Bioinformatics Center is a specialized research and development facility that
+focuses on the application of computational and mathematical methods to the analysis of
+biological data. The goal of a Bioinformatics Center is to develop and apply cutting-edge
+computational and data analysis tools to address complex biological questions, such as the
+mechanisms of disease, the structure and function of proteins and genetic material, and the
+evolution of species.
+
+Bioinformatics Centers typically employ interdisciplinary teams of scientists,
+including computer scientists, mathematicians, and biologists, who work together to
+develop and apply advanced bioinformatics methods. These teams use a wide range of
+computational and mathematical tools and algorithms, such as machine learning, data
+mining, and statistics, to analyze vast amounts of biological data and extract meaningful
+information.
+
+One of the main areas of focus for Bioinformatics Centers is the analysis of genomic
+data, which includes the study of an organism's complete set of genetic information. This
+includes the analysis of DNA sequences, gene expression patterns, and protein structures
+and functions. Bioinformatics Centers also play a critical role in developing and maintaining
+============================================================
+PAGE 709 of 785
+============================================================
+fethodology & iceatistios
+
+H ch Portal (ARP) is a dedicated platform for indexing and
+research findings in the field of Ayurveda, Yoga and Naturopathy, Unani,
+gpa and Homeopathy (AYUSH) and related disciplines. Launched by the
+
+1 dia i in 2011, ARP was developed to address the limitations in indexation of
+nd to provide a user-friendly, one-stop portal for the storage, retrieval, and
+
+u research findings. With over 30,000 articles indexed, the portal is a
+he scientific community and has received a good reception over the
+
+clude the ability to search articles using both AYUSH disease
+Classification of Diseases (ICD) and the display of
+
+8} “such as Standard Treatment Guidelines, Preclinical and
+Additionally, the portal allows for advanced search
+
+Tesearch into grades A, B, and C, and cataloguing of
+search project reports. The portal is designed to enable
+condition and provides navigation based on 16
+
+tion of Primary Care. The homepage displays
+
+f articles indexed and the most viewed and
+
+leritage and owned by the Ministry
+ol for showcasing research findings
+earch, and promoting wider
+============================================================
+PAGE 710 of 785
+============================================================
+Advancements in the field of research in AYUSH and Safety Aspects
+
+val Library of Medicine
+
+Search
+
+Lawless S, Martin-Grace J, Sherlock M, Thompson CJ.
+ol Metab. 2022 Sep 28;107(10)-2701-2715. doi: 10.1210/clinem/dgac381-
+jnsipidus (COI) is a clinical syndrome which results from loss or impaired function of
+in the hypothalamus/posterior pituitary, resulting in impaired synthesic
+
+Fas insiokas involve the distinction between central or nephrogenic
+============================================================
+PAGE 711 of 785
+============================================================
+logy & Biostatistics
+
+m different sources like databases, spreadsheets, or
+needs to be cleaned to make sure it's ready for
+
+Dae
+
+rors, fixing missing values, and ensuring that the
+
+plots, or box plots. These
+p oints (called outliers).
+============================================================
+PAGE 712 of 785
+============================================================
+to streamline grant ; elements in the field of research in AYUSH and Safety Aspects
+nt of time ae application and Proposal development processes, reducing the
+5 Mee. th Ort required to submit proposals and reducing the risk of errors and
+t » they can also provide real-time visibility into project progress, helping
+to identify potential roadblocks and respond to issues quickly.
+
+iS systems also help organizations to comply with regulatory requirements and
+their research activities are conducted in a manner that is compliant with ethical
+o guidelines. They can also support data management and collaboration,
+ier for researchers to access and share research data, as well as to collaborate
+hers and stakeholders.
+
+AS (Central Council for Research in Ayurveda Sciences) has initiated a
+Management Information System (RMIS) to assist researchers working
+Ayurveda concepts. This system is aimed to help postgraduate, Ph.D.
+Ing their dissertations and theses based on their research work.
+
+iS Proposal Help: RMIS provides assistance to young researchers
+2vant and appropriate research questions/models.
+
+lology: RMIS offers guidance to researchers in carrying out
+appropriate research methodology.
+
+s in analyzing research data and preparing research
+ot
+
+tance in publishing research work.
+9,000 & saftrs AAAS MT Cal Hr AHH
+qT faftecat wenfert & |S 30,000 8
+============================================================
+PAGE 713 of 785
+============================================================
+Research Methodology & Biostatistics 687
+public databases of biological data, such as the GenBank database of DNA sequences and the
+Protein Data Bank of protein structures.
+
+Bioinformatics Centers also play an important role in advancing the fielq of
+personalized medicine, which is a rapidly-growing area that seeks to use genetic information
+to predict and prevent diseases. By developing and applying advanced bioinformatic,
+methods, Bioinformatics Centers are helping to advance the understanding of the Senetic
+basis of diseases and to identify new targets for the development of effective treatments.
+Ayurinformatics
+
+Ayurinformatics is a branch of bioinformatics that deals with the development and
+application of computational and informatics techniques to the study of Ayurveda, the
+traditional Indian system of medicine. It aims to integrate the vast knowledge of Ayuryed,
+with modern informatics techniques for a better understanding and application of this
+ancient medical system.
+
+The goal of Ayurinformatics is to create a comprehensive digital database of
+Ayurveda knowledge and to develop new tools and techniques for the analysis and
+interpretation of Ayurveda information. This includes the development of new software and
+applications for the collection, storage, and analysis of Ayurveda data, as well as the creation
+of new algorithms for the identification and prediction of Ayurveda treatments for various
+diseases and disorders. Ll hea
+™ Ayurinformatics has the potential to revolutionize the field of Ayurveda by making it
+accessible and evidence-based. It can also help to validate traditional Ayurveda
+es by using modern scientific methods and technologies. Ayurinformatics can help to
+
+preserve and promote the rich cultural heritage of Ayurveda while also making it relevant to
+modern healthcare needs. _ EGU hacia
+
+ent Informatic ‘Systems. (RMIS) are software systems designed
+
+processes involved in managing research activities. They a"
+and research groups to manage the various aspects of
+velopment and grant management to research
+
+centralized platform for researchers and
+lated information, such as grant proposals:
+They also provide tools for monitorns
+
+as well as for tracking the flow of
+
+S systems ca?
+============================================================
+PAGE 714 of 785
+============================================================
+medical research.
+
+Introduction to Statistical Software for Medical Research
+
+In modem medical research, data analysis plays a vital role in interpreting results, drawing
+conclusions, and making evidence-based decisions. Statistical software packages provide
+tools that make these processes efficient, accurate, and accessible to researchers. This
+chapter focuses on familiarizing medical scholars with the use of key statistical software
+tools, including SPSS, GraphPad Prism, and other widely-used programs like R, Stata, and
+SAS. These tools are essential for postgraduate scholars, PhD scholars, researchers and
+teachers who need to analyze complex datasets, perform advanced statistical tests, and
+visualize data clearly and effectively.
+
+The most commonly used statistical software in medical research include:
+
+1.
+
+SPSS — Widely used for its ease of use, especially in clinical trials and
+epidemiological studies.
+
+GraphPad Prism — Popular in biological and clinical research, especially for data
+visualization and dose-response studies. i
+
+R — Frequently used for advanced statistical modeling, bioinformatics, and big data
+analytics. er
+
+Stata — Commonly used in clinical epidemiology, health economics, and public
+health research.
+
+SAS — Preferred for large-scale data handling, predictive modeling, and healthcare
+policy research. ;
+
+These are the top choices based on their versatility, ease of use, and the specific needs of
+medical researchers.
+============================================================
+PAGE 715 of 785
+============================================================
+69}
+eves : transformed
+logy & Bi ining techniques, has ca. ‘
+i » CO’ a: lysis : es,
+
+h. By =i ne eshnins fess ee Provides g
+sett ized treatments. : ate it with modern SCience.
+| ee and ae earch Portal, researchers can
+
+idate niet RA, and the AYUS -based
+
+TKDL, D a er that
+
+biologicay
+
+idence
+ing new doors for evi
+yurveda knowledge, Mains is an aii
+\yurveda and inns in contemporary hea
+
+e ives mi
+
+of traditional medi
+============================================================
+PAGE 716 of 785
+============================================================
+690 Advancements in the field of research in AYUSH and Safety Aspects
+6. Data Evaluation
+Once the model is built, it's important to check how well it works. This is done by
+evaluating its accuracy (how correct the predictions are) and other measures like
+precision, recall, and F1-score. The goal is to see how well the model performs and if
+any improvements are needed.
+7. Deployment
+In the final step, the model is put to real use. It may be added to a larger system, such
+as amedical support tool, or used to make predictions and decisions with new data.
+The Role of Information Technology in Data Mining
+_ Information Technology (IT) plays a crucial role in data mining by providing the tools
+and technologies needed to collect, store, process, and analyze large amounts of data. IT
+enables organizations and researchers to manage massive datasets, perform complex
+analyses, and gain valuable insights from their data.
+Some key areas where IT is essential in data mining include:
+1. Data Management and Storage
+IT systems such as databases, data warehouses, and cloud computing platforms
+provide the infrastructure needed to store and manage large datasets. For example,
+platforms like Amazon Web Services (AWS) and Google Cloud offer scalable
+storage solutions that allow researchers to store genomic, proteomic, or clinical data
+securely.
+2. Computational Power
+Data mining requires significant computational power to process large datasets and
+run complex algorithms. IT systems like high-performance computing (HPC)
+clusters provide the computational resources needed to analyze massive datasets and
+uncover hidden patterns.
+! 3. Data Visualization Tools
+IT also provides data visualization tools that help researchers present complex data in
+an easy-to-understand format. Visualization tools like Tableau allow researchers to
+create interactive charts, graphs, and dashboards, making it easier to communicate
+findings to a broader audience.
+zr retin was ofp @ fare Ser cht Chad HET, Sharad HET sik faxersr & fee dae HET
+iftier ®, faraa are Ser apr rar Bile GeaTebet fea STAM @ as Get Ske RaAT Hl TSA ST ST A |
+Fat Sar Hl Sage Urea F ACEH, FAH AHN HA HET SNe AfTeraToH a ertieneer & fee Aiset TA
+are afer Bar BI ised B eel BT eae HE & BG FS aTEATferen GhraT ay erry fla SAT f | LAAT
+——-aftrent frre 21
+============================================================
+PAGE 717 of 785
+============================================================
+695
+
+Research Methodology & Biostatistics
+3. High-Quality Graphs: a
+gh-Quality lies in its ability to create high-quality graphs, including ,
+& Var
+
+GraphPad Prism's strength
+
+4. Multiple Comparisons and Post-
+In medical research,
+
+5. Interactive Data Analysis: ;
+GraphPad Prism allows for real-time interaction with data. For example, you can chang
+
+Practical Applications
+GraphPad Prism is extensively used in
+
+er survival plots. These graphs are full
+Wl
+
+and Kaplan-Mei ty
+medical journals,
+
+e for publications in leading
+Hoc Tests:
+
+sary to compare multiple treatment mam
+le comparisons and apply post-hoc =
+that researchers can identify slgviices
+
+graphs, scatter plots,
+customizable and suitabl
+it's often neces
+
+GraphPad offers tools to perform multip
+such as Tukey's or Dunnett's, to ensure
+
+differences across groups.
+
+ly see how the results of statistical tests or visualiz
+
+data points and immediate
+y useful when testing hypotheses or exploring trends jy
+
+change. This is particularl
+medical research.
+
+areas such as:
+
+Pharmacological Studies: It helps researchers analyze dose-response curves
+
+determine the efficacy of drugs.
+Biostatistical Analysis: Prism is often used in analyzing laboratory data from ce
+
+biology, immunology, and molecular biology experiments.
+
+- Clinical Research: Medical researchers use Prism to analyze clinical trial cata
+
+graphing patient responses over time or visualizing survival data.
+
+particularly for
+
+R is an open-source programming language widely used for statistical computing and data
+visualization. While it requires more programming knowledge than SPSS or GraphPad, R
+offers unparalleled flexibility and customization for complex analyses. Medical reseatc hers
+use R because of its ability to handle large datasets and perform advanced statisuc
+
+modeling.
+============================================================
+PAGE 718 of 785
+============================================================
+i =e emomenenite in th i USH and Safety Aspects
+utomation and Customization: ¢ field of research in AYUSH a!
+Seah SPSS provides the option to use syntax-based commands. This
+)) and va petitive tasks (e.g., running the same analysis on multiple
+customization of the analysis process, saving significant time in large
+
+Medical Research
+
+oe 3 ed in various types of medical research, such as:
+
+ni als: SPSS is used to analyze data from randomized controlled trials
+P ng researchers determine whether an intervention (e.g., a new drug) is
+
+tudies: Epidemiologists use SPSS to analyze patterns of disease
+act of health interventions, and the risk factors associated with
+like diabetes or hypertension.
+
+» Analysis: In hospital settings, SPSS can be used to analyze patient
+very rates, readmission rates, or response to treatments.
+
+specialized software designed for biologists, medical
+ts. It offers an intuitive platform for conducting statistical
+raphs. One of its major strengths is its ability to integrate
+owing users to visualize their data in ways that are
+
+y us formats such as Excel. The
+software organizes d specific analyses, making it
+straightforward to ma
+2. Comprehensive §
+
+such as t-tests, chi-
+
+square tests, and in analyzing data
+============================================================
+PAGE 719 of 785
+============================================================
+Research Methodology
+
+stical P ocial Sciences a
+SPSS, or the Statistical Package for the Social Sciences, is one of the mos
+statistical software tools used in medical, social, and health sciences. Its User-fr
+
+interface and powerful data analysis capabilities make it accessible for beginners A
+meeting the needs of advanced users. Originally designed for social science Hdsarcaat”
+SPSS has evolved into a versatile tool suitable for analyzing clinical tra) ns
+epidemiological studies, and patient data in medical research. ata,
+
+: Popula,
+
+Core Features
+
+1. Data Management:
+
+SPSS offers comprehensive data management tools that allow users to import data from
+multiple sources (Excel, text files, databases), clean it (remove errors, fill in missing
+data), and manipulate datasets (sorting, filtering, or merging datasets). This
+
+flexibility is essential for medical researchers who often work with large and diverse
+__ datasets, suchas patient records, lab results, and survey responses.
+
+SPSS offers a wide range of statistical tests that cater to both simple and comps
+analyses. Some key analyses that can be performed include:
+
+o Descriptive statistics: Mean, median, mode, standard deviation.
+o Inferential statistics: T-tests, chi-square tests, ANOVA (Analy ©
+
+lyses: Simple linear regression, multiple regression, and
+
+ion, which are essential for predicting outcomes based 0
+
+ps to
+
+research, survival analysis nels
+> until disease recurrence °° ai
+
+nes snicate rae
+
+g at m
+============================================================
+PAGE 720 of 785
+============================================================
+4, ee dictive Modeling: Advancements in the field of research in AYUSH and Safety Aspects
+SAS provides too] icti
+Pe otnes, ientity gue elite, helping researchers forecast patient
+a Wichine ia, or diseases, or assess the effectiveness of
+Me eicslthoare are irning Capabilities in SAS have expanded its use in
+ytics.
+Applications in Medical Research
++ Pharmacovigilance: SAS jg widel
+medical devices, analyzing adverse
+- Big Data Analytics: In large-
+electronic health records (E
+improve patient care,
+
+Healthcare Policy Research: SAS is often used in health policy research to assess
+the Se Gai and social impact of healthcare interventions and policy changes.
+
+y used in monitoring the safety of drugs and
+event reports, and assessing drug efficacy.
+
+scale health research, SAS is used to analyze data from
+HRs) to identify trends, predict health outcomes, and
+
+Here's a comparative table highlighting the strengths, weaknesses, and ideal use cases for
+each of the statistical software
+
+Weaknesses Ideal Use Cases |
+
+© Limited customization compared
+to programming-based tools like R.| e Clinical trials, epidemiological studies,
+
+Expensive licensing. descriptive statistics, inferential analysis. |
+
+e Slower with large datasets.
+
+e Limited in handling large datasets. |
+
+© Not ideal for complex data
+manipulation.
+
+© Fewer advanced statistical
+
+modeling options.
+
+© User-friendly interface, ideal for beginners.
+e Wide range of statistical tests.
+
+e Suitable for managing and analyzing clinical
+trial data and epidemiological studies.
+
+© Excellent for biological and pharmacological
+tesearch. Strong graphing and visualization
+
+Easy data entry and management.
+
+Free and open-source. Highly customizable
+with thousands of packages.
+
+© Handles large datasets well. Suitable for
+
+advanced statistical modeling.
+
+© Strong in econometrics and longitudinal data.
+
+© Offers both graphical user interface and
+command-based input. Excellent for health
+economics.
+
+research, clinical trial data visualization. |
+|
+
+© Dose-response curves, pharmacological \
+|
+|
+|
+
+e learnin, ginners.
+5 ae ee cc inden © Genomic studies, bioinformatics, predictive ||
+Minimal graphical interface. | modeling, population health analysis.
+
+|| © Expensive, particularly advanced ‘
+versions. © Health economics, longitudinal studies,
+e Limited in advanced data cost-effectiveness analysis, clinical
+visualization compared to R or epidemiology.
+GraphPad Prism.
+
+* Ideal for managing large-scale datasets. | ° Expensive, complex licensing,
+
+Strong for advanced analytics and | and steep learning curve. © Large-scale healthcare data analy rat |
+predictive modeling. | Less flexible for data visualization pharmacovigilance, predictive modeling,
+Pict; | healthcare policy research.
+* Widely used in big data applications and compared to R or GraphPad,
+
+healthcare analytics.
+
+Thus, Statistical software like SPSS, GraphPad Prism, R, Stata, and SAS plays an
+essential role in medical research, helping researchers analyze complex data efficiently and
+accurately. Each software package offers unique features, and the choice of software
+depends on the nature of the research, the complexity of the data, and the specific analytical
+needs. Familiarizing oneself with these tools empowers researchers to perform rigorous data
+analysis, make informed decisions, and contribute valuable insights to the field of healthcare
+and medical science.

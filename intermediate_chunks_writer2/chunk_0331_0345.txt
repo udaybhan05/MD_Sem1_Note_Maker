@@ -1,0 +1,726 @@
+# CHUNK 23/30 — Pages 331 to 345
+
+============================================================
+PAGE 331 of 447
+============================================================
+3 obabilty is the stydy of ‘chance’ The Probabil
+$ that the event will Occur as a resut or se exp
+
+Fe lity isthe ratio of occurence of favourabie event
+
+orth oveurence of unfavourable events out of yrch et °F Ie total possible
+baby measures the relative frequency of a panicular
+xeinthe Tong, Tun. Probability is expressed by
+
+When P=0, it means there are no chane,
+
+"y Of an event is the measure of
+eriment
+
+event happening by
+y the symbol ‘P” It ranges from 0-1
+
+*s of event happening or its occurence is
+
+WhenP= 1, it means that the chances of event happening are 100%
+
+No of events occurin;
+Ifprobability of an event happening in a sample is
+seed by “q?
+Te
+
+For example, in case of independent evetns say, two deliveries, the probability can
+‘evorked out as (regarding sex of the new born)
+Total probability = P (1st male) x P (2nd male) +
+P(Ist female) = P (2nd female) + P (Ist male) * P (2nd female) +
+_ P(lst female) x P (2nd male)
+
+“p’ and that of not happening is
+
+Scanned with CamScanner
+============================================================
+PAGE 332 of 447
+============================================================
+326 Basis of Research Methodalogy and Medical Statistics for Ayuryeic
+
+Py
+Uses of probability
+1. To estimate the error in sampling
+
+2. To fix up the sample size
+3. To predict the possible range of normal limits within which the sample
+sample percentage may lie with certain level of confidence (Confidence interya\)
+
+4. To test the statistical significance
+5. To predict the curability, expectation of life, survival rate etc.
+
+‘Types of probability-
+
+1. Subjective/ Personal probability-(Bayesion probability)-
+
+These are values (betweeen 0 and 1 or 0 and 100 %6assigned by individuals on
+basis oftheir personal experience or knowledge. These express one’s degree of bet
+proposition.
+
+Bayes’ probabilty is given as -
+P(AIB) = P(BIA) P(A)
+PB)
+
+Where as - A and B are events
+
+* — P(B)is not equal to 0
+
+* P(A) and P(B) are probabilities of observing A and B independently
+
+* _ P(A[B) is a conditional probabilityof obseving event A given that B is tue
+* _ P(BIA) is the probability of observing B given that A is true
+2. Relative probability-This is the probability based on observation or actual me
+
+surement.
+
+If an experiment is conducted many times, then its probabilty is given as-
+
+Mean
+
+. How many times event “A ‘ococurs
+
+Probabili NS
+ny Ren creat A Total number of tials
+
+E.g. Ifa dice is rolled 10 times, the number ‘2’ is rolled 3 times, then relative ft
+
+quency or probability of rolling ‘2° is 3/10.
+
+3. Priori probability- (Theoritical/Mathematical)- For Priori probability i
+
+sumed that all ‘n’ possible outcomes of a particular experiment are equall likey, ®*
+
+probability of “I/n “is assigned to each possible outcome.
+
+Scanned with CamScanner
+============================================================
+PAGE 333 of 447
+============================================================
+z of 5! on a regular 6 ag "
+H pyprawing 8 als when tossing a og
+pore sa when og
+(pein He Com a ay of card :
+£ s Te assened eaual abi he
+" Probability lag:
+
+(A) _ Occurence of
+
+ecu
+
+dice iy
+in,
+
+ES Mean Total no. of
+: ja
+Laws of Probability:
+(), Addition law of probability
+(a). Makilication law of probably
+«a. Binominal law of Probability
+| Probability from F
+uals on, (lv). By shape of normal distribution o
+belieg (V). Probability of calculated values fom tables SM
+a |. Addition law of probability is
+Mutually exclusive events follow the
+clu addition law of
+the probability of occurence of the other spcited cree of ne event
+fro ly Sechusive. pecified evet or events, the events are
+ee Getting head excludes the possibility of getting tale on tossing a coin,
+- Birth Bem child excludes the birth of a female child.
+. Rh + ve birth excludes the the birth of Rh-ve
+ly. Total probability will be equal to the sum of individual probabilities provided the
+
+3 is true jj genls are mutually exclusive.
+
+word “or” is used when addition law of probability is applicable, e.g. Getting
+
+sal mea-
+child, a drug will cure or having no effects on a disease etc
+of getting a male child is '2 & total of getting male and female is 4 +
+This law is applied to two or more events
+vets er bit they must not be associated, ie, must be independent of ach other
+and” is used between the events such as 2 and 5 or 5 and 2in two throws
+t is a
+ili in the first
+ae i twice the probability of getting 5 in We 1
+F Bie tn ice i tara throw and 2in 2 throw s 16 * V6 =1/36
+
+of getting 5 in
+
+Scanned with CamScanner
+
+py
+============================================================
+PAGE 334 of 447
+============================================================
+328
+
+Basics of Research Methodology and Medical Statistics for Ayurvedic Seholy,
+
+Probabit In case of open heart surgery, if there is one falure out of five: surgeries, the,
+lity Of failure is 1/5 and probability of two successive failures is 1/5 x 1/5 ~ \/2,
+
+hence go5s°% ofa newbom and Rh factor are independent events and occur in any child ang
+© follow law of multiplication
+
+Smoking and tung cancer are associated and not mutually exclusive, hence law of
+Multiplication and law of addition can not be applied to it,
+
+(IED Binominal law of probability-In any trial, if there are only two possibilities
+either a success or a failure, Suce a distribution is called binomial distribution ©. cured
+not cured, male/female, passed/failed.
+
+Itis discrete and discontineous distribution and the out come will be in whole num.
+
+bers.
+The distribution is represented by a mathematical equation, which is known as Bi-
+nomial expression, and the curve drawn is called Binomial curve.
+
+By assuming the mathematical equation
+
+Where P = Probability of occurence
+qrle
+n=no. of objects.
+
+Binornial expression = (p+q)"
+
+Where n= sample size or number of events such as births, throws, tosses or persons
+selected at random of whom the probability is to be worked out.
+
+p= Probability of a success
+
+q= Probability of a faliure
+
+ptq=l
+When n =2
+
+For example, when two children are born one after the other, the sequences will
+
+Scanned with CamScanner
+============================================================
+PAGE 335 of 447
+============================================================
+Pedi
+
+© Se,
+"la
+
+SU eerig
+
+> x *. they
+
+ae
+
+Vs
+
+22 issue sequen, P,
+re ale “i ae ces, P, obabitity
+aX May
+< F42) MF Yuwie
+henge iz v M-(3) FM Axyey,
+or are Bot Enns
+0
+me ia of getting 2 males = , 259%
+8 carey oe of getting 2 females ~ y, — 555,
+HF (G9 f getting either se
+‘Ole num, chances of gett
+1 chances of 2nd child being female = 100
+POWN as Bp
+
+M a
+M-@)
+lll
+
+M-(5)
+F-@)
+
+um
+F 75
+
+Soifamale child is born first and a second ch
+sve being female will be 75% and of ts being mi is 25%
+Itthree children are born, the possible sequen
+
+id is desired, the probability ofthe
+
+£8 will be any one of the 8 given
+
+2ndissue —3rdissu sequences Probability
+
+Mua
+MMF
+MEM
+MFF
+
+FMM ia aes
+
+FMF
+FFM raeeky
+
+FFF i
+
+Scanned with CamScanner
+============================================================
+PAGE 336 of 447
+============================================================
+sesearch Methodology and Medical St
+
+904 23.5)
+Probabiliy of getting 2 males & 1 female (seq 2.3.5)
+x i oth
+
+aid tad
+
+ee 88
+tales & 1 male (seq 4,6,7)
+
+330 Basics of R
+
+Probability of getting 2 fem:
+
+Teal
+Total probability = ty
+
+‘Combinations | Probability Percentage |
+[Thee mates “|” “0 125 12.5%
+2 Three females) 0.125 12.5%
+3. Two males,
+1 female 0375 37.5%
+4. Two females,
+I male 0375 37.5%
+[Total I 1 100
+Example-
+
+-In four ICDS projects, 20% of children under 6 years of age were found tobe
+severely malnourished i.e., in grades III & IV. If only 4 children were selected at random
+from the four projects; what is the probability of 4,3,2,1,0 (None) being severely mlnou-
+ished ?
+
+P=20% =0,2,q=1-0.2=0.8,n=4
+Sol- As per binominal expression
+
+(pea) =p' + 4p’ + 4pq°top'q?+q*
+=(0.2)'+ 4x(0.2)*0.8+4*0.2x(08!+6x — (0.2'(0.8)' + (08)
+
+= 0.0016 + 0.0256 + 0.1536 + 0.4096 + 0.4096
+0 of all 4 children being severely malnourished (p* = 0.16%
+children (4p°q ) = 2.56%
+of 2 children (4pq" = 15.36%
+1 children (6pq” = 40.96%
+| 5 malnourished (q') = 40.96% ea
+re esirtiy tera
+
+Scanned with CamScanner
+============================================================
+PAGE 337 of 447
+============================================================
+protaiity
+
+The poisson distribution can be con
+one of the outcomes becomes (say 5) <ridered as
+
+sie * probability distribution
+wiles, Provided the number fs) VY Stal and ca a
+
+331
+
+ials (n) 1S consider; 2 ad
+Poison distribution is also a discrete « disc apn.
+In Poisson ditribution the mean is qual to variance, if the ‘fumber of trials is ver
+=
+SD = Variance
+
+Application of poission distribution-
+(0 To find the probabil
+
+salarial parasites per chamber.
+(I) To find the probability
+
+vival in Rabies or car accidents etc.
+
+ty of occurence from the mean of isolated event eg. no. of
+
+of impossible e.g. death by seeing an icecream, or sur-
+
+und to be (IID To find the occurence of rare diseases like leukemia
+at random (IV) In epidemiological studies.
+malnour-
+
+Scores/Critical ratios:-
+
+These are also called measure of relative position, Standard scores provide a method
+of expressing any score in a distribution in terms ofits distance from the mean in standard
+deviation units.
+These are three typesn of standard scores-
+(a) Sigma score (Z)
+(b) ‘T’ score (T)
+(©) College board score (Zcb)
+(a) Sigma score-
+
+x-X
+
+0.8)
+
+Scanned with CamScanner
+============================================================
+PAGE 338 of 447
+============================================================
+332 Basics of Research Methodology and Medical Statistics for Ayurvedic <4,
+fn,
+
+“The sigma seore Z) makes one possible a realstic comparison of scores agg
+vides a basis for equal weighing of the scores.
+(b) *T" Score (T) ~
+=50+10 X—*
+é
+Or T=50+10Z
+“T’ Score helps in avoiding contusion due to negative scores or decimal score,
+
+Scanned with CamScanner
+============================================================
+PAGE 339 of 447
+============================================================
+So
+hota,
+
+id
+Prov
+
+es
+res,
+
+and the frequency curve that is drawn is
+
+JoiNormal curve or Normal probability curve,
+[twas first discovered in 1733 by English mathem,
+edited to Gauss who first made reference to it in 180:
+
+atician Abraham de morie. Itis also
+9, as the distribution of errors in as-
+
+Asthesize of the random sample from continow:
+aieral reduces and the smooth curve is formed called
+
+'s data in a population increases the class
+normal curve.
+
+7
+M Normal distribution with
+‘Nomnal curve ‘same mean & different variance
+
+Properties of normal distribution curve-
+(I)Itisa bell shaped symmetrical curve
+(Q)It varies from minus infinity (-c.) to plus infinity (+)
+(3)Mean, median and mode coincide ie.
+Mean = median = mode
+(4) Approximately 68% (exactly 68.27%) ofthe observations may liein the interval (mean
+£1SD)ie, mean - 1$.D. and mean + 1 S.D.
+pO Aprexinarely 95% (exactly 95.45%) of the observations may
+
+liein the interval (mean
+
+£28,
+
+(Approximately 9%) (exactly 993726) of the observation ay eintheintral (mean
+38D)
+
+Scanned with CamScanner
+============================================================
+PAGE 340 of 447
+============================================================
+ies of Research Methodology and Medical St
+
+334 cs for Ayurvedic Sehotgy,
+
+@ The 1st Quartile value (Q,) and 3rd quartile value (Q, are equidistant from the my
+Q).
+(8) The normal curve doesn’t touch the base line
+(9) The central partis convex and at points of inflection there is convexity. Perpendia,
+drawn from the points of inflection cuts the base at the distance of 1S.D. (+ 1 $.D.) from,
+‘mean on either side.
+
+TSD.0-+1sp, °%
+mean
+(10) The normal distribution in which mean = 0, S.D.=1 is called a standard normal
+distribution and the curve drawn is called normal standard curve.
+Demonstration of normal distribution-Normal distribution determines the proportion
+of the observations that lie between mean and a higher observation & mean and a lower observa-
+tion.
+
+In quantitative data, we can represent it by a histogram, by joining the mid points ofeach
+rectangle in the historgram we can get a frequency polygon. This frequency polygon loses is
+angulation in large number of observations and give rise to smooth curve known as frequency
+curve. These curves are encountered to study distribution. Distribution is the complete summary
+of frequencies, proportions ofa charecteristic for a series of data from sample/population
+
+ae
+Application of normal distribution-
+
+(1) Most of the distributions occuring in practice e g., binomial, poisson etc can be 4)-
+-_proximated by normal distribution.
+F(a) i oan eistraton acd mortal approsimations are the basis of amumber ofan
+lytical tests such as chi-square test.
+~_G)Thenormal distribution can be used to charecterize many populations and smaples of
+
+Scanned with CamScanner
+============================================================
+PAGE 341 of 447
+============================================================
+‘bution
+nal Dist
+{A Thehistory of sami,
+
+335
+Y: Pere oA 5
+ISD pic ® (s)Normalstribut ins large application in quality control
+from y the ‘Standard normal dey inte (Varinte) 79.
+= Observation-mean
+Standard dev; tation
+=X=X
+2esD
+The Sandard normal devateis used to find the proportion of individuals who will exceed
+syobservation ina universe. One has to refer tothe Z" value inthe table of unit normal distribu-
+: sionto derive standard normal deviate,
+rd norma, Asymmetrical. distribution- A dtributionin which the v “alues of variables occur at irregu-
+lnrfrequencies and the mean, median and mode occur at different points is called asymmetrical
+© Proportion When plotted on a graph in contrast to normal distribution
+Ver observa, which forms bell shaped curve.
+Types of asymmetrical distribution-
+ints of each (@) Binomial distribution (©) Uniform distribution
+on loses its (©) Skewed distribution (@) Poisson distribution
+frequency {a) Binomial distribution The binomial distribution is a probability distribution where
+Sepes — thereis only one outcome for each tral that each tral has the same probability of success and that
+ay «ech rial is mutually exclusive or independent of each other: This was described by James Ber-
+souliin year 1700. This distribution has two modes rather than a single mode of normal/skewed
+distribution. Ithas sample consisting of persons from two populations. i.e. heterogenous sample
+10
+8
+6
+in be ap -
+- a 2
+r of ana
+
+19
+O73 5 7 9 iss i7t
+
+Scanned with CamScanner
+============================================================
+PAGE 342 of 447
+============================================================
+eee
+
+a type’
+‘a coin has a uniform dist
+tossisthe same
+tributions are asymmetrical and hay
+
+tribution
+
+ith equal frequency
+or tail na coin
+istribution- Skewed dis
+
+(c) Skewed distribution- Skew
+clusters towards one end giving different shapesto th
+Skewed distributions are of two tyPes- ees
+
+str when the scores fall towards lower side ofthe
+4) Postively skewed distribution - when t =
+( Postvel traaher scores, Itis also refered toas skewed to theright beeausethat is
+* of the chart.
+
+skewed distribution ~ when the scores fal
+ry few low scores. Iti also refered to as skewed to the let
+
+data
+ight and left ends of the distribution
+
+and thereare
+direction of ‘Tong tailen
+
+(ii) Negatively s
+the scale and there are ver
+
+II towards the hi
+
+Mean
+
+Mean
+(Negative skewed curve)
+
+(Positive skewed curve)
+
+(a) Poisson distribution-This is a discrete type of distribution where probabity ofhap
+pening an event is zero.
+Examples:
+(i) The death by seeing ance cream
+(i) The survival in Rabies
+(iii) The number of occurences ofa DNA sequence *ACGT” in a gene
+
+i (iv) The number of accidental cases arriving in an emergency room between 1! pm
+am.
+
+(v) the occurence of rare diseases etc.
+Assumptions:
+
+01,233 (@) °K’is the number of times an event occurs in an interval and ‘k’ can take val
+
+@ The occurence of one event doesn’t affect the other (mutually independent events)
+
+(iii) The rate at which event occur is constant.
+
+Scanned with CamScanner
+============================================================
+PAGE 343 of 447
+============================================================
+~ Steg
+Which aig
+e the prop! ve ee 7
+Probapiy; “mts exact z
+at Y at the same um —
+of ) The probability of an event in an intr :
+and have ) ky terval is proportional tothe length oft
+be dist: 8 4 ipineseconditionsare followed the k* isa pon, nares
+‘butig,: haa sea Poison distribution ‘on random variable and the distribution
+5 poisson distributions represented by the formula q
+Belieo mula bel
+Pers, 2 * scaly p(keventsininterval)=
+use thas Sale e
+ats
+re kt
+the highe, Probability of calculated Values from tables-
+
+(1) Probability of caculated values occuring by chance in case
+_sdeermined by refering to the respective tables case of t’ and chi squaare test
+(2)Probability or chances of dying or survival at
+ss constructed on the mortality experience of a large sample of ‘population representative of
+pothsexesandall ages, E presentative
+(G)Modified life table methods are also used to find the chances of survival up to any
+soit of time aftera particular treatment or operation,
+Sampling distribution-
+
+any age are determined from the life
+
+Thedistribution of repeated sample means sample percentages, sample standard devia
+fonsete, taken from the same populations called sampling distribution. Ifit is pertaining to
+repeated sample means, itis called sample distribution of means and those relating to propor-
+sons(%) is called sampling distribution of porpurtion.
+
+babity of hap.
+
+The statistical constants like mean, standard deviation, propurtion ete computed by con-
+sierngall the items of a population is called “Parameter” e.g, true mean, true standard deviation,
+
+tueporpurtion ete.
+The statictical constants like mean, S.D., percentages ete which are computed froma
+sample are called “Statistic”
+
+The maen, S.D., percentages etc, computed from sampling distributions will be more
+closer to the true mean, true S.D. etc, than the estimates obtained by taking only one sample from
+the population. :
+
+The process of taking repeated sample studies for estimating the sample statistic is really
+inopossible, So itis being estimated with the help of probability functinon’ and the standard
+
+¢kviaton that is estimated for such sample statistics called Standard error.
+Standard error-The standard error is defined asthe standard deviation tte cats
+Meansor proportions taken from the same population the sample means are considered tis
+Gilled Standard error of means, and if t is proportion, then known as Standa
+
+en 11 p.mto
+
+take values
+
+nt events):
+
+Scanned with CamScanner
+============================================================
+PAGE 344 of 447
+============================================================
+Basics of Research Methodology and Medien! Statistics for Ayurvedic Sey,
+
+‘Standard errors the very effective standard deviation, which canbe very clove ict,
+n of repeated sample statistic
+
+338
+
+Value of population, because itis the stnadard devi
+SD. orproportion ete.) :
+Standard erroris a fundamental tool used in statistic for estimation and tests of.
+
+‘cance and to fix the confidence interval.
+
+Formula for one sample-
+
+‘Sample standard deviation
+
+‘Standard error bs
+J Sample size
+
+(one sample mean)
+
+‘Sample% * (100-Sample percentage)
+Standard error = | ————_—______——
+(one sample %) ‘Sample size
+
+p=sample %
+
+q=100-p
+
+n= sample size
+
+Exercise-
+
+(1) Ina sample study of size 81, the mean = SOkg & S.D, = 9 kg calculate the S.E.(
+of repeated sample means).
+
+‘Ans. SE.=——
+WN
+
+where $.D.=9
+ree Neh
+
+A a9
+SES —sL2]
+
+VBI 9
+
+Scanned with CamScanner
+============================================================
+PAGE 345 of 447
+============================================================
+rved
+
+lie g,
+D Sas sty pistribution
+tata Oth
+Stic (yy Stuy Thasample study of size 16
+fea 2 4, the cureratels equal
+x sequalio
+d tests ots,
+ini,
+Whereas = p= 82
+4 100-82 =18
+n= 164
+8218
+SE=
+164
+SE.=3
+Formula fortwo samples-
+se
+(vo sunt mea)
+Esercise-
+()Inacomparative study, there are 625 patientsin the study group in which the mean =
+S0kg and §.D. = 5 kg and in the control group of 160 patients the mean= 52 kg and S.D.=4,
+.E(SD | Ctleulate S.E.
+
+‘Ans.-S.E. (Difference of 2 sample means) =
+
+Whereas S,=5.5.=4
+1n, = 625, n,= 160
+
+Scanned with CamScanner

@@ -1,0 +1,307 @@
+# CHUNK 37/53 — Pages 541 to 555
+
+============================================================
+PAGE 541 of 785
+============================================================
+Non-Parametric Statistical Test,
+
+; Comparison with Critical Value
+_ Degrees of Freedom: df=1
+
+{ change in digestive health after the Ayurveda dietary intervention,
+
+St, the degrees of freedom
+mes for the dichotomous
+
+dive
+============================================================
+PAGE 542 of 785
+============================================================
+lue (1.43) is less than the critical value (3.84),
+thesis ISNot rejected at the 5% significance level,
+
+i : ce in stress levels before and after Ayurveda therapy.
+
+th Impact of Dietary Intervention on Digestive Health
+there is a significant change in digestive health before and after
+
+ents were classified as "Improved" or "Not Improved"
+The results are as follows:
+
+After Treatment (Not Improved)
+
+130
+============================================================
+PAGE 543 of 785
+============================================================
+520 Non-Parametric Statistical F
+Note : For large sample sizes (typically when both groups have more than 20 obseryag; ety
+the test uses a normal approximation (Z-test), and the decision rule becomes. 10ns),
+Hoif | W | >critical Z-value. * Teject
+
+Illustration 1: Blood Pressure Before and After Ayurveda Treatment
+
+her is studying the effect of a new Ayurveda treatment on blood pressure levels Th
+The
+
+ure of 10 patients is measured before and after treatment. The following are
+Ic between the blood pressure measurements before and after treatment ail
+I er
+============================================================
+PAGE 544 of 785
+============================================================
+slogy & Biostatistics
+
+the same subj
+The data Should be
+
+or Continuous Data:
+
+ies) or continuous,
+
+The distribution of differences should be symmetric, although it does
+follow a normal distribution,
+
+at least ordinal in nature (¢.g,,
+
+two related samples or tepeated measurements,
+
+assumption for a paired t-test is violated.
+l-Rank Test
+============================================================
+PAGE 545 of 785
+============================================================
+518 Non-Parametric Statistica
+Use McNemar’s test to assess whether the marketing campaign had a significant imp
+practitioners' preferences.
+
+Independence Problems
+
+1. Diet Type and Treatment Outcomes (Before vs. After Diet Change) A study ASSesseg
+whether changing the diet from non-vegetarian to vegetarian impacts treatment Outcomes
+for patients using an Ayurveda digestive remedy. The treatment outcomes (Improved/Not
+Improved) are measured before and after the diet change for the same 150 patients. The
+results are as follows:
+
+¢ Improved both before and after the diet change: 50 patients
+
++ Improved before but not after the diet change: 20 patients
+
+* Notimproved before but improved after the diet change: 60 patients
+
+. Not improved before and after: 20 patients
+
+Use McNemar’s test to evaluate if the diet change significantly affects treatment outcomes.
+2. Dosha Imbalance and Remedy Use (Before vs. After Dosha Correction) Researchers are
+studying whether correcting dosha imbalances influences the choice of herbal remedies
+among Ayurveda patients. The choice of remedy (Remedy X or Remedy Y) is recorded for
+each patient before and after their dosha imbalance is corrected. The data for 200 patients is:
+
+_* Preferred Remedy X before and after: 70 patients
+
+* Preferred Remedy X before but switched to Remedy Y after: 40 patients
+
+eferred Remedy Y before but switched to Remedy X after: 60 patients
+; medy Y before andafter: 30 patients
+' test to determine if correcting the dosha imbalance significantly changes
+
+Bue
+
+l Tests
+‘act On
+
+1 paired observations are |
+icant difference between !
+============================================================
+PAGE 546 of 785
+============================================================
+h Methodology & Biostatistics 523
+
+ll
+io |
+
+k
+
+0 calculate the Rank incase of tied data?
+
+ilcoxon Signed Rank Test, when there are ties (i.e., the same difference occurs more
+, the ranks for those
+
+; tied differences are averaged.Here's the step-by-step approach
+0 ‘eS:
+
+: = absolute differences between paired observations and ignore pairs with a
+e of zero.
+
+; lute differences from smallest to largest, assigning ranks starting from 1.
+ies:
+more differences are equal, compute the average rank for those tied values. For
+
+if the ranks for the tied values would have been 5, 6, and 7, you assign the
+each of these tied values.
+
+eraged rank to each tied observation,
+lal Signs (positive or negative) back to the ranks according to the signs of
+
+erences.
+
+the usual calculation of the Wilcoxon test statistic by summing the
+egative differences separately. Handling ties in this manner ensures
+, me paired differences are identical,
+
+J=  3.54+3.5+9=16
+
+-9) + (-9) + (-3.5) + (-3.5) +(-3 .5)+(-3.5) + (-9) + (-9) =-50
+tive and negative ranks.
+============================================================
+PAGE 547 of 785
+============================================================
+Non-Parametric Statist;
+cal 7,
+
+Before Therapy|| After Therap
+
+=
+a
+============================================================
+PAGE 548 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 549 of 785
+============================================================
+526 Non-Parametric Statistical Tests
+
+How to Use the Table:
+1. Calculate the Wilcoxon signed-rank test statistic W.
+Find the sample size n and refer to the critical value from the table.
+¢ ‘ompare W to the critical value:
+-o If Wis less than or equal to the critical value, reject the null hypothesis
+H, (i.e., there is a significant difference).
+
+W is greater than the critical value, fail to reject the null hypothesis
+,(i.e., no significant difference).
+
+4 Z-test approximation can be used instead of the table.
+al
+
+nk -Sum Test, also known as the Mann-Whitney U Test, is a non-
+
+ompare two independent samples. It assesses whether one sample
+
+than the other without assuming normal distribution. This test jg
+ametric alternative to the independent t-test.
+============================================================
+PAGE 550 of 785
+============================================================
+odology & Biostatistics
+
+ee Ren. — 525
+
+enagerideitesd yh ange
+
+il: value table for-a: s ieeaee level of
+============================================================
+PAGE 551 of 785
+============================================================
+¢
+
+a3 etesl Fe:
+fas significant difference
+GAN ZHIISNGS TO 103}
+
+ee
+============================================================
+PAGE 552 of 785
+============================================================
+ate U for Group B: 529
+eds aaa
+
+achod BDET Ya gar elt ¢ obtinaxs fy i
+
+i the Test-Statistic. al ae
+
+hig :
+M10 inate atl
+
+is the.smaller of U,.,,. and Ue
+
+it DOS etotioie
+Sal aa ff
+fT UBIIVG DiS
+
+st) the or
+
+iy, 18
+
+5 htt
+
+SREAODANEIE!
+aly alu ue. om the Mann-
+
+& Sih
+
+Sotplent 104 .esiti
+
+MG 3 ail tore =
+“e f 2, I to reject th € > null ‘hypothesis. This
+ign 1c it sc in "pain slo between ‘Treatment A and
+
+Bt gts 1) sivtid
+ecovery’ Times After Two Medica oe
+tHe ree sich a oe ‘after tw tid" different medical
+
+f ae gaan 392908
+YONG on detiosh
+
+t difference in,recovery times
+teaplo inoige! buoyed
+
+al ant ant difference in recovery times
+“sdoisaredtisnotarised f
+
+ws 9a Yo engin O
+ein in niascending order.
+
+je fig tefl
+============================================================
+PAGE 553 of 785
+============================================================
+i
+
+‘ ease groups.ani ‘eniteaa Be teittipetan,
+============================================================
+PAGE 554 of 785
+============================================================
+ry & Biostatistics
+
+ite the 527
+
+sum of the ranks fi
+). or ach group (R,
+
+for group 1 and R»
+
+U.=n, n,+ Atl) op -
+2
+
+U,=n, n+ —bin+1
+
+2 te
+
+s for Pain Relief
+Treatment A and Treatment B,
+============================================================
+PAGE 555 of 785
+============================================================
+532
+2. Effect of Exercise on Weight on A fitness trainer, measure
+
+TENE Es Sa ocure aie mpleing a 6 Week exercise program i 7
+
+bas, noite i fe rae
+
+‘oup.of 8 people followsa
+
+(in, mg/dL) are measured
+in cholesterol levels.

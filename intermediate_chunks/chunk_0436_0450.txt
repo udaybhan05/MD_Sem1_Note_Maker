@@ -1,0 +1,451 @@
+# CHUNK 30/53 — Pages 436 to 450
+
+============================================================
+PAGE 436 of 785
+============================================================
+ry
+
+ology & Biostatistics A411
+parameters blank or set to default values. These tools help to estimate the
+ize based on the available parameters, such as power, confidence level, and
+. They often provide suggested ranges or default values for missing
+on statistical standards.
+
+ent
+
+expert judgment can be useful. Experienced researchers or statisticians who
+vitl | the type of study being conducted may have insight into reasonable
+g parameters. This approach is less precise but can still provide a
+
+quired sample size using a range of values for the unknown
+the sample size changes. For instance, calculation of sample
+tions about the variance or effect size. This helps to
+ptions are impacting the sample size and ensures that there
+
+2s to choose from.
+
+trial comparing the effectiveness of two Ayurveda
+are of the effect size.
+d=0.5) based on Cohen's conventions for clinical
+e formula.
+============================================================
+PAGE 437 of 785
+============================================================
+Probability, Probability Distributions, Sampling Techniques, and Sample 2
+F 12,
+ot Studies * Oey,
+eters like variance (07), effect size, or estimated proportion a
+conduct a pilot study. A pilot study is a small-scale Prelimin © not hy
+B} }
+
+Sty
+ti
+
+to estimate these unknown parameters. Once the data from th,
+compute necessary values such as the standard deviatio,
+
+nuse these to compute the final sample size.
+
+Pilot
+Propo
+
+feasible, another approach is to refer to previous studie
+Often, previous research will report the values of popy, ae i
+For example, if you're working on an Ayurveda 2 ati
+trials on Ayurveda therapies or treatments hig o.
+|
+
+is comparing two means in an Ayurveda sty, 4
+ice ( 07), you can look for published ia
+reported variance from those studies as an
+
+ter,
+
+on Si
+: stim,
+
+in parameters, conservative assumpt
+ed Ptions ¢;
+own, assume a proportion of 0.5, Th
+
+: the product p(1—p), leading to a|
+y will be adequately powered even if
+============================================================
+PAGE 438 of 785
+============================================================
+[PAGE EMPTY OR UNREADABLE]
+============================================================
+PAGE 439 of 785
+============================================================
+a
+ients who will experien,
+f patien
+ortion 0
+
+Weight ly
+4 d the Margi,
+ion is 70%, an
+: ee ction level?
+ass
+============================================================
+PAGE 440 of 785
+============================================================
+g Biostatisties 413
+tudy compares two proportions of patients experiencing relief from
+using different Ayurveda oils, The proportions are 55% and 35%.
+sample size for each group with a 95% confidence level and 80%
+
+two proportions of patients responding to two different Ayurveda
+. jnsomnia. The expected proportions of improvement are 65% and
+e required sample size for each group at a 95% confidence level
+
+t proportions of patients who experienced skin improvement
+fferent Ayurveda creams. The expected proportions are 75% and
+is required for each group at a 99% confidence level and 80%
+
+lean reduction in joint pain after an Ayurveda therapy. The
+oints, and you want to estimate the mean within +1 point ata
+is the required sample size?
+ts to estimate the average weight loss after a new herbal
+ation in weight loss is 6 kg. Calculate the sample size
+t loss within +0.5 kg at a 99% confidence level.
+estimate the average recovery time after an
+dard deviation is 4 days, and you want a
+e size is required with a 95% confidence
+
+gestion after an Ayurveda dietary
+points. You want to estimate the
+e level. What is the required
+
+ience headache relief
+============================================================
+PAGE 441 of 785
+============================================================
+Tests of Significance and Parametyj
+C Sie
+
+we face two potential errors: T
+
+we draw about the hypothesis...
+Te ing
+
+ynducting hypothesis testing,
+rs occur when the conclusions
+xample to Understand Errors
+ts curity checkpoint where passengers pass through meta]
+s. The machine must balance flagging real threats a 5 Meteo,
+Ae Minin a)
+‘ ay
+itive): Suppose the metal detector alerts, ey, t
+dangerous item. This is a false positive, ae though th
+1 threat when they're innocent. he Machi
+al trial, this would be similar to conclyg;
+For instance, approving a cancer drug that id ay
+S Out
+
+ype I error, leading to wasted resouj,.
+RS and
+
+imagine someone walks through the
+to detect it. This is a false negative i:
+ee : ¢
+
+trial, a Type I error might occur ifth,
+ough it actually works. This couij
+
+ing. While avoiding false
+false negatives (Type I
+============================================================
+PAGE 442 of 785
+============================================================
+& Biostatistics j
+3 pothesis testing 18 to evaluate whether the observed data provides eno
+
+he null hypothesis in favor of the alternative hypothesis. If the data sh
+esis is unlikely to be true, we reject it and accept the alternative.
+
+417
+ugh
+ows
+
+yothesis (H,): The null hypothesis is a statement that assumes no
+effect, or difference between the variables being tested. It represents the
+
+dition or a baseline position. In statistical terms, it's the hypothesis that
+‘differences are due to chance or random error rather than a real effect.
+
+pose a pharmaceutical company claims a new drug has no impact on
+. The null hypothesis would state that the drug has no effect on
+
+that there is a significant effect or difference. It is what
+port with evidence collected through a study or experiment.
+
+thesis when itis true.
+
+se an appropriate statistical
+============================================================
+PAGE 443 of 785
+============================================================
+volved in hypothesis
+
+testin g.
+“TStanding
+
+incomplete information, relyin
+where the assumption is mi
+en is faulty? There couldt
+
+€ hypothesis testing com
+============================================================
+PAGE 444 of 785
+============================================================
+from the chi-square distribution table.
+Rule: Reject H, if chi-square > critical value; otherwise, fail to reject H).
+============================================================
+PAGE 445 of 785
+============================================================
+Tests of Significance and Parametric Statist;
+Stical
+
+ends on this comparison. Parametric tests, such as the t-test g Tes
+ibution properties, while non-parametric tests, Hike PEN VA
+aly See them useful for data that doesn't ‘
+
+a
+meet noma
+
+the critical value
+============================================================
+PAGE 446 of 785
+============================================================
+Biostatistics
+3 rror (False Positive) in Medic Ontexts: 7
+- ffective treatment, it often has less ge ve
+
+419
+
+a Pe Terror ©an lead to the use
+3 : ie 7
+
+fev een tee sit te Consequences because
+
+imited to side effects o; financial c ‘t
+
+jal intervention.
+
+Missing out On a truly
+; issed detection of effect
+where the misse Ot etfective treatments i
+te ies, aa during ‘" andemic or Preventive Measures
+poses a greater risk. \4
+
+rin Or in life-threateni
+ISsing an effective Solution mea
+
+ue unchecked, which can result in Significant public health
+
+Land Type Il Errors:
+
+: Incorrectly Tejectin,
+
+g the null hypothesis when it is actually true, fp
+s, it concludes that there 1S an effect
+
+when there isn't one,
+Failing to reject the null hypothesis whe
+an effect or differen i
+
+Ng diseases, a
+ns allowing the
+implications,
+
+0), St recat wares Gera Se 8 ae
+
+i V2 PU, Significance Level (@) I aaa Hea, Ser
+
+, Test Statistic a4 71 UT, Critical Value a p-value saa
+
+el ATS Be | erent attr afoot a wart 3 tite
+
+Positive) 3iK Type Il Error (False Negative), fiver sara
+
+prroraa ett 8 #a Null Hypothesis #71a aha sree
+zg
+
+if a, $8 fe faticar H, Type II Error aren
+a teiiedtinn
+
+vidence to reject the null
+‘bution (e.g., t
+ject the null
+============================================================
+PAGE 447 of 785
+============================================================
+Tests of Significance and Parametric ©
+
+any that develops a new drug to lower blog Uistica n
+
+hypothesis (H,) is that the drug has no effect (i.e., it is no better than 4 a
+
+alternative hypothesis (H,) is that the drug lowers blood pressure. eh
+conducting a clinical trial, the company collects data and calculates , Me
+
+value (0.03) is smaller than the significance level (a = 0.05), there wa t
+
+.e null hypothesis. This suggests that the drug 18 effective in jit
+
+e company can confidently move forward with the claim tha, te
+
+%
+
+onsider a pharmaceutical comp
+
+study testing the effectiveness of a new vaccine aoa;
+thesis (Ho) is that the vaccine has no effect (i.e., it dog
+placebo), while the alternative hypothesis (H,
+
+= a Vig
+Sn't Ted
+is that,
+
+ical trial with thousands of participants, the rese
+
+r are]
+this p-value is smaller than the common te
+
+LY yg
+
+ject the null hypothesis and conclude thy the
+is evidence supports the vaccine's approy,) fe
+
+‘to accept a 5% chanced!
+it means being mor
+============================================================
+PAGE 448 of 785
+============================================================
+423
+sl Compare with Reject H, if w < critical
+W-statistic _|Ctitical W-value value; otherwise fail to
+reject H,.
+
+Compare with
+
+ii Reject H, if W < criti
+critical W-value J 0 Critical
+
+value; otherwise, fail to
+teject H,.
+
+W-statistic
+
+Compare with
+Critical value for
+Spearman's rank
+
+"|Reject H, if Spearman's |
+tho is significantly
+different from 0;
+
+otherwise, fail to reject
+H,.
+
+' Spearman's tho
+
+s like the t-test, Z-test, ANOVA, and Chi-S
+
+quare Test, the
+e same:
+
+test statistic (t, Z, F, etc.) exceeds the critical value.
+the test statistic does not exceed the critical value.
+ike the Mann-Whitney U Test, Wilcoxon Signed-Rank
+
+k-Sum Test, the decision rule also involves comparing the
+with its critical value:
+
+statistic is below the critical value.
+statistic is above or equal to the critical value.
+
+Pearson's Correlation, the decision is based
+ignificantly different from 0, indicating
+1 the variables.
+
+) agine flipping a coin, and trying
+a (H,) is that the coin is fair
+tive hypothesis (H,) is that
+
+mes and get heads 80 times,
+============================================================
+PAGE 449 of 785
+============================================================
+Tests of Significance and Parametrig
+
+Interpretation of Critical Values for Para:
+Parametric Tests
+
+Latisg
+Sees
+Metric an hy
+
+4y
+
+/ When to
+Critical Value Reject y Aceon, 5
+Relation ul) ~%
+0,
+
+Compare with Reject H, if js
+__|eritical value from value; othe
+
+“Tig
+Teject H,.
+
+TWise, fait t
+
+Reject H, if IZ|s cn
+Z-value; othe te 4
+to reject H,, “al
+
+Reject H, if Fs Critical
+F-value; Otherwise, fil;
+reject H,.
+
+Reject Hy if |r| > critica
+_ |value; otherwise, fail
+============================================================
+PAGE 450 of 785
+============================================================
+sy & Biostatistics
+og) 427
+
+affect the power ofa statistical test:
+
+In a study comparing infection rates between vaccinated and non-
+
+groups, having more Participants makes it easier to detect small
+ection rates, increasing the power of the test.
+
+e bigger the effect, the easier it is to detect, which increases the power
+
+all effect might be harder to find, but a large effect stands out more
+
+t lowers blood Pressure by 20 mmHg will be easier to detect as
+that only lowers it by 2 mmHg. A large reduction is more
+ihe power of the test to identify the drug's effect.
+
+The significance level (a) is the threshold for determining
+ull hypothesis. Increasing the significance level (e.g., from
+to reject the null hypothesis, thus increasing the power.
+es the risk of a Type I error (rejecting Ho when it's
+
+1 to 0.05 makes it easier to conclude that the
+€ likely to reject the null hypothesis. But
+
+on. —
+
+etect areal effect when one exists.
+
+fi ects (true positives).
+ts ‘alse negatives).
+
+nificance level (a) you

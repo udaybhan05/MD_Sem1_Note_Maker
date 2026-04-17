@@ -1,0 +1,681 @@
+# CHUNK 19/30 — Pages 271 to 285
+
+============================================================
+PAGE 271 of 447
+============================================================
+4 2
+
+te scatter plots an
+8 OF eg. eam lationship ind bare
+my 00" (gy Deserbing the data
+(oi) Interpretting the data
+Analysis According t0 the Type of pay
+(i) Assesement of Numericay x
+re the degree of change that ha
+
+Inspection g ue
+
+of the distnb
+
+Ssificati
+shapy
+
+id cross ¢
+Ked for ang
+
+f each variable is don
+he distrib
+
+Quantitative Dat
+
+In this type of analysis one can
+
+= is taken place. 4
+Anged as, be done-This analysis is written in mathemancay oot" sbOu the consistency ean
+St] fequency distribution. cal terms viz mean, standard deviation
+ers, if N; i
+it is g (i) Assesment of Narrative/Quatitatiy
+ative Data:-
+alley Bee a io common cet Data. Ths amas is conde by
+
+alysis oPnarrative data are
+(@) Read & orgainse the data from each question separately
+(&) Group comments by topic/categories
+() Coding of content into categories
+Statistical Analysis with Computer Software:-
+XLSTAT is the leading analysis software, This sof
+
+capabilities of excel.
+~ Statistical analysis of medical data can also be done using software like SAS
+
+the collected SAS has a whole host of statistical analysis tools for both-discriptive and inferential
+e findings. In | satistical analysis.
+nake several Descriptive Statistics:-These are numbers that deseribe the data, if depénds on the
+‘ype of variable being analysed. e.g. categorical, ordinal, contieous
+Inferntial Stati :-These are used to examine data for difference, assoceation
+and relation ships to answer hypothesis. The basic inferential statistical tests are t test &
+Chi-squrre test.
+Statistical Errors and Deficiencies related to Data Analysis-
+(i) Use of worng test-
+4 Type of data is incompatible with test
+6. Unpaired test for paired oneg
+© — Womg parametric methods are used.
+(ii) Inflation of Type-I Error:-
+4 Inappropriate post-hoc
+No inclusion of multiple comparison °
+
+© Numbers ang
+Tange,
+ftware enhances the analytical
+
+ers, check
+
+correction.
+
+Scanned with CamScanner
+============================================================
+PAGE 272 of 447
+============================================================
+26 ‘
+6 Basics of Research Methodology and Medical Statistics for Ayurvedic Seng,
+
+(ii) Worng application of Student's « Test:-
+
+* ‘Worng test assumption
+
+b, ‘Unequal sample size
+
+(iv) Worng application of chi-square test:=
+
+e No yates continiuty correction reported if small numbers,
+
+b. Use of chi-squrre when expected numbers in a cell is less than 5
+
+Statistical Interpretation:
+Definition of Interpreation-Interpretation is the process of making sense ofp,
+merical data that has been collected, analyzed and presented.
+This is the final stage of scientific research process. In data analysis one sh
+apply the most suitable and powerful statistical test to avoid wrong interpretation of
+Sometimes even if the results do not exhibit statistical significance, they n
+‘mean that there was no effect or no difference at all. For example-sample size if too
+cannot safegurrd statistical significance, although the results are clinically significan,
+The conclusion drawn should be supported by the studied data. The significance
+should not be claimed without data analysis or mentioning statistical test.
+Statistically significant does not neccessarily mean clinically important. It isthe
+size of tha effect that determines the importance, not the presence of statistical significance
+Errors In interpretation of Data-
+1. Seeing effects that are not real-Statistical significance is misinterpreted as se
+nifying an important clinical result.
+
+2. Failing to find real effects:-Some times we conclude from a non-significant
+finding that there is no effect, when in fact there is real effect called type-II error.
+
+3, Assessment of the external validity-The findings from any given study are 1
+lated to the patients included in the study, however they may not be applicable to othe"
+‘groups of patients or to a given individual
+
+Data Presentation-
+
+Data presentation is a method by which information is summarized, organize! st
+‘communicated using a variety of tools such as tables, charts and diagrams. Data preset
+
+tion is an important part of the process of data analysis and report writting
+
+Consideration-Following points should be considered, while presenting the 43"
+1, The presentation should be simple as possible
+2. It should be self explanatory.
+
++3. The title should be clear and concise
+
+al
+
+Scanned with CamScanner
+============================================================
+PAGE 273 of 447
+============================================================
+ends and lable
+
+F Codes. |
+«¢ Use of footnotes
+
+stethods of presentation,
+
+Methods
+r
+
+z Sens, ’
+qusiave Quantitative Qualitati .
+
+iS on . : : = 7 .
+
+ay y simpletable 1. Frequency Di .
+
+2. Pie/sector
+2. Frequene
+
+3. Pictogram z
+tie 3. Prequ
+
+4. Map/Spot 4. Line Char
+
+Significan,
+
+5. Cummulative
+
+at. It
+ig
+
+frequency curve
+
+ance
+6 Scatter/Dot Diagram
+
+A. Table-
+Tables are the simplest and most revealing methods for presentation of both qual
+saveand quantitative data in a meaningful manner. Tabulation i a very important step for
+
+2a enalysis and interpretation
+
+ted as sig.
+
+significant
+
+; General Priniciples-
+
+dy are re- 1. Table should be numbered e.g. table 1, table 2 ete
+0 other 2 Title should be brief and self explanatory.
+
+3. Table should be of optimal size, not too larg
+4 Headings of columns and rows should be clear & cor
+
+ize.
+
+ized and $ Foot notes should give interpretation of things difficult to understand
+oer 6 Use of dash), dicto (11) and short forms in stubs and captions should be avoided
+ne date 7. pte signs, symbols and abbreviations should be explained in foot note
+
+8. Units used should be mentioned in head note
+
+Parts of Tabel-
+1 Table number
+3. Caption-column heading
+
+2. Title of the table
+4, Stubs-designation of rows
+
+Scanned with CamScanner
+============================================================
+PAGE 274 of 447
+============================================================
+i i eal
+
+268 Basics of Research Methodology and Medical Statistics for Ayurvedic Seba...
+5. Body of the table 6. Head note a
+7. Foot note
+Types-
+1. Master table 2. Simple table
+3. Complex table 4, Frequency distribution table
+
+1, Master Table-
+Master table is a grand table which contains information of all the initial readings o,
+‘experimental units which are serially recorded.
+Master data is a permanant data or which changes very rarely. ¢.g. Address fie
+containing information about name, adress and telephone numbers
+Ina clinical research, the table which contains all the information of patients like
+name, age, sex and experimental observations in a sequence is called master table
+
+For Example-
+'S. Name of Age] Sex [Height [Weight] RMI | Total Cholestrot | Total cholera
+No fpatient before intervention | after intervened
+2. Simple Table-
+The table in which chareristics under observation are fixed is called simple table. It
+contains one or two attributes.
+
+Eg. - Population of different countries
+~ Infant mortality rates of different states in India.
+_~ The number of M.D. scholars of different speicalities in NIA Jaipur ete
+============================================================
+PAGE 275 of 447
+============================================================
+imple table. It
+
+aipur. etc.
+
+{i Complex Table-
+
+‘When a table contains mulitple set of items or more th
+OF more than two attributes, itis called
+
+(4) Frequency Distribution Table-
+
+The table which shows distribution of frequencis
+
+ple able
+Example:
+{Sex wise prevalence rate of dial Ae
+Diabetes prevalence rate
+Location Males Females Toa
+A 30% 15% 15%
+B 21% 14% 35%
+a 23% 29% 52%
+{ii See wise blood group of 50 people in an area.
+Blood group | Males | Females | Total
+At 3 D 5
+Bt ¥ 9 lo
+ABt 4 2 6
+A 3 0 5
+B- 0 I :
+4 2 S
+6 7 B
+0 0 "
+
+1s of different classes is called a
+
+Scanned with CamScanner
+============================================================
+PAGE 276 of 447
+============================================================
+aE
+
+270 Basics of Research Methodology and Medieal Statisties for Ayurvedic Scho,
+
+“A get OF vautoally Gachlatve Glasses an ue umber ot indivitutls Belongin
+: stribution table lagre or ungro,
+
+class constitute a frequency distribution. In frequency dis
+data is presented in small manageable number,
+‘Types-
+i) Discrete frequency distribution tal
+Gi) Contineous frequency distribution table-
+(1) Discrete frequency distribution tabel-The table which contains discrete ga,
+i.e. in whole numbers only is called discrete frequency distribution table. It is used for boy,
+‘grouped and ungrouped data.
+
+le- (For both qualitative & quantitat
+
+(For quantitative data only)
+
+For example-
+(i) Grouped data (ii) Ungrouped data-
+Age] Tally Mark | No. of diseased] [Age Tally Mark | No. of diseased)
+(Near) persons (Year) persons
+10-12_| til 3 10 Wu 8
+(3s [i 3 i UL 4
+1618 [ii] 6 12 Wh 5
+19-20 | Il 9 B W a 4
+[ra MD 10. [aa WT 6 |
+724 [WI i 15 Ta ) 1
+[Total 40 Total 35 |
+
+(11) Contineous Frequency Distribution Table-The table which conus
+contineous data ie., whole numbers as wel a fractions with respect to their frequencisss
+falled contineous frequency distribution table. It is used for presentation of quanttatie
+data only. It contains grouped data
+
+For example-
+
+(i) Hbgm% of 50 Patients
+
+No. of Patients
+(Frequency)
+
+aaa
+[oe |
+
+Scanned with CamScanner
+============================================================
+PAGE 277 of 447
+============================================================
+yUrvedie g,
+
+ey ,
+<longing oot fe bloodpressure in persons
+
+Aged 50-60 y
+TE OF ung ° Saeh 86d 5,
+'Sroup,
+
+ed
+
+eee No. of | po
+femates|
+182 =
+ANtitatiyg
+only) ‘ata
+S discrete
+; de
+Used for 4, vy
+ad 105 ’
+
+OF diseasay Rules for Making Frequency Distribution Tables xm
+sons () The class or group interval between the Sroups should not be too broad or too
+
+(@ The number of groups of classes should be between 6-16
+
+(i The class interval should be same through out e
+
+Height in cms ~ 160-162
+
+162-164
+164-166
+‘years- 20-25
+1 contains ee 30
+juencies is 28;
+1antitative 31-35 ete.
+(i) The headings should be clear-
+
+‘uch as- Height in inches or centimeters
+
+> Age in years or months
+
+~ Weight in kilograms or pounds.
+
+‘should be tabulated in ascending or desecending order, from the lowest
+
+Scanned with CamScanner
+============================================================
+PAGE 278 of 447
+============================================================
+22 Basics of Research Methodology and Medical Statistics for Ayurvedic.
+
+(ii) Pulse rate (beats/min)
+6065
+66-70
+7-78
+To-80 ete
+
+(B) Drawings-
+
+The presentation of frequcncies of charecteristics by graphs (Lines)
+(shades) is called drawing. The drawings are considered best method for quick
+‘These are better retained in memory than the tables.
+
+‘The drawings are usually meant for non-statistical persons who want to sui,
+relative values or frequencies of persons or events.
+
+For Bor.
+Qualitaline data Quantitative data
+il ‘
+Diagrams Graphs
+af. +
+|. Bar diagram L Histogram
+2. Pie/Sector diagram 2.Frequency polygon
+3. Picto/picture diagram 3. Frequency curve
+4, Map/Spot diagram 4.Line graphy chart
+5.Cummulebive freuqency
+diagranvogive
+(1) Qualitative Data —
+1. Bar Diagram- Presentation of
+
+i the qualitative data wi call
+bar diagram. Length of bars indi with the help of barsis
+Verically or horzontly as * emeney of a charecer Bars can b A
+
+a ization status of population in different ages, sexes 0" P#*
+any two bars should he equal to half of the width of the 68"
+
+Scanned with CamScanner
+============================================================
+PAGE 279 of 447
+============================================================
+Cor
+ponent
+
+Compound a
+
+Divided
+
+HDeS) oF dig, } (o Simple Bar Deron is the simplest form cal 7
+
+quick eycii*8m, ‘wo or more Values of a single at a eetam used for compara-
+vereagae | genital or attribute, Bars may be vertical or horisoreal
+
+For example-Indias sex ratio (1901-1981)
+
+want t0 study
+
+jf-o
+
+é Cc
+£8 040
+4 =
+ge 3
+a ©
+19011911 19211931 19411951 1961 1971 1981
+Census year
+Gi) Multiple Bar Diagram-This shows two or more than two bars together repre-
+seating two or more attributes.
+“For Example-
+(a) Effect of two different drugs on the patints of dyslipidaemia in a clinical trial-
+bars is called Nok gst
+fan be draw? (Naa pa
+
+Scanned with CamScanner
+============================================================
+PAGE 280 of 447
+============================================================
+Basics of Research Methodology and Medi 8 fOr AYUEVEMIC Seay
+
+(iii) Proportional/Component/Divided bar Chart- In this diagram, the bar, >
+divided into two or more parts. Each part is representing a certain item and proportion, 6
+the magnitude of that particular item. 7
+
+For Example-
+(a) Effect of three different interventions on patients of medoroga in a clinical yy
+
+274
+
+Aetevention- Novae gues _(5] Nevalaphanta] Pasbo
+
+| A IN
+
+it
+
+a
+‘Unichanged Moderstelyimproved Improved Complete remession
+
+2. Pie/Sector Diagram-In this diagram, the data is represented in a circle (Pie), ani
+degree of angle denotes the frequency and area of the sector. Size of each angle is calcu
+lated by multiplying that class percentage with 3.6
+
+so [Size oFangle= Cass Fequeney ~35]
+
+as the total angle at the centre of pie=360°
+Total observation=100%
+
+= B36
+For example (@)
+
+Scanned with CamScanner
+============================================================
+PAGE 281 of 447
+============================================================
+€ Ayury,
+
+Adie g
+
+iagram ty
+and prot ban
+
+Proporta’ a
+
+iongit®
+
+cy
+
+Ba ing
+olny
+ical
+iy
+
+a circle (Pie) ang
+ch angle is caley,
+
+34.5
+Blood groups
+
+BB Of Aan
+
+ictogram/Picture diagram-Pict
+(@) Pitoss ; grain Pictograms are charts, In which icons represen
+ke it more interesting and easier to understand. All icons must be of fe cove
+ake ; icons must be
+Rack mn of an icon can be used to show the respective fraction ae ae
+a of that amount.
+
+For example-
+(@) Sex wiss case of COPD for the month of jan 2015 in a hospital-
+
+Male OOOOO
+Female ®O-+OO> © -Represent 100 males
+
+Jan 2015 @).-Represent 100 Females
+
+(4) Map Diagram-The map diagram shows geographical distribution of frequen-
+ces of charecteristics.
+
+(11) Quantitative Data-
+___LeHistogram-It is the graphical representation of the frequency distribution shown
+‘athe form of area diagram. The area of each block or rectangle varies with the frequency,
+
+Variable charecters of different groups are indicated on the horizantal line i... x=
+tisao called ‘Abscissa,’ while frequency is marked on the vertical line i.e. Y-axis also
+Al ‘Ordinate’, The diagram of contineous rectangles between x andy axis is calle
+
+For example-
+Frequency distribution of diastolic blood pressure in males aged 40-60 years.
+
+Scanned with CamScanner
+============================================================
+PAGE 282 of 447
+============================================================
+eat Statistics for Ayurvedic 5
+276 ice of Research Mesnaaclony and Medi SUNN FYE Schl Saale
+“e 00
+100 a
+250
+$200
+2 10
+100
+0
+q 60 70 80 90 100 110120
+‘DBP (Deasiolil bloodpressure)
+2 Frequency Polygon-I isthe area diagram of frequency distribution deselony
+cover a histogram It is obtained by joining the mid points ofthe histogram blocks
+For example-
+
+Tuberculin reaction in mm.
+
+| 8 10 12 14 16 18 20 22 24
+‘Tuberculin reaction in mm,
+
+Pemeo ple
+
+8 10 12 14 16 18 20 22 24
+Histogram
+
+3. Frequency Curve-When the number of observations is very large and gro"?
+
+ae
+paakryadpanerd frequency polygon tends to loose its angulations giving place **
+
+Scanned with CamScanner
+============================================================
+PAGE 283 of 447
+============================================================
+109)
+
+80
+
+=
+
+No. of Patients
+Bs
+
+ion dey,
+el
+locks "Ped
+
+Hb gm %
+
+44 Line graph/Line chart-When the f
+
+mee 8 ‘ frequency polygo
+
+sts called ine ap This Geet a acd onto a Pelyuon presents variations by a
+fine fin lingo showing fluctuations suchasbinh & deathrates inne ance,
+aetpaeal morality rate, population tend ofa county ete infant martaity
+
+Forexample-No. of diabetes case in a country (year wise)
+
+2010 2011 2012,-«-2013'—-2014
+
+frequency diagram/Ogive- Cumulative frequency is defined as the
+frequencies upto the current point. The cumulative frequency indicates
+in the data that lie below the current value.
+
+ive frequency graph isa curve showing the cumulative frequency
+The cumulative frequency is plotted on the y-axis against the data
+
+is, for un-grouped data.
+
+———
+
+Scanned with CamScanner
+============================================================
+PAGE 284 of 447
+============================================================
+1d Meilcal Statistics for Ayurvedic se,
+
+278 Basics of Research Methodology an
+For grouped dar, the Opiveis formed By plotting the cummulatve frequency, =~
+the upper boundary of the class.
+
+Oxive is of two types- =
+
+(@ Less than cummulative frequency polygon/<ogive-The summing up o
+frequencies successively is called “Less than cummulative frequency and is freq”
+polygon is called less than frequency polygon or <ogive.” é
+
+tis used to predict graphically the number of observations that lic below a yy.
+fied value. Less than cummulative frequencies are marked against the upper class ous,
+
+aries.
+For example- i
+“< Osive showing number of swine flu cases reported in winter season
+0 193139140
+i 120 11g 120
+5
+Zz
+
+723756785100
+Days of reporting
+(ii) Greater than frequency polygon/>ogive-Greater than cummulative frequen
+‘are marked against the lower class boundaries to draw a “Greater than cummulatie polygor
+‘or > ogive. It is used to predict the observations that lie above a specified value”
+
+For example-
+
+Scanned with CamScanner
+============================================================
+PAGE 285 of 447
+============================================================
+Se vccomane Scatter or aor ay
+in + psthe nature of correlation between two Variables (Xe y,
+SD gon and weight in women aged 1 yo." Wis also calle
+we (@) Positive correlation °
+
+» :Staplic presentation which
+Jin the same persons such as
+Correlation diagram ”
+Negative correlation
+
+vi:
+
+Van
+x
+
+(Exercise)
+Negative correlation
+
+Scanned with CamScanner

@@ -1,0 +1,19 @@
+# Virtual environment
+pdf_env/
+
+# Large PDF source files (share separately, not via git)
+*.pdf
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files from conversion
+*_temp.md
+
+# Cursor IDE state (not needed across systems)
+.cursor/projects/
